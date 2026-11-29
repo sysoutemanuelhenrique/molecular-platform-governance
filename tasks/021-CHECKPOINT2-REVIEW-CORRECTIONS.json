@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "task_id": "021-CHECKPOINT2-REVIEW-CORRECTIONS",
-  "status": "AUTHORIZED_CORRECTIONS_WITHIN_EXISTING_CP2_SCOPE",
+  "status": "CORRECTIONS_RECEIVED_INDEPENDENT_FOCAL_REVIEW_PREPARED",
   "assigned_role": "claude-implementer-separate-from-independent-reviewer",
   "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
   "coordination_branch": "docs/020-a-candidate1-review-20261020",
@@ -496,5 +496,18 @@
     "No PR/merge/tag/release/formalGitHubapproval/comment/main/force",
     "Protectedlocalitems/020Auntouched",
     "Architectacceptanceisnotindependentclosure; no automaticClaudeactivation"
-  ]
+  ],
+  "delivery_code_commit": "2410e1220febd79cfc81f348720429bb1ac28cfe",
+  "delivery_report_commit": "962ba452c41a0529295d258339326734aaeb612b",
+  "architect_receipt": {
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "path": "increments/021/42-checkpoint2-corrections-receipt/CODEX_INCREMENT_021_CHECKPOINT2_CORRECTIONS_RECEIPT.md",
+    "lines_lf": 61,
+    "size_bytes": 7435,
+    "sha256": "1050ad5e0519847731a5c2bc43132e38c8aabbe398c6d41db439ec1183430400",
+    "git_blob_sha": "7a41c7e63ea896fe4b2d0a9da2f69d6830287a7a"
+  },
+  "next_task": "tasks/021-CHECKPOINT2-FOCAL-REVIEW.json",
+  "independent_findings_closed": false
 }

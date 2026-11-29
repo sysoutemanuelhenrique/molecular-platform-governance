@@ -1,0 +1,579 @@
+{
+  "schema_version": "1.0",
+  "task_id": "021-CHECKPOINT2-FOCAL-REVIEW",
+  "status": "AUTHORIZED_INDEPENDENT_FOCAL_REVIEW",
+  "assigned_role": "claude-independent-reviewer-separate-from-implementer",
+  "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
+  "coordination_branch": "docs/020-a-candidate1-review-20261020",
+  "coordination_head_before_architect_publication": "fca6b8b57f78fc255609d5211c5c495de45a2a56",
+  "execution_snapshot": "Exact new publication commit supplied in handoff after remote verification. Confirm coordination branch equals that exact SHA; do not use old fca6b8b or a moving branch.",
+  "read_before_work": [
+    "AGENTS.md",
+    "protocol/AGENT_WORKFLOW.md",
+    "STATUS.md",
+    "tasks/021-CHECKPOINT2-FOCAL-REVIEW.json"
+  ],
+  "code_repository": "sysoutemanuelhenrique/molecular-platform",
+  "code_branch": "feature/increment-021-receptor-materialization",
+  "code_head": "2410e1220febd79cfc81f348720429bb1ac28cfe",
+  "code_parent": "a807b03f44089eb3cbacc14f871b63689a21aec9",
+  "approved_cp1_commit": "ea8dac9cdc203c337d7f3f9947b54042291f7484",
+  "code_baseline": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+  "expected_code_main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+  "expected_governance_main": "a47183dfec8213c765ed43ae482c8c227760a3d5",
+  "implementation_report_branch": "claude/021-cp2-review-corrections-20261125",
+  "implementation_report_commit": "962ba452c41a0529295d258339326734aaeb612b",
+  "implementation_report_files": [
+    {
+      "repository": "governance",
+      "commit": "962ba452c41a0529295d258339326734aaeb612b",
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-cp2-review-corrections-report-20261125.md",
+      "size_bytes": 26035,
+      "lines_lf": 391,
+      "sha256": "5de09819fb6970eb6e20d5c4102c521ca532618acfa0d7bd8b2212325ec69355",
+      "git_blob_sha": "72eba91b544baeeca313e6c80d379f1e26a8ef98",
+      "capture": "UTF-8 exact Git blob"
+    },
+    {
+      "repository": "governance",
+      "commit": "962ba452c41a0529295d258339326734aaeb612b",
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-review-corrections-commands-20261125.txt",
+      "size_bytes": 771,
+      "lines_lf": 18,
+      "sha256": "a1ba138bba9fe5947e21c1d5b2b5fe93d2bb12a4adf75adaa02ab226cbf2e9a2",
+      "git_blob_sha": "a88431f43989aa94983264523245e59a2daa68fb",
+      "capture": "UTF-8 exact Git blob"
+    },
+    {
+      "repository": "governance",
+      "commit": "962ba452c41a0529295d258339326734aaeb612b",
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-review-corrections-full-suite-20261125.txt",
+      "size_bytes": 3162,
+      "lines_lf": 31,
+      "sha256": "09b44df30881603aee0f7fbe49b15be7cdba2fd56da2dc9c5e9afedb9e614668",
+      "git_blob_sha": "5ccf8033e6a2bc38fc405797c4c55d2866d5c1f6",
+      "capture": "transport text reencoded cp1252, verified against immutable Git blob SHA-1 and size"
+    },
+    {
+      "repository": "governance",
+      "commit": "962ba452c41a0529295d258339326734aaeb612b",
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-review-corrections-git-blob-identities-20261125.json",
+      "size_bytes": 6801,
+      "lines_lf": 167,
+      "sha256": "aeb670a4f1dfcf4f1b47b1dc5a6addf345dead991063473b8726f58ed55be725",
+      "git_blob_sha": "6dc9ae09714fa1d209e4c57b79f391284f80b74b",
+      "capture": "UTF-8 exact Git blob"
+    }
+  ],
+  "previous_review_branch": "claude/021-cp2-adversarial-review-20261125",
+  "previous_review_commit": "85c605e04ae61b2dad39f7d65d4531db860f71d4",
+  "previous_review_report": {
+    "path": "increments/021/40-checkpoint2-review/CLAUDE_INCREMENT_021_CHECKPOINT2_ADVERSARIAL_REVIEW.md",
+    "size_bytes": 21004,
+    "lines": 214,
+    "sha256": "0cd1c9c4d0f5a5d6a54d865a236762168a2bf0955fda47d08308b2d291f310d0",
+    "git_blob_sha": "f00ec3fc6f8fe08d6303abc9f32c09153b91d595"
+  },
+  "previous_scenario_table": {
+    "path": "increments/021/40-checkpoint2-review/evidence/claude-cp2-review-scenario-reconciliation.csv",
+    "size_bytes": 16122,
+    "lines": 80,
+    "sha256": "3a22e4c1fab0f854a1329739a4185612ba261a8363d9b633b3dc884bc89e199b",
+    "git_blob_sha": "c01d48c4dab392e9ecea640003dd42331ee53859"
+  },
+  "previous_review_manifest": {
+    "path": "increments/021/40-checkpoint2-review/evidence/claude-cp2-review-output-identities.json",
+    "size_bytes": 6803,
+    "lines": 159,
+    "sha256": "07ed095d1949ff31163c91c4df77d8cedf3f70f6c152f87f7a7c134ff13f25ef",
+    "git_blob_sha": "362879a8d1ca94a3185944c96efd95248d0af1ab"
+  },
+  "architect_reconciliation": {
+    "path": "increments/021/41-checkpoint2-review-reconciliation/CODEX_INCREMENT_021_CHECKPOINT2_REVIEW_RECONCILIATION.md",
+    "lines": 221,
+    "size_bytes": 22112,
+    "sha256": "a0793d918ef773801c4cbeda0877e65c684169237f3d339a7ba9cd5fbbdf57ab",
+    "git_blob_sha": "36c74849f8ca432ed7cc7dcdc25a148ea428398f"
+  },
+  "corrections_task_at_input": {
+    "path": "tasks/021-CHECKPOINT2-REVIEW-CORRECTIONS.json",
+    "commit": "fca6b8b57f78fc255609d5211c5c495de45a2a56"
+  },
+  "architect_receipt": {
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "path": "increments/021/42-checkpoint2-corrections-receipt/CODEX_INCREMENT_021_CHECKPOINT2_CORRECTIONS_RECEIPT.md",
+    "lines_lf": 61,
+    "size_bytes": 7435,
+    "sha256": "1050ad5e0519847731a5c2bc43132e38c8aabbe398c6d41db439ec1183430400",
+    "git_blob_sha": "7a41c7e63ea896fe4b2d0a9da2f69d6830287a7a"
+  },
+  "architect_verification": {
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "path": "increments/021/42-checkpoint2-corrections-receipt/evidence/ARCHITECT_CP2_CORRECTIONS_RECEIPT_VERIFICATION.json",
+    "lines_lf": 225,
+    "size_bytes": 8329,
+    "sha256": "e3b6bd29cdf1a783d9f7318f27ad7c85e833453ebf4a15d9bf7754fdba7b19e5",
+    "git_blob_sha": "fc5eb938faaada296a4e18d02c621011f28228b6"
+  },
+  "review_input_manifest": {
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "path": "increments/021/42-checkpoint2-corrections-receipt/evidence/INDEPENDENT_CP2_FOCAL_REVIEW_INPUT_IDENTITIES.json",
+    "lines_lf": 379,
+    "size_bytes": 16259,
+    "sha256": "9a2bd8964b78c7e77703ee8e8f5a36db3995554892e78fc3e00f792934b17bd6",
+    "git_blob_sha": "f5b43f9d1bcde9300e6fe3f1ece7faba90ea421b"
+  },
+  "architect_pure_probes": [
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/42-checkpoint2-corrections-receipt/evidence/ARCHITECT_CP2_CORRECTIONS_PURE_RECHECK.py",
+      "lines_lf": 40,
+      "size_bytes": 5065,
+      "sha256": "d76cbfc90f9de83aebdb0226672e377679b35c6245d32493e837944f6dc59a16",
+      "git_blob_sha": "a51f3599015061b5d810fa6dcc9c2435c1f6cd40"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/42-checkpoint2-corrections-receipt/evidence/ARCHITECT_PURE_PROBES_NORMAL.json",
+      "lines_lf": 65,
+      "size_bytes": 2328,
+      "sha256": "777628a4a54d7d5e18ff2dfc3cd5e791aefed93c5beb9d2e072cc7e4ad34972a",
+      "git_blob_sha": "0057eb8b7b2235bf1eecdbe0a850ab5d444bc3ef"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/42-checkpoint2-corrections-receipt/evidence/ARCHITECT_PURE_PROBES_OPTIMIZED.json",
+      "lines_lf": 65,
+      "size_bytes": 2327,
+      "sha256": "8b3964dff1dc05ecf992da557f63cad464d12ed47bd0e2e57e37658ea57f20e4",
+      "git_blob_sha": "fdb8e295102573a4c70794733a8b2927dbb8144c"
+    }
+  ],
+  "specification_freeze_commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+  "frozen_specification": {
+    "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+    "lines": 377,
+    "size_bytes": 64746,
+    "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8"
+  },
+  "normative_annexes": [
+    {
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "lines": 106,
+      "size_bytes": 16601,
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "lines": 2045,
+      "size_bytes": 50480,
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "lines": 174,
+      "size_bytes": 23307,
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "lines": 173,
+      "size_bytes": 6937,
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb"
+    }
+  ],
+  "normative_package_key": "d1726d1ae0ae5929e6f8a97f9bb0916e3e205af6d841246b7fba58972570f69b",
+  "implementation_brief": {
+    "path": "increments/021/34-checkpoint2-preparation/CHECKPOINT2_IMPLEMENTATION_BRIEF.md",
+    "lines": 109,
+    "size_bytes": 20421,
+    "sha256": "9bab402c9bb103ab5da0d127bf2c966a0382bae944c8d8178c09efc82dffe4b3",
+    "git_blob_sha": "866d8cf4257c9b40f9b12a7f3083022eefa4a675"
+  },
+  "owner_cp2_implementation_authorization": {
+    "path": "increments/021/34-checkpoint2-preparation/OWNER_CHECKPOINT2_IMPLEMENTATION_AUTHORIZATION.md",
+    "lines": 64,
+    "size_bytes": 5146,
+    "sha256": "24fd79e8c59ff34b2e4d321617f295014a9ebac2656ad10ef405a4b42d8d0e66",
+    "git_blob_sha": "1f0987e4c50caad26b585c5c96e5f419183034a7"
+  },
+  "snapshot_gate": "Confirm code feature, coordination dispatch, implementation report branch, previous review branch and both main refs exactly. Stop on drift or inaccessible indispensable inputs/hash mismatch; do not reconcile by force/reset.",
+  "review_scope": "Delta a807b03..2410e122 and repairs to 7 MAJOR/6 MINOR/4 NOTES; cumulative baseline/CP1 only to check allowlist and actual regressions. Preserve valid earlier closures and do not repeat entire audit.",
+  "code_read_only": true,
+  "implementation_authorized": false,
+  "code_allowlist_reference": [
+    "src/molecular/receptor_parsing.py",
+    "src/molecular/receptor_materialization.py",
+    "tests/test_receptor_parsing.py",
+    "tests/test_receptor_materialization.py"
+  ],
+  "fixture_root_reference": "tests/fixtures/receptor_materialization/",
+  "finding_dispositions_for_confrontation": [
+    {
+      "id": "MAJOR-1",
+      "severity": "MAJOR",
+      "disposition": "ACCEPTED",
+      "scope": "Save-frame detection",
+      "basis": "Frozen§6/11; actual regex is case/column-sensitive; peer native probes accept frames omitted by category enumeration. Pinned Gemmi grammar is case-insensitive and Python Item.frame exists.",
+      "solution": "Inspect real Gemmi block items for frame content before category extraction (or equivalent supported native DOM operation). Refuse any frame, including indentation/case variants; no handmade CIF parser. Keep quoted/multiline save_ literals valid.",
+      "acceptance": "Native end-to-end lower/uppercase/indented frames refuse with021typedparseerror andcause; genuine literal controls retain tokens. Do not merely broaden the regex and claim complete grammar coverage."
+    },
+    {
+      "id": "MAJOR-2",
+      "severity": "MAJOR",
+      "disposition": "PARTIALLY_ACCEPTED",
+      "scope": "Raw numeric grammar and integer fields",
+      "basis": "Quoted coordinates/occupancy/B/NCS/tensors and absent formal_charge validation violate§6. The isolated expectation that unquoted+1is invalid is not supported by frozenbody and contradicts officialint lexicaltype [+-]?[0-9]+.",
+      "solution": "Validate true raw tokens before Gemmi dequoting: numeric regex+finiteDecimal; model_num unquotedASCIIdecimalinteger and >0; formal_charge null-real or signedASCIIdecimalinteger. Do not calculatecharges or impose dictionarycharge ranges not frozen. Preserve all written tokens.",
+      "acceptance": "Refuse quoted/multiline numericstrings, malformeddecimal/su/exponent/underscores/non-ASCIIint/floatcharge; preserve validnull,zerooccupancy,signedfinitevalues. Keep+1and01as validunquotedinteger spellings for numericmodel context; no broader identifier normalization."
+    },
+    {
+      "id": "MAJOR-3",
+      "severity": "MAJOR",
+      "disposition": "ACCEPTED",
+      "scope": "Quoted-null symmetry identity",
+      "basis": "§10.1/T021-173 explicitly distinguish realnull from quoted?/.; actualresolver collapses already-decoded literals again.",
+      "solution": "Maintain Optional semantics once at raw boundary or explicitraw/literaltype throughresolver. OnlyNone denotes realnull after decoding; literal?/. must remain malformed strings. Keep source rowrawtokens/hash distinct.",
+      "acceptance": "Native K0quoted?/.→not-applicable/unsupported-discarded, realnull retainsone/both-null semantics; K>0refusals correct. Verify decision/payload/oracles without claiming crossRAWplanhash equality or ignoring unchangedRAWchecksum binding."
+    },
+    {
+      "id": "MAJOR-4",
+      "severity": "MAJOR",
+      "disposition": "ACCEPTED",
+      "scope": "chem_comp and source entry guards/audit",
+      "basis": "§11,SCHEMAS§4; sourcecode skips bothspecialcases before genericguards. Purecorroboration confirms duplicatechem_comp retained and sourceentryunknown tags/audit lost.",
+      "solution": "Run correspondingcatalogue key/nonnull/unknown-tag/singleton checks before deferred/generatehandling. For source_entry, hash originalrow and cover it as replaced/omitted; transport originalentryid forprovenance. Generateddecision can carrysource_rows_key andomittedsourceordinal whilegenerated_tags=[id]; no invented source forabsententry.",
+      "acceptance": "Refuse duplicate/nullchem_compkeys, malformed/unknown/duplicatedsourceentry. Presententry hasnon-nullsource_rows_key andsource-rowcoverage; absententrymayhaveNone. Originalentryprovenance andnewtbmpid/block remain distinct; outputverificationclosure remains intact."
+    },
+    {
+      "id": "MAJOR-5",
+      "severity": "MAJOR",
+      "disposition": "ACCEPTED",
+      "scope": "Branched compound references",
+      "basis": "§11 explicitly requires fullentity/num/comp keys; specificpolymerlogic exists but analogous branch logic ismissing. Reviewer native corruptlinks/list-schemeaccepted.",
+      "solution": "Validate branchlist/entity/CCD, bothlinkendpoints and schemes withfullcompoundkeys; establish unambiguousretainedatom-occurrence mapping using supportedsourcecolumns. Do not invent branchnum fromauthseq,fillnull label_seq, choosefirstmatch or use numalone.",
+      "acceptance": "Native wrongentity/num/comp andswappedlist-vs-scheme refuseINVALID_CIF; validwholebranch inclunobservedmonomers and declaredleavingatomwithoutcoordinates stays valid. UniformityP3 preserved; no graphrepair, chemistryinference or obligatoryabsentlinkfabrication."
+    },
+    {
+      "id": "MAJOR-6",
+      "severity": "MAJOR",
+      "disposition": "ACCEPTED",
+      "scope": "Indistinguishable occurrences/endpoints",
+      "basis": "§6/9/T021-157; pureproductionresolver returnsIDs6and7for duplicatewaterO withsameoccurrence+altloc; nativepeer reproduces acceptance.",
+      "solution": "At newCP2source/resolver boundary reject repeated physicalidentity (model,occurrence,label_atom_id,altloc) and ambiguousoccurrences before buildingendpointsets. DistinctA/Baltlocs withinoneoccurrence remain valid; othermodels/insertions/CCDs remain distinct.",
+      "acceptance": "Nativeduplicate-null-altloc andduplicatesame-altloc refuseINVALID_CIF/AMBIGUOUS_ENDPOINT as appropriate; endpoints never merge twoindistinguishable physicalatoms. Preserve T021-043/156, CP1tests and genuinevariations; no silentdeduplication/firstmatch."
+    },
+    {
+      "id": "MAJOR-7",
+      "severity": "MAJOR",
+      "disposition": "ACCEPTED",
+      "scope": "021 error taxonomy/cause at public adapter boundary",
+      "basis": "§16/SCHEMASerrorfields/brief§5; peer actualproduction raises legacy/rawValueErrors withoutcode/phase. Reader020mustremainunchanged.",
+      "solution": "Translate enumeratedraw/nativeparse/helper errors at the021public boundary into existingtyped021errors with correctphase and fromcause. Keep existing021typederrors andKI/SystemExit untouched; narrow catches only. Installedwrongversion→ENGINE_VERSION; sourceparsermetadata mismatch→IDENTITY_MISMATCH/ENGINE_VERSION as documented, never absentenginewhenpresent.",
+      "acceptance": "Rawsize→ExecutionLIMIT_EXCEEDED/raw; compression/BOM/encoding→ExecutionINVALID_CIF/raw; malformedCIF/multipleblocks/frames/duplicate tags→ExecutionINVALID_CIF/parse; invalidatom/entitymapping→ExecutionINVALID_CIF/plan; outputerrorsremainINVALID_OUTPUT/verify. Causes preserved, no newcodes/CLIhandlers, no changeparse_receptor_raw020exceptions."
+    },
+    {
+      "id": "MINOR-1",
+      "severity": "MINOR",
+      "disposition": "ACCEPTED",
+      "scope": "Canonical output tag ordering",
+      "basis": "§11andbriefrequirealphabeticalcategories ANDtags; currentwriterusescatalogue/sourcecolumnorder.",
+      "solution": "Sort canonical tagkeys at serialization/outputconstruction withoutreordering survivingrows orrewritingtokens.",
+      "acceptance": "Nativeoutputcategory/tagorder assertions anddeterministicbytes; scientificroworder/goldens/canonicalhashenvelopes preserved."
+    },
+    {
+      "id": "MINOR-2",
+      "severity": "MINOR",
+      "disposition": "ACCEPTED",
+      "scope": "Real four-document snapshot identities in integrations",
+      "basis": "Brief§8/C04 explicitly require realdocumenthashes/sizes; currentnativefixturecontext uses1..4repeatedhex/size1.",
+      "solution": "Build valid concrete020document bytefixtures/models in testsetup; hashactualUTF8/YAMLbytes and sizes, match IDs/RAW/parser relations. Theadapter receives capturedSourceContext, not newCP3readers; no actualproductionfilesystemcapture claimed.",
+      "acceptance": "Integratedtests bind allfour actualdocuments+RAW; changedbyte/size alters/refuses expectedcontext. Unit-onlyDTOdocumentarygoldens may remainfixedliterals if clearly labelled; no fakecapture or runtimecalls to futureCP3service."
+    },
+    {
+      "id": "MINOR-3",
+      "severity": "MINOR",
+      "disposition": "ACCEPTED",
+      "scope": "Permanent separate interruption tests",
+      "basis": "§20/brief§9; peer demonstratedcorrectbehavior in14class×boundaryprobes but repositoryproof absent.",
+      "solution": "Add pytest cases for KI andSystemExit separately on seven realparse/planning/serialize/verifyboundaries; monkeypatch owningnamespace onlytoinjectfailure,nevertofabricatesuccess.",
+      "acceptance": "Everycombination asserts sameexceptioninstance/SystemExitcode, no retry/reparse/persistence. Preserve correctbehavior; no broadBaseExceptionhandler added."
+    },
+    {
+      "id": "MINOR-4",
+      "severity": "MINOR",
+      "disposition": "ACCEPTED",
+      "scope": "Permanent native IdentityBasis/hash oracles",
+      "basis": "§10.1/annex; nativepeerproved7pairs/hashseeds, repositoryusesfixedDTOcontext/repeatedsameconstruction.",
+      "solution": "Add productionnativecases for7reachablepairs with genuinefixedRAWandfourdocumentidentities, literalindependentexpectedhashes anddifferentin-memorycategoryvisitorders/hashseeds. Keep2impossiblepairsrefused.",
+      "acceptance": "Compare sameRAWbytes/context acrossvisits; do notchangeRAWrow/filebytes thenexpectsameplan_key (RAWchecksumisbound). Do notuseannexdocumentaryprojectionhashesasproductionplanhashes or deriveexpectedusingfunctionundertest."
+    },
+    {
+      "id": "MINOR-5",
+      "severity": "MINOR",
+      "disposition": "PARTIALLY_ACCEPTED",
+      "scope": "Special-position invalid context vs zero overlap",
+      "basis": "Unknownaltloc/context mustnotbe silentlyzero; however01isnot malformedmerelybyspelling underfrozenintegersemantics/officialtype. Currentstr(model)comparison misclassifies anumericallymatchingmodel.",
+      "solution": "Validate rawintegermodel token andcompareits numericvalue tosource/resolvedmodel whilepreservingtoken. Refuse genuinelyinvalid/unresolvablecontext/altloc; keep legitimateknownothermodel/removedcontexts withzero overlap. Do notadd canonical1-onlyinteger rule.",
+      "acceptance": "01/+1model1context matches asinteger; quoted/noninteger/nonpositive modelsrefuse. Nonexistentaltloc refuses; validothermodel/removedandcurrentoverlap/1-1-3controls preserved. Explain source-modelavailabilityratherthan assumingzerooverlapimpliesinvalidity."
+    },
+    {
+      "id": "MINOR-6",
+      "severity": "MINOR",
+      "disposition": "ACCEPTED",
+      "scope": "Real-source NCS full-pipeline evidence",
+      "basis": "§23requiresNCSoutcome fromreal-sourceentry; 1A2Pfullpipeline fails earlieronsymmetry, so isolatedguardproof alone insufficient.",
+      "solution": "Prefer a qualifiedrealdeposition whoseNCS reachesfull021entry. Alternatively useanexplicitNCS-isolationderivative ofpinned1A2P under§23lineageallowance: retain original/operatorbytes, enumerate everyremovedblockingconnection/category, testoriginalexpectednegative and labelderivativehonestly. No productionruleexemption orfabricatedoperators.",
+      "acceptance": "RealNCSoperatorbytes reachfullmaterialize pipeline andproduce expectedNCSrefusal or auditablegiven/identityomission. Keep original1A2Pnegative/isolatedguardreference. Ifqualificationcannotbeproved, report preciseblocker; never labelaneditedfileintact or downgrade the case toanapprovedskip."
+    },
+    {
+      "id": "NOTE-1",
+      "severity": "NOTE",
+      "disposition": "ACCEPTED_CARRIED",
+      "scope": "Deposited whitespace",
+      "basis": "Peerwhitespacewarnings exclusively12CIF originals/derivatives; originalscientificbytesmustremainpinned.",
+      "solution": "Preserve alloriginalbytes; report source/testdiffchecks separately fromdepositiontrailingwhitespace.",
+      "acceptance": "No RAWwhitespace rewrite forgreencheck; newsource/testpatches clean."
+    },
+    {
+      "id": "NOTE-2",
+      "severity": "NOTE",
+      "disposition": "ACCEPTED_WITH_FACTUAL_CLARIFICATION",
+      "scope": "Versioned fixture inventory/lineage",
+      "basis": "Lineage/tokenidentity checkedbyreviewer. NOTE2prose calls57/73/50currentdownloads; nativep_reallog gives original60/76/55andtrimmed57/73/50for5I55/1PFE/3DG1 respectively.",
+      "solution": "Keep exactfixtures/checksums and distinguish original,trimmedandhistoricalGemmiinventory. Do notchangefrozencataloguetoacceptnewdepositionmetadata.",
+      "acceptance": "Newreport usesexplicitversion/filelabels,not conflatedcounts; legitimateUNSUPPORTED_CATEGORYand1PFEnegativepreserved."
+    },
+    {
+      "id": "NOTE-3",
+      "severity": "NOTE",
+      "disposition": "ACCEPTED_CARRIED_TO_CP3_GATE",
+      "scope": "Preflight/connection/catalogue error precedence",
+      "basis": "Peerobserves1PFEoriginal COVALENT_CUTbeforecatalogue, no explicitCP2violation; §16statesvalidationstageorder.",
+      "solution": "Preserve existingCP2orderunlessrequiredbyafix; carrydetailedserviceprecedence checktoCP3planning/review, withoutimplementingCP3now.",
+      "acceptance": "Do notassertalloriginals failbyunknowncategory; reportactualfirsterror. FutureCP3requiresseparateauthorization."
+    },
+    {
+      "id": "NOTE-4",
+      "severity": "NOTE",
+      "disposition": "ACCEPTED_PRESERVE",
+      "scope": "Nonconventional identity operator conservatism",
+      "basis": "2_555operator2identityexpressionstillnonidentityunderthefrozenprofile, consistentwithmatrix.",
+      "solution": "Preserve rule; do notgeneralizegeometricidentity equivalence orrelaxretained-image profile.",
+      "acceptance": "Matrix15cellsandbasiscontrolsremainunchanged exceptspecificquotednullfix."
+    }
+  ],
+  "architect_focus_attention": [
+    {
+      "id": "A42-01",
+      "prior_finding": "MINOR-4",
+      "observation": "New seed test calls pure build_materialization_plan via _source_context/_connection_scenario; no materialize_receptor_cif021/raw document integration. Seed changes alone do not prove a category/operator visit permutation occurred. Require peer assessment against frozen/accepted native proof obligation; not closed by report prose."
+    },
+    {
+      "id": "A42-02",
+      "prior_findings": [
+        "MAJOR-2",
+        "MINOR-5"
+      ],
+      "observation": "Report claims extended existing numerical tests/invalid special-position tests; AST shows existing materialization tests unchanged. Independently inspect exact permanent cases and run negatives, not function names. Absence of an added test function alone does not prove no coverage."
+    },
+    {
+      "id": "A42-03",
+      "prior_finding": "MINOR-6",
+      "observation": "Isolation derivative preserves all other bytes; peer must execute actual pipeline and judge source NCS coverage under frozen section 23; lineage alone is insufficient."
+    }
+  ],
+  "integer_interpretation_to_confront": "Raw ASCII [+-]?[0-9]+, modelvalue>0 and formalchargeinteger/null; quotednumericvaluesinvalid. +1/01are not invalid merelybyspelling; compare numericmodelvalue butpreserverawtoken. Not applicable tooperator/chemical/nativeidentifiers whose equality remains exact.",
+  "review_requirements": [
+    "Verify all input identities against exact Git blobs and frozen package. Read receipt/reconciliation, original independent findings/CSV and actual correction delta; inherited full normative materials remain authoritative.",
+    "Dispose of every MAJOR-1..7, MINOR-1..6 and NOTE-1..4 separately: CLOSED/PARTIAL/OPEN with precise production function and independently observed behavior. Architect acceptance/implementer report is not independent closure.",
+    "MAJOR-1: actual Gemmi Item.frame detects indented/uppercase frames; quoted/multiline frame-like text survives. Preserve no-silent-content-loss rule and no handwritten CIF parser.",
+    "MAJOR-2: raw quoted numbers refused for coordinates/occupancy/B/NCS/anisotrop and formal_charge; integer models positive; compare unquoted +1/01 as integer values, preserve tokens. Evaluate architect qualification from frozen contract/primary sources explicitly, not as prior reviewer agreement.",
+    "MAJOR-3: real null versus quoted ?/. through native adapter and K=0/K>0 symmetry, source tokens retained. Preserve matrix15cells/identity precedence and forbidden mixed bases.",
+    "MAJOR-4: chem_comp/entry unknown tags, required tags, null/duplicate keys and singleton entry; original entry audit source_rows_key/coverage/source identity with generated output. Recheck output verification after tag ordering.",
+    "MAJOR-5: full branch list/link endpoints/scheme keys and mapping to observed occurrences, both endpoints/entities including null/absent/contradictory columns; no num invented from author sequence, no graph repair.",
+    "MAJOR-6: genuinely indistinguishable occurrence/atom/altloc refused; real A/B altloc alternatives valid. Inspect shared MINIMAL_CIF CA->CB helper change and effects on all earlier cases; no hidden test weakening.",
+    "MAJOR-7: narrow typed RAW/parse/adapter errors with frozen code/phase/cause, genuine installed version versus source parser identity; no broad wrapping and original KI/SystemExit instances.",
+    "MINOR-1/2: alphabetical serialized tags without atom/token/order mutation; actual four metadata-document bytes and RAW checksums in native integrations, no placeholder snapshot proof or invented CP3 readers.",
+    "MINOR-3: permanent fourteen cases (7 actual boundaries x KI/SystemExit), correct monkeypatch namespace, exact instance/code, no retry or unrelated early failure.",
+    "MINOR-4 and A42-01: distinguish pure planner seed/golden proof from actual native seven-pair pipeline with fixed real RAW/metadata. Independently recompute literal envelopes/hashes and compare genuinely different relevant in-memory visits/seeds; do not require equal hashes for different RAW bytes. Assess remaining accepted obligation, not only green subprocess tests.",
+    "MINOR-5 and A42-02: positive +1/01 numeric context, malformed/quoted/nonpositive model and nonexistent altloc refusals; legitimate known other-model/removed zero-overlap unchanged. Verify permanent cases in source, not report prose or names.",
+    "MINOR-6 and A42-03: execute real-source 1A2P isolation derivative through actual full materialize function, retain genuine NCS bytes and original negative; judge section23 sufficiency and every provenance edit honestly; no invented intact-entry claim.",
+    "Keep four NOTES, original/trimmed inventories distinct, original deposited whitespace intact, conservative operator2 and CP3-specific preflight precedence carry-forward without implementing CP3.",
+    "Revisit prior fifteen PARTIAL scenarios with exact production/assertion/fixture outcomes; preserve prior64covered unless concrete regression. Inherit previous CSV and publish a new79row matrix with disposition evidence; scenario count is not pytest item count.",
+    "Preserve CP1/92 tests/13 goldens/R1/3 NOTES, late imports and no scientific promotion. New functions no removal is supporting static evidence, not full regression proof.",
+    "Reconcile 1664->1698 (+34): 15 new functions =13 simple +14 interruption +7 basis cases. Check actual collection/node IDs and source, no accidental duplicates/lost tests. 248focus/121020/1693+5 are supplied Windows numbers until independently run.",
+    "Run native Gemmi0.7.5 tests independently when available in isolated external environment; report Python/dependencies/OS, all commands/skips/failures. No global install, dependency pin/pyproject changes, unverified scripts or native-stub proof. Reuse official pinned build method already evidenced if permitted by environment. If unavailable, report limitation without pretending native closure.",
+    "Check code Git diff/show whitespace if checkout available; original scientific CIF trailing spaces are not an instruction to normalize RAW. Separate genuine environment-only failures from regressions using exact baseline evidence when needed; avoid broad redundant full reruns.",
+    "Conclude whether owner CP2 decision is ready. Reviewer does not approve checkpoint on behalf of owner, authorize CP3, implement corrections, or activate another agent."
+  ],
+  "normative_scenarios": [
+    "T021-041",
+    "T021-042",
+    "T021-043",
+    "T021-044",
+    "T021-045",
+    "T021-046",
+    "T021-047",
+    "T021-048",
+    "T021-049",
+    "T021-050",
+    "T021-051",
+    "T021-052",
+    "T021-053",
+    "T021-054",
+    "T021-055",
+    "T021-056",
+    "T021-057",
+    "T021-058",
+    "T021-059",
+    "T021-060",
+    "T021-061",
+    "T021-062",
+    "T021-063",
+    "T021-064",
+    "T021-065",
+    "T021-066",
+    "T021-067",
+    "T021-068",
+    "T021-069",
+    "T021-070",
+    "T021-071",
+    "T021-072",
+    "T021-073",
+    "T021-074",
+    "T021-075",
+    "T021-076",
+    "T021-077",
+    "T021-078",
+    "T021-079",
+    "T021-080",
+    "T021-081",
+    "T021-082",
+    "T021-083",
+    "T021-084",
+    "T021-085",
+    "T021-086",
+    "T021-087",
+    "T021-088",
+    "T021-089",
+    "T021-090",
+    "T021-141",
+    "T021-142",
+    "T021-143",
+    "T021-144",
+    "T021-145",
+    "T021-146",
+    "T021-147",
+    "T021-148",
+    "T021-149",
+    "T021-150",
+    "T021-151",
+    "T021-152",
+    "T021-153",
+    "T021-154",
+    "T021-155",
+    "T021-156",
+    "T021-157",
+    "T021-158",
+    "T021-162",
+    "T021-164",
+    "T021-165",
+    "T021-166",
+    "T021-167",
+    "T021-168",
+    "T021-169",
+    "T021-170",
+    "T021-171",
+    "T021-172",
+    "T021-173"
+  ],
+  "normative_scenario_count": 79,
+  "previous_partial_scenarios": [
+    "T021-041",
+    "T021-062",
+    "T021-067",
+    "T021-072",
+    "T021-073",
+    "T021-074",
+    "T021-082",
+    "T021-084",
+    "T021-085",
+    "T021-087",
+    "T021-088",
+    "T021-154",
+    "T021-157",
+    "T021-158",
+    "T021-173"
+  ],
+  "previous_coverage_reference": {
+    "covered": 64,
+    "partial": 15,
+    "gap": 0
+  },
+  "supplied_evidence_reference_only": {
+    "focus_passed": 248,
+    "regression020_passed": 121,
+    "full_passed": 1693,
+    "full_skipped": 5,
+    "os": "Windows 11",
+    "python": "3.14.7",
+    "gemmi": "0.7.5",
+    "pydantic": "2.13.5",
+    "reexecuted_by_architect": false
+  },
+  "architect_execution_limits": {
+    "python": "3.12.14",
+    "pydantic": "2.13.4",
+    "gemmi": false,
+    "rdkit": false,
+    "pytest": false,
+    "native_executed": false,
+    "pytest_executed": false,
+    "pure_probes_normal_and_optimized": true
+  },
+  "suggested_commands": [
+    "python -B -m pytest --collect-only -q",
+    "python -B -m pytest -p no:cacheprovider tests/test_receptor_parsing.py tests/test_receptor_materialization.py -q -rs",
+    "python -B -m pytest -p no:cacheprovider tests/test_receptor_inspection.py tests/test_receptor_selection.py tests/test_receptor_resolution.py tests/test_receptor_registry.py tests/test_receptor_service.py -q -rs",
+    "python -B -m pytest -p no:cacheprovider -q -rs",
+    "git diff --check",
+    "git diff --name-status ea8dac9cdc203c337d7f3f9947b54042291f7484..HEAD",
+    "git diff --name-status 08b797e0985e123ffd4d7ca7e5a5e8f040e63851..HEAD",
+    "git show --check"
+  ],
+  "suggested_governance_output_branch": "claude/021-cp2-focal-review-20261129",
+  "output_branch_rule": "Own new branch starts at exact new dispatch SHA. Document any session-enforced claude prefix; preserve all existing branches/docs. Ordinary additive commit/push only, verify remote commit/paths. No automatic PR.",
+  "allowed_governance_output_paths": [
+    "increments/021/43-checkpoint2-focal-review/CLAUDE_INCREMENT_021_CHECKPOINT2_FOCAL_REVIEW.md",
+    "increments/021/43-checkpoint2-focal-review/evidence/claude-*"
+  ],
+  "required_output": [
+    "New reasoned review with individual17dispositions, concrete regressions/limits and verdict APPROVE or APPROVE_WITH_NOTES or REQUEST_CHANGES; no owner approval inference",
+    "New independent79scenario matrix with evidence and inherited64coverage clearly distinguished",
+    "Own native/probe/test commands and outcomes, supplied Windows evidence separately; no false collection/test claims",
+    "Full output identities manifest (size/LF/SHA256 and Git blob identity where available), file links and exact remote commit/branch",
+    "READY FOR OWNER CP2 DECISION YES/NO; CHECKPOINT2 APPROVED NO; CP3 AUTHORIZED NO; 020A STAND-BY; no code/main changes"
+  ],
+  "next_actor_after_delivery": "codex-architect receives independent focal report; owner decides CP2 only if readiness established",
+  "checkpoint2_approved": false,
+  "ready_for_owner_cp2_decision": false,
+  "cp3_implementation_authorized": false,
+  "cp4_implementation_authorized": false,
+  "final_specification_frozen": true,
+  "increment020a": "STAND-BY",
+  "automated_dispatch": false,
+  "restrictions": [
+    "Code/source/tests/frozen docs read-only; external copies for tests only; no corrective implementation",
+    "No STATUS/tasks/central files/historical review edits by reviewer",
+    "No PR/merge/main/config/tag/release/force/rebase/amend/reset/clean/stash or protected local item access",
+    "No new chemical scope, CP3 storage/service or CP4 CLI; no automatic agent activation",
+    "No requirement to run Windows in a Linux review; preserve actual Windows gates for stages that require them"
+  ]
+}
