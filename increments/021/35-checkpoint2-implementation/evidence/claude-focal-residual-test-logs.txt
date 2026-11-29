@@ -1,0 +1,208 @@
+# 021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS — execução real do implementador (Linux), 29/11/2026
+# Tudo abaixo foi executado nesta sessão na nuvem. Nada aqui é execução Windows.
+
+## Ambiente
+Linux-6.18.44-fc-v880-x86_64-with-glibc2.39; CPython 3.13.18 (venv descartável fora do repositório, criado com uv)
+gemmi==0.7.5 (wheel nativo PyPI cp313-manylinux_2_28_x86_64, sem stub); rdkit==2026.3.6; pydantic 2.14.4 / pydantic-core 2.50.5; pytest 9.2.0; PyYAML 6.0.4; typer 0.29.3
+Projeto instalado em modo editável sem dependências (uv pip install --no-deps -e). pyproject/pins não alterados.
+
+## Código
+$ git diff --name-status 2410e122..HEAD
+M	src/molecular/receptor_materialization.py
+M	src/molecular/receptor_parsing.py
+M	tests/test_receptor_materialization.py
+M	tests/test_receptor_parsing.py
+$ git diff --name-status ea8dac9..HEAD
+     19 A tests/fixtures/receptor_materialization/<fixture>
+      1 M src/molecular/receptor_materialization.py
+      1 M src/molecular/receptor_parsing.py
+      1 M tests/test_receptor_materialization.py
+      1 M tests/test_receptor_parsing.py
+$ git diff --name-status 08b797e..HEAD (grouped)
+      1 A	src/molecular/receptor_materialization.py
+     19 A	tests/fixtures/receptor_materialization/<fixture>
+      1 A	tests/test_receptor_materialization.py
+      1 M	src/molecular/receptor_parsing.py
+      1 M	tests/test_receptor_parsing.py
+$ git diff --check 2410e122..HEAD
+clean
+$ git show --check HEAD
+clean
+$ git rev-parse HEAD HEAD^
+3390550c2c8c3b7b9d7921f9e4acc47266ffefb7
+2410e1220febd79cfc81f348720429bb1ac28cfe
+
+## Coleta
+$ python -B -m pytest --collect-only -q
+tests/test_transformation_registry.py::test_remove_state_transformation_best_effort_never_touches_states
+
+1795 tests collected in 2.40s
+(parent 2410e122 no mesmo ambiente: 1698 coletados; +97 nós novos, 0 removidos — lista em claude-focal-residual-added-node-ids.txt)
+
+## Foco
+$ python -B -m pytest -p no:cacheprovider tests/test_receptor_parsing.py tests/test_receptor_materialization.py -q -rs
+........................................................................ [ 62%]
+........................................................................ [ 83%]
+.........................................................                [100%]
+345 passed in 22.21s
+(parent 2410e122 no mesmo ambiente: 248 passed)
+
+## Regressão 020
+$ python -B -m pytest -p no:cacheprovider tests/test_receptor_inspection.py tests/test_receptor_selection.py tests/test_receptor_resolution.py tests/test_receptor_registry.py tests/test_receptor_service.py -q -rs
+........................................................................ [ 59%]
+.................................................                        [100%]
+121 passed in 0.71s
+
+## Suíte completa
+$ python -B -m pytest -p no:cacheprovider -q -rs
+E         + resolution_failed
+SKIPPED [1] tests/test_application.py:1809: only meaningful in a base install without the rdkit extra
+SKIPPED [1] tests/test_application.py:1847: only meaningful in a base install without the rdkit extra - when rdkit is genuinely installed, molecular.cli's existing import of molecular.application legitimately (and correctly) pulls rdkit into sys.modules on a real import, which is not the same thing as this codebase's own modules writing `import rdkit` outside rdkit_tautomer.py
+SKIPPED [1] tests/test_cli.py:4250: requires an environment without RDKit
+SKIPPED [1] tests/test_cli.py:4303: requires an environment without RDKit
+91 failed, 1700 passed, 4 skipped in 35.65s
+
+### Comparação nó a nó com o parent 2410e122 (mesmo ambiente, junit xunit1)
+parent: 1603 passed / 91 failed / 4 skipped (1698)
+HEAD 3390550: 1700 passed / 91 failed / 4 skipped (1795)
+nós comuns com desfecho alterado: 0; nós novos: 97, todos passed; nós removidos: 0
+conjunto de 91 falhas idêntico ao do parent; por módulo: test_atomic 65, test_promotion_service 25, test_cli 1
+causas (mensagens junit): RawArtifactNoFollowUnavailableError 'This platform is not Windows; Route B endurecida...' (Route B só validada em Windows/NTFS),
+FileNotFoundError 'cmd' (8, binário Windows), atributos de arquivo não reportados (1), e falhas de promoção/CLI derivadas da mesma Route B indisponível.
+Diferença em relação ao parecer independente (67 falhas, 1603 coletados): lá RDKit estava ausente (2 módulos não coletados, 2 falhas CLI por rdkit);
+aqui RDKit 2026.3.6 está instalado, então 95 nós a mais são coletados e as falhas ambientais passam a incluir test_promotion_service.
+Números Windows 1693 passed / 5 skipped são evidência fornecida anteriormente, não executada aqui.
+
+### Falhas ambientais (node ids)
+tests.test_atomic::test_all_ancestors_preserved_final_file_diverges
+tests.test_atomic::test_ancestor_chain_redirected_outside_root_rejected
+tests.test_atomic::test_ancestor_removed_and_recreated_same_name_changes_identity
+tests.test_atomic::test_ancestor_swapped_after_open_before_read_is_detected
+tests.test_atomic::test_ancestor_swapped_before_open_is_detected
+tests.test_atomic::test_ancestor_swapped_during_read_is_detected_post_read
+tests.test_atomic::test_append_in_place_detected_via_size_mismatch
+tests.test_atomic::test_checksum_computed_from_bytes_read_not_from_snapshot_file
+tests.test_atomic::test_checksum_failure_removes_staging_leaves_no_trace
+tests.test_atomic::test_destination_indeterminate_lstat_error_message_never_leaks_path
+tests.test_atomic::test_destination_platform_check_runs_before_any_write
+tests.test_atomic::test_failure_during_staging_write_removes_only_own_staging
+tests.test_atomic::test_final_file_content_swapped_between_open_and_read_caught_by_checksum
+tests.test_atomic::test_final_file_identity_preserved_ancestor_diverges
+tests.test_atomic::test_final_file_swapped_between_pre_open_capture_and_open_is_detected
+tests.test_atomic::test_happy_path_creates_verified_snapshot
+tests.test_atomic::test_major02_attempt_directory_reparse_immediately_after_creation_rejected
+tests.test_atomic::test_major02_attempt_directory_replaced_by_junction_before_staging_rejected
+tests.test_atomic::test_major02_attempt_directory_substituted_before_publish_detected
+tests.test_atomic::test_major02_exclusive_part_collision_rejected
+tests.test_atomic::test_major02_full_normal_chain_created_and_snapshot_succeeds
+tests.test_atomic::test_major02_preexisting_reparse_point_at_attempt_path_rejected
+tests.test_atomic::test_major02_project_dir_junction_rejected
+tests.test_atomic::test_major02_promotion_snapshots_junction_rejected_nothing_created_outside
+tests.test_atomic::test_major02_promotion_snapshots_substituted_between_validation_and_publish_detected
+tests.test_atomic::test_major02_rejection_leaves_everything_preexisting_untouched
+tests.test_atomic::test_major02_scientific_junction_rejected_nothing_created_outside
+tests.test_atomic::test_major02_scientific_substituted_between_validation_and_publish_detected
+tests.test_atomic::test_major02_shared_components_reused_across_two_attempts
+tests.test_atomic::test_major02_sibling_prefix_collision_outside_project_rejected
+tests.test_atomic::test_mutation_via_other_hardlink_before_open_is_caught_by_checksum
+tests.test_atomic::test_publication_conflict_os_error_message_never_leaks_path
+tests.test_atomic::test_publication_race_lost_winner_file_survives
+tests.test_atomic::test_raw_artifact_untouched_after_successful_snapshot
+tests.test_atomic::test_raw_artifact_with_existing_hardlink_succeeds_normally
+tests.test_atomic::test_raw_side_failure_before_staging_creation_leaves_no_trace
+tests.test_atomic::test_rejects_backslash_in_canonical_path
+tests.test_atomic::test_rejects_directory_as_final_path
+tests.test_atomic::test_rejects_dot_and_dotdot_components
+tests.test_atomic::test_rejects_drive_relative_path
+tests.test_atomic::test_rejects_empty_path
+tests.test_atomic::test_rejects_junction_as_intermediate_ancestor
+tests.test_atomic::test_rejects_junction_as_root_ancestor
+tests.test_atomic::test_rejects_missing_raw_file
+tests.test_atomic::test_rejects_posix_absolute_path
+tests.test_atomic::test_rejects_reparse_point_ancestor_via_injection
+tests.test_atomic::test_rejects_reparse_point_final_file_via_injection
+tests.test_atomic::test_rejects_unc_path
+tests.test_atomic::test_rejects_windows_drive_absolute_path
+tests.test_atomic::test_rejects_wrong_input_id_prefix
+tests.test_atomic::test_same_size_in_place_content_mutation_caught_by_checksum
+tests.test_atomic::test_sharing_violation_error_never_leaks_absolute_path
+tests.test_atomic::test_sibling_prefix_collision_rejected_end_to_end
+tests.test_atomic::test_snapshot_absent_entirely_after_mid_read_failure
+tests.test_atomic::test_snapshot_path_directory_rejected_directory_intact
+tests.test_atomic::test_snapshot_path_equal_to_raw_rejected_raw_untouched
+tests.test_atomic::test_snapshot_path_hardlink_to_raw_rejected_both_untouched
+tests.test_atomic::test_snapshot_path_removed_on_failure
+tests.test_atomic::test_snapshot_path_symlink_to_raw_rejected_without_following
+tests.test_atomic::test_snapshot_path_with_stale_preexisting_content_rejected_untouched
+tests.test_atomic::test_snapshot_publication_success_leaves_no_staging_leftover
+tests.test_atomic::test_snapshot_publication_uses_exclusive_link_never_replace
+tests.test_atomic::test_staging_creation_os_error_message_never_leaks_path
+tests.test_atomic::test_truncation_in_place_detected_via_size_mismatch
+tests.test_atomic::test_unsafe_path_error_never_includes_absolute_path
+tests.test_cli::test_ligand_promote_end_to_end_real_rdkit_flow
+tests.test_promotion_service::test_partial_acquisition_compensated_in_reverse_order_on_state_claim_loss
+tests.test_promotion_service::test_promote_activity_logging_failure_never_breaks_a_successful_promotion
+tests.test_promotion_service::test_promote_entity_created_state_registration_fails_compensates_entity
+tests.test_promotion_service::test_promote_execution_persistence_failure_uses_wrapper
+tests.test_promotion_service::test_promote_fails_on_incompatible_preexisting_entity
+tests.test_promotion_service::test_promote_fails_on_preexisting_state_without_promotion_record
+tests.test_promotion_service::test_promote_fails_when_raw_checksum_diverges_before_scientific_write
+tests.test_promotion_service::test_promote_keyboard_interrupt_after_publication_propagates_without_compensation
+tests.test_promotion_service::test_promote_keyboard_interrupt_during_resolution_propagates
+tests.test_promotion_service::test_promote_mark_resolved_and_fallback_both_fail_raises_persistence_error
+tests.test_promotion_service::test_promote_mark_resolved_failure_falls_back_to_resolution_failed
+tests.test_promotion_service::test_promote_publication_record_conflict_while_holding_reservation_is_consistency_error
+tests.test_promotion_service::test_promote_residuals_recorded_when_compensation_cannot_confirm_removal
+tests.test_promotion_service::test_promote_resulting_state_accepted_by_enumerate_tautomers
+tests.test_promotion_service::test_promote_retry_different_ids_fails
+tests.test_promotion_service::test_promote_retry_same_ids_reuses_record
+tests.test_promotion_service::test_promote_semantic_key_changed_with_revision_succeeds
+tests.test_promotion_service::test_promote_semantic_key_changed_without_revision_fails
+tests.test_promotion_service::test_promote_state_created_publication_fails_compensates_entity_and_state
+tests.test_promotion_service::test_promote_status_persistence_fails_after_commit_raises_persistence_error_not_execution_failed
+tests.test_promotion_service::test_promote_success_creates_new_entity_and_state
+tests.test_promotion_service::test_promote_success_records_started_and_success_activity
+tests.test_promotion_service::test_promote_success_reuses_compatible_preexisting_entity
+tests.test_promotion_service::test_release_failure_produces_typed_residual_not_silent_success
+tests.test_promotion_service::test_two_distinct_inputs_with_identical_raw_bytes_produce_independent_promotions
+
+## Prova de que os testes novos discriminam (testes novos contra o código do parent)
+$ PYTHONPATH=<git archive 2410e122>/src python -B -m pytest -p no:cacheprovider tests/test_receptor_parsing.py tests/test_receptor_materialization.py -q  (arquivos de teste de 3390550)
+31 failed, 314 passed in 22.12s
+FAILED tests/test_receptor_parsing.py::test_fr02_occurrence_without_label_or_auth_seq_is_typed_invalid_cif_plan
+FAILED tests/test_receptor_parsing.py::test_fr05_special_position_model_absent_from_source_refused
+FAILED tests/test_receptor_parsing.py::test_fr05_special_position_present_model_without_named_residue_refused
+FAILED tests/test_receptor_parsing.py::test_fr01_native_component_contradictions_refused[E3 1 BMA\nE3 2 NAG-1 E3 2 NAG C1 O1 1 BMA O4 HO4-C E3 BMA 1 C BMA 1 1 ?\nC E3 NAG 2 C NAG 2 2 ?-atoms0-list-and-scheme-swapped-vs-atoms]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_component_contradictions_refused[E3 1 NAG\nE3 2 BMA-1 E3 2 BMA C1 O1 1 NAG O4 HO4-C E3 NAG 1 C NAG 1 1 ?\nC E3 BMA 2 C BMA 2 2 ?-atoms1-atom-component-contradicts-scheme]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_component_contradictions_refused[E3 1 NAG\nE3 2 BMA-1 E3 2 BMA C1 O1 1 NAG O4 HO4-C E3 NAG 1 C NDG 1 1 ?\nC E3 BMA 2 C BMA 2 2 ?-atoms2-pdb-mon-id-contradicts-auth-comp-id]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_missing_or_ambiguous_mapping_refused[E3 1 NAG\nE3 2 BMA-C E3 NAG 1\nC E3 BMA 2-atoms0-scheme_columns0-declares no pdb_seq_num-scheme-without-pdb-seq-num-locator]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_missing_or_ambiguous_mapping_refused[E3 1 NAG\nE3 2 BMA-C E3 NAG 1 C NAG 501 1 ?\nC E3 BMA 2 C BMA 502 2 ?-atoms1-scheme_columns1-matches no '_pdbx_branch_scheme' row-auth-seq-num-not-aliased]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_missing_or_ambiguous_mapping_refused[E3 1 NAG\nE3 2 BMA-C E3 NAG 1 C NAG 01 1 ?\nC E3 BMA 2 C BMA 2 2 ?-atoms2-scheme_columns2-matches no '_pdbx_branch_scheme' row-author-id-not-numerically-normalized]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_missing_or_ambiguous_mapping_refused[E3 1 NAG\nE3 2 BMA-C E3 NAG 1 X NAG 1 1 ?\nC E3 BMA 2 C BMA 2 2 ?-atoms3-scheme_columns3-matches no '_pdbx_branch_scheme' row-pdb-asym-id-contradicts]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_missing_or_ambiguous_mapping_refused[E3 1 NAG\nE3 2 BMA-C E3 NAG 1 C NAG 1 1 A\nC E3 BMA 2 C BMA 2 2 ?-atoms4-scheme_columns4-matches no '_pdbx_branch_scheme' row-insertion-code-scheme-only]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_missing_or_ambiguous_mapping_refused[E3 1 NAG\nE3 2 BMA-C E3 NAG 1 C NAG 1 1\nC E3 BMA 2 C BMA 2 2-atoms5-scheme_columns5-declares no pdb_ins_code-insertion-code-without-scheme-column]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_missing_or_ambiguous_mapping_refused[E3 1 NAG\nE3 2 BMA-C E3 NAG 1 C NAG 1 1 ?\nC E3 BMA 2 C BMA 2 2 ?-atoms6-scheme_columns6-matches no '_pdbx_branch_scheme' row-retained-atom-missing-from-scheme]
+FAILED tests/test_receptor_parsing.py::test_fr01_native_missing_or_ambiguous_mapping_refused[E3 1 NAG\nE3 2 BMA\nE3 3 BMA-C E3 NAG 1 C NAG 1 1 ?\nC E3 BMA 2 C BMA 2 2 ?\nC E3 BMA 3 C BMA 2 3 ?-atoms7-scheme_columns7-maps ambiguously-ambiguous-same-component-two-nums]
+FAILED tests/test_receptor_parsing.py::test_fr06_connection_and_category_audit_share_one_struct_conn_row_identity
+FAILED tests/test_receptor_parsing.py::test_fr06_row_identity_preserves_raw_null_markers_and_partner_order
+FAILED tests/test_receptor_parsing.py::test_fr04_seven_native_pairs_stable_across_seeds_and_visit_permutation[T021-164]
+FAILED tests/test_receptor_parsing.py::test_fr04_seven_native_pairs_stable_across_seeds_and_visit_permutation[T021-166]
+FAILED tests/test_receptor_parsing.py::test_fr04_seven_native_pairs_stable_across_seeds_and_visit_permutation[T021-168]
+FAILED tests/test_receptor_parsing.py::test_fr04_seven_native_pairs_stable_across_seeds_and_visit_permutation[T021-169]
+FAILED tests/test_receptor_parsing.py::test_fr04_seven_native_pairs_stable_across_seeds_and_visit_permutation[T021-170]
+FAILED tests/test_receptor_parsing.py::test_fr04_seven_native_pairs_stable_across_seeds_and_visit_permutation[T021-171]
+FAILED tests/test_receptor_parsing.py::test_fr04_seven_native_pairs_stable_across_seeds_and_visit_permutation[T021-172]
+FAILED tests/test_receptor_materialization.py::test_identity_basis_plan_key_stable_across_hash_seeds[1_555-1_555-_no_tables()-T021-164]
+FAILED tests/test_receptor_materialization.py::test_identity_basis_plan_key_stable_across_hash_seeds[1_555-None-_no_tables()-T021-166]
+FAILED tests/test_receptor_materialization.py::test_identity_basis_plan_key_stable_across_hash_seeds[2_555-2_555-_WITH_OPERATOR_2-T021-168]
+FAILED tests/test_receptor_materialization.py::test_identity_basis_plan_key_stable_across_hash_seeds[2_555-None-_WITH_OPERATOR_2-T021-169]
+FAILED tests/test_receptor_materialization.py::test_identity_basis_plan_key_stable_across_hash_seeds[None-1_555-_no_tables()-T021-170]
+FAILED tests/test_receptor_materialization.py::test_identity_basis_plan_key_stable_across_hash_seeds[None-2_555-_WITH_OPERATOR_2-T021-171]
+FAILED tests/test_receptor_materialization.py::test_identity_basis_plan_key_stable_across_hash_seeds[None-None-_no_tables()-T021-172]
+FAILED tests/test_receptor_materialization.py::test_fr06_pure_connection_row_key_equals_category_audit_row_input
+Os testes FR-03 e os controles positivos FR-01/FR-05 passam também no parent: provam permanentemente comportamento que já existia (MAJOR-2 comportamento fechado pelo revisor).
+
+## Import tardio
+$ python -O -c "import sys, molecular.receptor_parsing, molecular.receptor_materialization; print(\"gemmi\" in sys.modules, \"rdkit\" in sys.modules)"
+False False
+assert em produção (receptor_materialization.py, receptor_parsing.py): 0

@@ -1,0 +1,131 @@
+{
+ "task_id": "021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS",
+ "author": "Claude implementer (separate session)",
+ "date": "2026-11-29",
+ "fr06_change": "ConnectionDecision.row_key envelope category 'struct_conn' -> '_struct_conn' (receptor_materialization.py resolve_connection_decisions)",
+ "pure_identity_basis_oracles_repinned": {
+  "test": "tests/test_receptor_materialization.py::test_identity_basis_plan_key_stable_across_hash_seeds",
+  "derivation": "claude-focal-residual-derive-pure7-oracles.py run with -I against a git-archive copy of parent 2410e122: parent dumps of PlanBinding/ConnectionDecision, row_key replaced by hand H envelope (category '_struct_conn', ordinal 0, tokens [{id,c1}]), connection_decisions_key and plan_key re-hashed by hand H; equals the new production values observed by the repository test",
+  "values": {
+   "T021-164": {
+    "old_plan_key": "8b90399dfd7314a14e04e25e78cdbeb9310421f68868c84e01e268abd3db3cbc",
+    "old_cdk": "cddb02770b4f65e7563dabaacc5ea48a5ca5562f56dc99c228ce56c401f097ad",
+    "old_row_key": "8f837e004bd79802cefb094e2fe61926cd423eea97e791c271506b4ba7b2a06f",
+    "new_row_key": "08e53b05801b24c95979b2d1a7f22794b77a10b1d2a5621d14872d22b2f6c0bb",
+    "new_cdk": "6b68da115ca34d84c54e966957af0ec343e8962c3150c8c21f3c53aa805508d6",
+    "new_plan_key": "0d1e4ec46864ae6898979998e17d6a75a83c120901cea3b45710a513cebd4add"
+   },
+   "T021-166": {
+    "old_plan_key": "f0f2ffe095e89d79665302ab034750a98cc08df80c80a4310040ceb9adcdd5cd",
+    "old_cdk": "336f7b930115e58c1019a0dce35ddd2fd9caa29b577b4c552cc58eff5d6ebce1",
+    "old_row_key": "8f837e004bd79802cefb094e2fe61926cd423eea97e791c271506b4ba7b2a06f",
+    "new_row_key": "08e53b05801b24c95979b2d1a7f22794b77a10b1d2a5621d14872d22b2f6c0bb",
+    "new_cdk": "3751e07232124157a54a13cca4874cbca70f4eda4b2e9968a08cfd5d49346611",
+    "new_plan_key": "909f3a7f2d9bbdf1d6e868ece3dc64723be34e1e9bcb735cd4f7eefde2ff5da8"
+   },
+   "T021-168": {
+    "old_plan_key": "85d884ce06c38f064aaa9ff1f102892dcd6f8c6eac34f9091648b0e2d95e500e",
+    "old_cdk": "96c9cd3548aa4a9821cfbf1e418a9aef32bacb64d1c6b74e4355ced143c407e5",
+    "old_row_key": "8f837e004bd79802cefb094e2fe61926cd423eea97e791c271506b4ba7b2a06f",
+    "new_row_key": "08e53b05801b24c95979b2d1a7f22794b77a10b1d2a5621d14872d22b2f6c0bb",
+    "new_cdk": "a08fd8ce24f2c3dd5aa696c0554acf99cccdb586b51ad7fed46098988de9e8b0",
+    "new_plan_key": "0179a0efd637d81c0025145107c359614e4c42aec153ecd8e7f6b8b773b7028c"
+   },
+   "T021-169": {
+    "old_plan_key": "d67189a9628daa11c34ddc549edc05eab942fb21f9142a90c7e59d26cd77dd2f",
+    "old_cdk": "d6ee379d70dd3a5e9c68c878973a16c42447a1642099006d4918d15f9171f27b",
+    "old_row_key": "8f837e004bd79802cefb094e2fe61926cd423eea97e791c271506b4ba7b2a06f",
+    "new_row_key": "08e53b05801b24c95979b2d1a7f22794b77a10b1d2a5621d14872d22b2f6c0bb",
+    "new_cdk": "1137f12a4698c0df37a3cca595bbdae89d5eb2b1e2151c8cbcf93327c71d82c1",
+    "new_plan_key": "2df4b6685880a744fd5172bb88658c98f4be36be446fe1182b49726b599b21aa"
+   },
+   "T021-170": {
+    "old_plan_key": "2b16a639d4c48d0ffc75482f3bfd26d26de4e690b1831199d9851ff88d6bcff5",
+    "old_cdk": "3a72266eb9c97ee9e3a5404d3906c6bfdb3808e551203bae8eba2e1bb1ef8cc2",
+    "old_row_key": "8f837e004bd79802cefb094e2fe61926cd423eea97e791c271506b4ba7b2a06f",
+    "new_row_key": "08e53b05801b24c95979b2d1a7f22794b77a10b1d2a5621d14872d22b2f6c0bb",
+    "new_cdk": "8a2a73128d211328f6647c3d561c4f3b922c49614436848a6b81d4165cfe425c",
+    "new_plan_key": "2db4421a3cd1922a0f9cf8fb28e454160f2bbe89d338b92d7fd4752a921963b0"
+   },
+   "T021-171": {
+    "old_plan_key": "51136c86f8705a47075a753f558c7462ef3a4800391da6c6e68cf7cf3dab3459",
+    "old_cdk": "fba77384b9e6ac3f6aed09384f255996a071ca8cde281b4afe8eddeb2fa907a0",
+    "old_row_key": "8f837e004bd79802cefb094e2fe61926cd423eea97e791c271506b4ba7b2a06f",
+    "new_row_key": "08e53b05801b24c95979b2d1a7f22794b77a10b1d2a5621d14872d22b2f6c0bb",
+    "new_cdk": "7299420f81d1e2d42d733cb0325031885795d8ff03f3c7c10eb889f99fa52294",
+    "new_plan_key": "cbef4e31e3b0f7fd3e52396045aa6a340b39f14c3df27cd071ed5887e84b1c97"
+   },
+   "T021-172": {
+    "old_plan_key": "fe5c52e551643323054b9659ea8f8ed74cc1fc3b0d682a434514d777ff75f433",
+    "old_cdk": "9aea81fb65bf82a6a212e2e01a4cbec532ab52aa6ca24a37681b34fe765b5754",
+    "old_row_key": "8f837e004bd79802cefb094e2fe61926cd423eea97e791c271506b4ba7b2a06f",
+    "new_row_key": "08e53b05801b24c95979b2d1a7f22794b77a10b1d2a5621d14872d22b2f6c0bb",
+    "new_cdk": "1eeaf59ba47225f3b32ac90e8d3a9daba414189b41d4d78aa9c866749daa6a18",
+    "new_plan_key": "1b45ca7534e6c4051e3c5c59863c4d7b702b3820cef0672f6ee53c386247d53a"
+   }
+  }
+ },
+ "fr04_native_goldens": {
+  "test": "tests/test_receptor_parsing.py::test_fr04_seven_native_pairs_stable_across_seeds_and_visit_permutation",
+  "derivation": "values from real pipeline at 3390550 (as-parsed, in-process), then cross-checked inside the permanent test by hand H: conn3/all row_keys from an independent Gemmi raw read of the RAW (category '_struct_conn', sorted lowercase tags, literal tokens), connection_decisions_key from dumped decisions, plan_key from dumped PlanBinding; identical across PYTHONHASHSEED 0/1/12345 and reversed DOM visit order",
+  "values": {
+   "T021-164": {
+    "raw_sha256": "5b21a07f4406cda8e000f46a6d2e6e06b87528702f1f4a37584a54d121191d4d",
+    "conn3_row_key": "12f8e04bf3b93b615497ada593835d12241401ed6366d00739bb38dac4dfb304",
+    "connection_decisions_key": "864c0377bcbc86d5e2babc52fc4605e01cce949c6941248b87a9049cee68ce27",
+    "plan_key": "1701162301b53313bc360a9e66593dbd6cecb5467e9040a5040e306f5b24d928",
+    "output_sha256": "4a03419721fc1b3c838a171ab8a99c544933b4c9838bb9140ff65281ce6d64cd"
+   },
+   "T021-166": {
+    "raw_sha256": "07936056e068563aa406edb715d01fec88cf511ef620d47ac6dfbb37ca9497ac",
+    "conn3_row_key": "2263a70b51be1994bee5282667eec3ddeb116aaded2401b0175f48634db4132d",
+    "connection_decisions_key": "c08f5ed3d2b43a49566823d83107d44c1cec7727af857062d32f4f10494a75e0",
+    "plan_key": "5106260c36a12a39203754c321ed8dd298e923663f5b8474f99164f8eb4f31e7",
+    "output_sha256": "527b31c920eff4d37b0614e8dd835feaac700f83f21d5900aa9033a51013578d"
+   },
+   "T021-168": {
+    "raw_sha256": "d4ea78bf097e666c04110377c3e74857fe4bd92dfc76bba92c567c4a333f0724",
+    "conn3_row_key": "5e536462e6e37da20436caad533afa8a91c10a5e55038ee05fdccf0933a936a4",
+    "connection_decisions_key": "11421a8cbbafc92a889900888ceb1ef74683021ee9aa8e40124fa44450762a24",
+    "plan_key": "d77eb3b9062b6f50bb8d1f0d61ccfdcf3dbd425855a23b1449bc17d39ea3eea4",
+    "output_sha256": "fcbdd4e370214c70f5e10a6b542cc0ee6185670b4c234773cdc545ddd6a2218f"
+   },
+   "T021-169": {
+    "raw_sha256": "c16b5904cbe7516e89737acb5b4fc0c96f206e32af010add2983f9e8577409d1",
+    "conn3_row_key": "5be9eb9ff8063b2ec479b58228b540b0c7331e093efa1b1622860db9d4582cc9",
+    "connection_decisions_key": "82a61e460ffbbeded607551aa2203baba13a89a0b737b1486074e8a5498d3c6b",
+    "plan_key": "0621ffdc2597334b5d81fbcba3139d12cfa207d3ab63c847e653843d5fee350d",
+    "output_sha256": "d806939e10dd5efbf6961434b8a6971bc572b9a3d224d3313b4cd965f0c3f727"
+   },
+   "T021-170": {
+    "raw_sha256": "fa67f61a99c1400828c345fac596c58f3bbb78ff3ba55e293a5decc77998006a",
+    "conn3_row_key": "087e9e74e32346ee3b1af18cc44cb906313bc51c9728fa08e949d3de27184f45",
+    "connection_decisions_key": "bc22d8839548cf61684521dcb8f90f703e65f8ad18e93eabbfec3d78238b508c",
+    "plan_key": "47761d04fd3b7c9a0b4f15ccb32de31e3845ba0cb3d29b7b41dcf0252342fe63",
+    "output_sha256": "b734265b115a93b5c9fd525f347737319da821f0b586d0edf19e983022db56ce"
+   },
+   "T021-171": {
+    "raw_sha256": "e7e91c6250647db3aefda0b2d91223f219dc173b28552c9ebd8de9f275159954",
+    "conn3_row_key": "204c43e3d36045498657333ddfecfd5f25592e39feac0c1feb4785f2c8cb1347",
+    "connection_decisions_key": "c7548eafed45c8dd8199051d3e5353052115a876849bd6f66bb313f6cbb3fba3",
+    "plan_key": "ebf010b57e66eb53af13ac196176a1cba9ac90b42abfb7ed1e75fbf998a25cae",
+    "output_sha256": "426627a9f321558b26dadf8e206fdb2dd068f9e4b866f9ec110df44ad1aa9a29"
+   },
+   "T021-172": {
+    "raw_sha256": "f83b22ea0a61ed4be4817fcf6398c2d1ec7c0ccf5d8ba0fa6191f87c9a9eea24",
+    "conn3_row_key": "2e03894b30b0c5938f8c3d1d555706c604a8c6ef3cfbdd3b07586adff24f0ed4",
+    "connection_decisions_key": "0fc39d51012a92c536b5d7f5724a260e21c322402caef5096b74f7d606b78b4a",
+    "plan_key": "90f50c2568042a41a24cac1747715f216bcc69156c81db829ec285552c9dcfce",
+    "output_sha256": "0e55a8a0445f0a7d13b571b7817c71b9a2c3b915ea767e5daa70d2eb5ed02c9b"
+   }
+  }
+ },
+ "fr06_pure_golden": {
+  "test": "tests/test_receptor_materialization.py::test_fr06_pure_connection_row_key_equals_category_audit_row_input",
+  "source_context_key": "0000000000000000000000000000000000000000000000000000000000000009",
+  "row_key": "66143f5ed1037befe48684b69506e5d1e3a6448d73bbc58246560e37d7e7fdc6",
+  "derivation": "H({kind:'receptor-materialization-source-row',version:'1.0',source_context_key,category:'_struct_conn',ordinal:0,tokens:[{tag:'id',token:'c1'}]}) computed by a standalone python3 one-liner"
+ },
+ "cp1_goldens": "13 CP1 goldens unchanged: no CP1 test or literal edited; all CP1 tests pass (focus suite 345/345)",
+ "other_cp2_hashes": "No other pinned CP2 literal changed; no category other than _struct_conn row envelope touched"
+}
