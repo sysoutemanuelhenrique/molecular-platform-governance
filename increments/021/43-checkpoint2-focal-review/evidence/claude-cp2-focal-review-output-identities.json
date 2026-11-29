@@ -1,0 +1,114 @@
+{
+ "task_id": "021-CHECKPOINT2-FOCAL-REVIEW",
+ "role": "claude-independent-reviewer",
+ "date": "2026-11-29",
+ "branch": "claude/021-cp2-focal-review-20261129",
+ "parent_commit": "60b00b772097a28b638ace97ec6f4bb1cd07d21b",
+ "code_reviewed": {
+  "repository": "sysoutemanuelhenrique/molecular-platform",
+  "branch": "feature/increment-021-receptor-materialization",
+  "commit": "2410e1220febd79cfc81f348720429bb1ac28cfe",
+  "parent": "a807b03f44089eb3cbacc14f871b63689a21aec9"
+ },
+ "verdict": "REQUEST_CHANGES",
+ "ready_for_owner_cp2_decision": false,
+ "checkpoint2_approved": false,
+ "cp3_authorized": false,
+ "increment020a": "STAND-BY",
+ "scenario_counts": {
+  "covered": 78,
+  "partial": 1,
+  "gap": 0
+ },
+ "note": "This manifest does not list itself; its own identity is reported in the publication receipt.",
+ "outputs": [
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/CLAUDE_INCREMENT_021_CHECKPOINT2_FOCAL_REVIEW.md",
+   "size_bytes": 20745,
+   "lines_lf": 230,
+   "sha256": "030cd02f3df197700ea7d0bd21070d9a27f00c6bc9b11e17329508f20fef2672",
+   "git_blob_sha": "609e3a90e8b240cc3dcf144b347991dd72cfdc6d",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-cp2-focal-review-added-node-ids.txt",
+   "size_bytes": 4491,
+   "lines_lf": 34,
+   "sha256": "a93ebcc3cbb1745c6ee9e88fe86d8b38926a7c029f9ea1d872d366b747cdb5f0",
+   "git_blob_sha": "e3ca348734978592dcf304ea23901125dfb490bd",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-cp2-focal-review-commands-and-environment.txt",
+   "size_bytes": 5121,
+   "lines_lf": 53,
+   "sha256": "1a1d85a6d8fa51308fd523e22adccb462161afef14e864d54fb72ce604126720",
+   "git_blob_sha": "458ed45aea0490ca78c1d916694ecbfac15e5d30",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-cp2-focal-review-native-probes.json",
+   "size_bytes": 90355,
+   "lines_lf": 2602,
+   "sha256": "b54669723352595157f57557022bf21df47cd60c60e59d51bed07dd955b77001",
+   "git_blob_sha": "d1ad1f407865ad03a385a7af31d2d279c35121d6",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-cp2-focal-review-scenario-matrix.csv",
+   "size_bytes": 26766,
+   "lines_lf": 80,
+   "sha256": "60fefe2ce1aa36f44257525d476787e5cc0297fb1932837ee7e0cbc6a83a47f6",
+   "git_blob_sha": "da35f70c257c3be71e67b95f98aa2f298aef14bd",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-probe-harness.py",
+   "size_bytes": 2177,
+   "lines_lf": 54,
+   "sha256": "4e3968a3cf65ecb4f104cf470dfb60c050fff553fa4e960943b2c2d28cc077a9",
+   "git_blob_sha": "4e74f2ed0264840594e3b72fa940e069853914ff",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-probe-probe_basis7.py",
+   "size_bytes": 5335,
+   "lines_lf": 93,
+   "sha256": "74ba62f61997da992da2aa68dbe4878e69b9da82734c9e2065ef17701a7b0ec0",
+   "git_blob_sha": "8d9e74c6a55a5bccbfcd380c57240a9ac0d03c53",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-probe-probe_escape.py",
+   "size_bytes": 1687,
+   "lines_lf": 22,
+   "sha256": "bee171cd154b42a2bfcc36c9eb3b81df5c43450675909bec2ec88ab205b164f0",
+   "git_blob_sha": "3d3138ad7b4aa02c712601a617de25d6de171295",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-probe-probe_interrupt.py",
+   "size_bytes": 1796,
+   "lines_lf": 34,
+   "sha256": "49eafbb163b035483568507adafaff70a895e69e28f2187282ffa7760b18b5b1",
+   "git_blob_sha": "427f9deda442fbf6b2a9459d68ce3d1902509a15",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-probe-probes_major.py",
+   "size_bytes": 11098,
+   "lines_lf": 190,
+   "sha256": "105f476472ec4f371e042062dbd443ce97b67dbd2b657aa95df4a234d66af303",
+   "git_blob_sha": "f18eeb412d6ada15e86a8eb79f12bc09cf08d178",
+   "crlf": false
+  },
+  {
+   "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-probe-probes_more.py",
+   "size_bytes": 12932,
+   "lines_lf": 223,
+   "sha256": "7718652657ad0cdd888b2a70b70a699abffff412eac5d4591bfc90767c663380",
+   "git_blob_sha": "a2f1664c5e65d6b9f7a4ca4c2e1d8f35081df6fc",
+   "crlf": false
+  }
+ ]
+}

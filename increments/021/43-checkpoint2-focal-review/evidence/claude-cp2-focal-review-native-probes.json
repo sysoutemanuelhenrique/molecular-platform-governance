@@ -1,0 +1,2603 @@
+{
+ "note": "Reviewer-owned native probes, Linux x86_64, Python 3.13.18, Gemmi 0.7.5 built from pin 5cc1c23 (nanobind v2.9.2), code = git archive 2410e122 (read-only external copy). Outcome = real materialize_receptor_cif021 result; plan objects omitted for size.",
+ "probes_major": {
+  "gemmi": "0.7.5",
+  "python": "3.13.18",
+  "results": [
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "CifSaveFrameRejectedError",
+    "msg": "RAW content declares a CIF save frame 'fr'",
+    "id": "M1-lower-col0",
+    "finding": "MAJOR-1",
+    "expected": "REFUSED ExecutionError INVALID_CIF/parse cause CifSaveFrameRejectedError"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "CifSaveFrameRejectedError",
+    "msg": "RAW content declares a CIF save frame 'fr'",
+    "id": "M1-upper",
+    "finding": "MAJOR-1",
+    "expected": "REFUSED ExecutionError INVALID_CIF/parse cause CifSaveFrameRejectedError"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "CifSaveFrameRejectedError",
+    "msg": "RAW content declares a CIF save frame 'Fr'",
+    "id": "M1-mixed",
+    "finding": "MAJOR-1",
+    "expected": "REFUSED ExecutionError INVALID_CIF/parse cause CifSaveFrameRejectedError"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "CifSaveFrameRejectedError",
+    "msg": "RAW content declares a CIF save frame 'fr'",
+    "id": "M1-indented",
+    "finding": "MAJOR-1",
+    "expected": "REFUSED ExecutionError INVALID_CIF/parse cause CifSaveFrameRejectedError"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "CifSaveFrameRejectedError",
+    "msg": "RAW content declares a CIF save frame 'fr'",
+    "id": "M1-tab-upper",
+    "finding": "MAJOR-1",
+    "expected": "REFUSED ExecutionError INVALID_CIF/parse cause CifSaveFrameRejectedError"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "CifSaveFrameRejectedError",
+    "msg": "RAW content declares a CIF save frame 'e'",
+    "id": "M1-empty-frame",
+    "finding": "MAJOR-1",
+    "expected": "REFUSED ExecutionError INVALID_CIF/parse cause CifSaveFrameRejectedError"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "e76ec2bd0a53292287ee77ad826bd2d1b0e92922f33665cec753ddfe8d977872",
+    "observed": false,
+    "id": "M1-ctl-multiline",
+    "finding": "MAJOR-1",
+    "expected": "ACCEPTED; literal survives"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "2993854e4b6bec8e2b3619e4d6912a1d6e4ac8a4625831400bff4bfcbd49f684",
+    "observed": false,
+    "id": "M1-ctl-quoted",
+    "finding": "MAJOR-1",
+    "expected": "ACCEPTED; quoted token survives"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a null/non-finite/malformed 'cartn_x'",
+    "id": "M2-quoted-x",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED INVALID_CIF/plan"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a null/non-finite/malformed 'cartn_y'",
+    "id": "M2-quoted-y",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED INVALID_CIF/plan"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a null/non-finite/malformed 'cartn_z'",
+    "id": "M2-dquoted-z",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED INVALID_CIF/plan"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a null/non-finite/malformed 'cartn_x'",
+    "id": "M2-multiline-x",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED INVALID_CIF/plan"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a non-finite/malformed occupancy",
+    "id": "M2-quoted-occ",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED INVALID_CIF/plan"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a non-finite/malformed b_iso_or_equiv",
+    "id": "M2-quoted-B",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED INVALID_CIF/plan"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a non-finite/malformed occupancy",
+    "id": "M2-quoted-null-occ",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED (quoted ? is not real null)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "218fb4015e957cf38fed645edc8e171aa8da7da5368ae05df99c2d08ae378b21",
+    "id": "M2-real-null-occ-B",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED (real null)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "fbfaac26665ce295370c6b2a7fb89310b92e47017733cdd90656fb98d6583647",
+    "id": "M2-zero-occ",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "a516d01fca8fd52589452c566c8b57b46e34930e7ca94bdd0954d4b2f9f1143b",
+    "id": "M2-signed-coords",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a null/non-finite/malformed 'cartn_x'",
+    "id": "M2-underscore-x",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a null/non-finite/malformed 'cartn_x'",
+    "id": "M2-su-exp-x",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "96b3d6710b6d94d2d4398bd48b7b885f7ae7adf40481b7d52208df018da89e1e",
+    "id": "M2-su-x",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED (su allowed by regex, token preserved)"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a negative occupancy '-0.5'",
+    "id": "M2-neg-occ",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "10023bc1bd93b584afc3f6136f9f94c307e1c49e8d0813c0af8842f1caea6119",
+    "observed": {
+     "atom1_retained": true,
+     "token_in_output": null
+    },
+    "id": "M2-model-+1",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED model 1"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "aa77c7a2ce5fd279d40e4a4bf1c157363dcbfc432a9de85a1521d97e18bbc3e6",
+    "observed": {
+     "atom1_retained": true,
+     "token_in_output": null
+    },
+    "id": "M2-model-01",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED model 1"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": "MaterializationAdapterError",
+    "msg": "_atom_site row 0 pdbx_pdb_model_num=\"'1'\" is not a real, unquoted ASCII decimal integer",
+    "id": "M2-model-'1'",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": "MaterializationAdapterError",
+    "msg": "_atom_site row 0 pdbx_pdb_model_num='\"1\"' is not a real, unquoted ASCII decimal integer",
+    "id": "M2-model-\"1\"",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": "MaterializationAdapterError",
+    "msg": "_atom_site row 0 pdbx_pdb_model_num='1.0' is not a real, unquoted ASCII decimal integer",
+    "id": "M2-model-1.0",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": "MaterializationAdapterError",
+    "msg": "_atom_site row 0 pdbx_pdb_model_num=0 must be positive",
+    "id": "M2-model-0",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": "MaterializationAdapterError",
+    "msg": "_atom_site row 0 pdbx_pdb_model_num=-1 must be positive",
+    "id": "M2-model--1",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": "MaterializationAdapterError",
+    "msg": "_atom_site row 0 pdbx_pdb_model_num='1_0' is not a real, unquoted ASCII decimal integer",
+    "id": "M2-model-1_0",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "ReceptorParseFailureError",
+    "msg": "Gemmi could not parse the RAW artifact's CIF syntax: ValueError",
+    "id": "M2-model-١",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED (non-ASCII digit)"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": "MaterializationAdapterError",
+    "msg": "_atom_site row 0 pdbx_pdb_model_num='abc' is not a real, unquoted ASCII decimal integer",
+    "id": "M2-model-abc",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": "MaterializationAdapterError",
+    "msg": "_atom_site row 0 pdbx_pdb_model_num='?' is not a real, unquoted ASCII decimal integer",
+    "id": "M2-model-?",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED (null)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "056049048f1db6e559540101dae97f3f7fcb628bfef7b7229daac7d7e295d1c1",
+    "observed": {
+     "token_written": "null"
+    },
+    "id": "M2-fcharge-?",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED (null)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "9f1c590726a53a053c7086e5b9bce68def364fab2a84192edfc6a8b0c1e5fcbd",
+    "observed": {
+     "token_written": "null"
+    },
+    "id": "M2-fcharge-.",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED (null)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "befdf7081c05da5bc688776c5b3148a2194d61ddfb37d5de0b45f5d2ed6cbb23",
+    "observed": {
+     "token_written": true
+    },
+    "id": "M2-fcharge-0",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "48ea9deb0cb1f8bde6a6e4c301deb04661c97c8314289491e6a6aa1b381d7893",
+    "observed": {
+     "token_written": true
+    },
+    "id": "M2-fcharge--1",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "9e6660bfa9dc1bc3fe9bd6686436644fc19a691e081c2c1c0cac30dd1043d775",
+    "observed": {
+     "token_written": true
+    },
+    "id": "M2-fcharge-+1",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a non-integer/malformed pdbx_formal_charge '1'",
+    "id": "M2-fcharge-'1'",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a non-integer/malformed pdbx_formal_charge '1.5'",
+    "id": "M2-fcharge-1.5",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a non-integer/malformed pdbx_formal_charge 'abc'",
+    "id": "M2-fcharge-abc",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a non-integer/malformed pdbx_formal_charge '1_0'",
+    "id": "M2-fcharge-1_0",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "ReceptorParseFailureError",
+    "msg": "Gemmi could not parse the RAW artifact's CIF syntax: ValueError",
+    "id": "M2-fcharge-١",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "_atom_site row 0 has a non-integer/malformed pdbx_formal_charge '?'",
+    "id": "M2-fcharge-'?'",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "UNSUPPORTED_SYMMETRY",
+    "phase": "plan",
+    "cause": null,
+    "msg": "struct_conn row 1 has an unresolved symmetry operator at K>0",
+    "id": "M3-K0-quoted-q",
+    "finding": "MAJOR-3",
+    "expected": "unsupported-discarded (not one-null)"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "UNSUPPORTED_SYMMETRY",
+    "phase": "plan",
+    "cause": null,
+    "msg": "struct_conn row 1 has an unresolved symmetry operator at K>0",
+    "id": "M3-K0-quoted-dot",
+    "finding": "MAJOR-3",
+    "expected": "unsupported-discarded"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "UNSUPPORTED_SYMMETRY",
+    "phase": "plan",
+    "cause": null,
+    "msg": "struct_conn row 1 K=1 requires both-identity symmetry (got 'one-null')",
+    "id": "M3-K0-real-q",
+    "finding": "MAJOR-3",
+    "expected": "one-null"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "UNSUPPORTED_SYMMETRY",
+    "phase": "plan",
+    "cause": null,
+    "msg": "struct_conn row 1 K=1 requires both-identity symmetry (got 'one-null')",
+    "id": "M3-K0-real-dot",
+    "finding": "MAJOR-3",
+    "expected": "one-null"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_chem_comp' declares a duplicate key ('ALA',) over columns ('id',)",
+    "id": "M4-chemcomp-dup",
+    "finding": "MAJOR-4",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_chem_comp' row 3 has a null key column among ('id',)",
+    "id": "M4-chemcomp-null-id",
+    "finding": "MAJOR-4",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "UNSUPPORTED_TAG",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_chem_comp' has unrecognized tag(s) ['zz_unknown'] outside the pinned catalogue",
+    "id": "M4-chemcomp-unknown-tag",
+    "finding": "MAJOR-4",
+    "expected": "REFUSED UNSUPPORTED_TAG"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_chem_comp' is missing required tag(s) ['type']",
+    "id": "M4-chemcomp-missing-type",
+    "finding": "MAJOR-4",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "UNSUPPORTED_TAG",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_entry' has unrecognized tag(s) ['zz_unknown'] outside the pinned catalogue",
+    "id": "M4-entry-unknown-tag",
+    "finding": "MAJOR-4",
+    "expected": "REFUSED UNSUPPORTED_TAG"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "source CIF declares 2 _entry rows; exactly one is permitted",
+    "id": "M4-entry-two-rows",
+    "finding": "MAJOR-4",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_entry' declares a duplicate key ('5XYZ',) over columns ('id',)",
+    "id": "M4-entry-dup-rows",
+    "finding": "MAJOR-4",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_entry' row 0 has a null key column among ('id',)",
+    "id": "M4-entry-null-id",
+    "finding": "MAJOR-4",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "7d526a1af9da561d78ca83643b2af9b3b12a0187076affd5fff7427535310147",
+    "observed": {
+     "source_rows_key": "e8bfa0839a4785228b6ea01842bd687e3e84111bf3ea1188860aa47f8a2e1647",
+     "omitted": [
+      0
+     ],
+     "kept": [],
+     "generated_tags": [
+      "id"
+     ],
+     "output_entry_is_tbmp": false,
+     "5XYZ_in_entry": false,
+     "fields": [
+      "action",
+      "category",
+      "generated_tags",
+      "kept_row_ordinals",
+      "omitted_row_ordinals",
+      "omitted_tags",
+      "preserved_tags",
+      "source_rows_key"
+     ]
+    },
+    "id": "M4-entry-present-audit",
+    "finding": "MAJOR-4",
+    "expected": "ACCEPTED; source_rows_key non-null; source row covered as omitted"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "e917bdbefada96e1b2e9d519045bad49d256c82a93bc8a29526c0689e208b8d0",
+    "observed": {
+     "source_rows_key": null,
+     "omitted": [],
+     "kept": [],
+     "generated_tags": [
+      "id"
+     ],
+     "output_entry_is_tbmp": false,
+     "5XYZ_in_entry": false,
+     "fields": [
+      "action",
+      "category",
+      "generated_tags",
+      "kept_row_ordinals",
+      "omitted_row_ordinals",
+      "omitted_tags",
+      "preserved_tags",
+      "source_rows_key"
+     ]
+    },
+    "id": "M4-entry-absent-audit",
+    "finding": "MAJOR-4",
+    "expected": "ACCEPTED; source_rows_key None; generated entry"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "raw",
+    "cause": "InvalidCifEncodingError",
+    "msg": "RAW content begins with a UTF-8 BOM; the structural artifact must not carry one",
+    "id": "M7-bom",
+    "finding": "MAJOR-7",
+    "expected": "ExecutionError INVALID_CIF/raw cause InvalidCifEncodingError"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "raw",
+    "cause": "InvalidCifEncodingError",
+    "msg": "RAW content is not valid UTF-8",
+    "id": "M7-invalid-utf8",
+    "finding": "MAJOR-7",
+    "expected": "ExecutionError INVALID_CIF/raw"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "raw",
+    "cause": null,
+    "msg": "RAW content begins with the gzip magic bytes; compressed content is never accepted, regardless of declared format",
+    "id": "M7-gzip",
+    "finding": "MAJOR-7",
+    "expected": "ExecutionError INVALID_CIF/raw"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "MultipleDataBlocksError",
+    "msg": "RAW content declares 2 data blocks; exactly one is required",
+    "id": "M7-two-blocks",
+    "finding": "MAJOR-7",
+    "expected": "ExecutionError INVALID_CIF/parse"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "ReceptorParseFailureError",
+    "msg": "Gemmi could not parse the RAW artifact's CIF syntax: ValueError",
+    "id": "M7-syntax",
+    "finding": "MAJOR-7",
+    "expected": "ExecutionError INVALID_CIF/parse"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "parse",
+    "cause": "ReceptorParseFailureError",
+    "msg": "Gemmi could not parse the RAW artifact's CIF syntax: RuntimeError",
+    "id": "M7-dup-tag",
+    "finding": "MAJOR-7",
+    "expected": "ExecutionError INVALID_CIF/parse"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": "MaterializationAdapterError",
+    "msg": "_atom_site row 4 entity_id='E9' has no matching _entity.id",
+    "id": "M7-atom-entity-missing",
+    "finding": "MAJOR-7",
+    "expected": "ExecutionError INVALID_CIF/plan cause MaterializationAdapterError"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "LIMIT_EXCEEDED",
+    "phase": "raw",
+    "cause": null,
+    "msg": "RAW content is 16779359 bytes, exceeding the 16777216 (16 MiB, Section 4) limit - never the 020 reader's 1 GiB ceiling",
+    "id": "M7-over-16MiB",
+    "finding": "MAJOR-7",
+    "expected": "ExecutionError LIMIT_EXCEEDED/raw"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationConfigurationError",
+    "code": "IDENTITY_MISMATCH",
+    "phase": "metadata",
+    "cause": null,
+    "msg": "source_context.parser gemmi/0.7.4 does not match the pinned engine gemmi/0.7.5",
+    "id": "M7-source-parser-mismatch",
+    "finding": "MAJOR-7",
+    "expected": "ConfigurationError IDENTITY_MISMATCH (not ENGINE_UNAVAILABLE)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "7d526a1af9da561d78ca83643b2af9b3b12a0187076affd5fff7427535310147",
+    "observed": {
+     "categories_sorted": true,
+     "tags_sorted_all": true,
+     "atom_site_tags": [
+      "auth_asym_id",
+      "auth_seq_id",
+      "b_iso_or_equiv",
+      "cartn_x",
+      "cartn_y",
+      "cartn_z",
+      "group_pdb",
+      "id",
+      "label_alt_id",
+      "label_asym_id",
+      "label_atom_id",
+      "label_comp_id",
+      "label_entity_id",
+      "label_seq_id",
+      "occupancy",
+      "pdbx_pdb_ins_code",
+      "pdbx_pdb_model_num",
+      "type_symbol"
+     ],
+     "atom_site_ids_order": []
+    },
+    "id": "m1-order",
+    "finding": "MINOR-1",
+    "expected": "categories and tags alphabetical; rows unchanged"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "7d526a1af9da561d78ca83643b2af9b3b12a0187076affd5fff7427535310147",
+    "observed": {
+     "same_bytes": true,
+     "same_plan_key": true
+    },
+    "id": "m1-determinism",
+    "finding": "MINOR-1",
+    "expected": "identical bytes on rerun"
+   }
+  ]
+ },
+ "probes_more": {
+  "gemmi": "0.7.5",
+  "python": "3.13.18",
+  "results": [
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "2ef1e064cd50a3adc4aedac7d5eaa8e45774c26d01eba1906a2a0a954ab33f72",
+    "observed": [
+     ";L-peptide linking\nsave_literal_inside_text\n  SAVE_X\n;"
+    ],
+    "id": "M1-ctl-multiline-preserved",
+    "finding": "MAJOR-1",
+    "expected": "ACCEPTED; multiline literal with SAVE_/save_ lines survives in output"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "22ff41da51395a6e8ec3a066a37bc4e2983353610c6e2a32d18bbb10845bff3a",
+    "observed": [
+     "'save_x'"
+    ],
+    "id": "M1-ctl-quoted-preserved",
+    "finding": "MAJOR-1",
+    "expected": "ACCEPTED; quoted save_x token survives"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "c10e5563dfde854917c68fad429a17aecfe480416b25630c879f10156e18569d",
+    "observed": [
+     [
+      "conn3",
+      "unsupported-discarded",
+      [
+       "not-applicable",
+       "pdbx-1_555-convention"
+      ],
+      "omit",
+      0,
+      "87bf180f2c0e"
+     ]
+    ],
+    "id": "M3-K0-quoted-q",
+    "finding": "MAJOR-3",
+    "expected": "ACCEPTED; symmetry_class unsupported-discarded"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "554b7c37d55bd562cdd4c4ef47452430f3f3d1189e4bfb573085caf47175a2aa",
+    "observed": [
+     [
+      "conn3",
+      "unsupported-discarded",
+      [
+       "not-applicable",
+       "pdbx-1_555-convention"
+      ],
+      "omit",
+      0,
+      "2c3ccd2cf3e4"
+     ]
+    ],
+    "id": "M3-K0-quoted-dot",
+    "finding": "MAJOR-3",
+    "expected": "ACCEPTED; unsupported-discarded"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "65c71944fed716961a02e9647c603282e0a7a58db715acdd728128ebd689573b",
+    "observed": [
+     [
+      "conn3",
+      "one-null",
+      [
+       "not-applicable",
+       "pdbx-1_555-convention"
+      ],
+      "omit",
+      0,
+      "2f2b5758963b"
+     ]
+    ],
+    "id": "M3-K0-real-q",
+    "finding": "MAJOR-3",
+    "expected": "ACCEPTED; one-null"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "4f5d22a9d47d5e70dac1f3f4f904d60767561a0fb38ab2f39a204ebde0e3b768",
+    "observed": [
+     [
+      "conn3",
+      "one-null",
+      [
+       "not-applicable",
+       "pdbx-1_555-convention"
+      ],
+      "omit",
+      0,
+      "5c9ba1e7b51c"
+     ]
+    ],
+    "id": "M3-K0-real-dot",
+    "finding": "MAJOR-3",
+    "expected": "ACCEPTED; one-null"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "cab31ea7e49009ffa04821bce804ec87b3e4aa4a655f90eb03c0f57a6f3da749",
+    "observed": [
+     [
+      "conn3",
+      "both-null",
+      [
+       "not-applicable",
+       "not-applicable"
+      ],
+      "omit",
+      0,
+      "1c19435479d0"
+     ]
+    ],
+    "id": "M3-K0-both-real-null",
+    "finding": "MAJOR-3",
+    "expected": "ACCEPTED; both-null"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "AMBIGUOUS_ENDPOINT",
+    "phase": "plan",
+    "cause": null,
+    "msg": "struct_conn endpoint names 2 physically indistinguishable atom(s) sharing altloc [None] within the same occurrence",
+    "id": "M6-dup-null-altloc-conn",
+    "finding": "MAJOR-6",
+    "expected": "REFUSED AMBIGUOUS_ENDPOINT/INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "AMBIGUOUS_ENDPOINT",
+    "phase": "plan",
+    "cause": null,
+    "msg": "struct_conn endpoint names 2 physically indistinguishable atom(s) sharing altloc ['A'] within the same occurrence",
+    "id": "M6-dup-same-altloc-conn",
+    "finding": "MAJOR-6",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "c6c4d60a94d480e0437cfe8b435bb615e9ae21eed166b13ee92e69a7cecfab2c",
+    "observed": [
+     [
+      "conn9",
+      [
+       [
+        "2"
+       ],
+       [
+        "10",
+        "11"
+       ]
+      ],
+      "preserve"
+     ]
+    ],
+    "id": "M6-AB-altloc-conn",
+    "finding": "MAJOR-6",
+    "expected": "ACCEPTED (real altloc variants)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "65a7efc7b2f4b3cc3ea2823bb4bea98acee13e780d788033b69f7e308feadd5c",
+    "observed": {
+     "water_atoms_retained": [
+      "10",
+      "11"
+     ]
+    },
+    "id": "M6-dup-null-altloc-noconn",
+    "finding": "MAJOR-6",
+    "expected": "observation"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "ValidationError",
+    "code": null,
+    "phase": null,
+    "cause": null,
+    "msg": "1 validation error for OccurrenceIdentity\n  Value error, an occurrence must be distinguishable by label_seq_id, or else by auth_seq_id (optionally with insertio",
+    "id": "M6-no-seq-occurrence",
+    "finding": "MAJOR-6",
+    "expected": "REFUSED (no label_seq/auth_seq, §6)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "db42275e9ce5b151f27bdc8d73ca11b0756ef309bf0ee0b9261e453841e1312e",
+    "observed": {
+     "_pdbx_entity_branch_list": [
+      0,
+      1
+     ],
+     "_pdbx_entity_branch_link": [
+      0
+     ],
+     "_pdbx_branch_scheme": [
+      0,
+      1
+     ],
+     "branch_atoms_retained": [
+      "20",
+      "21"
+     ]
+    },
+    "id": "M5-valid",
+    "finding": "MAJOR-5",
+    "expected": "ACCEPTED, whole branch kept"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_branch_scheme' row 2 mon_id='MAN' does not reference any _chem_comp.id",
+    "id": "M5-valid-unobserved-monomer",
+    "finding": "MAJOR-5",
+    "expected": "ACCEPTED (unobserved MAN, leaving atoms without coords)"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_entity_branch_link' row 0 (entity_id='E3', entity_branch_list_num_1='9', comp_id_1='BMA') does not reference any _pdbx_entity_branch_list(entity",
+    "id": "M5-link-wrong-num",
+    "finding": "MAJOR-5",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_entity_branch_link' row 0 (entity_id='E3', entity_branch_list_num_1='2', comp_id_1='MAN') does not reference any _pdbx_entity_branch_list(entity",
+    "id": "M5-link-wrong-comp",
+    "finding": "MAJOR-5",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_entity_branch_link' row 0 (entity_id='E1', entity_branch_list_num_1='2', comp_id_1='BMA') does not reference any _pdbx_entity_branch_list(entity",
+    "id": "M5-link-wrong-entity",
+    "finding": "MAJOR-5",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_entity_branch_link' row 0 (entity_id='E3', entity_branch_list_num_1=None, comp_id_1='BMA') does not reference any _pdbx_entity_branch_list(entit",
+    "id": "M5-link-null-num",
+    "finding": "MAJOR-5",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_branch_scheme' row 0 (entity_id='E3', num='1', mon_id='BMA') does not reference any _pdbx_entity_branch_list(entity_id,num,comp_id) row",
+    "id": "M5-scheme-swapped-vs-list",
+    "finding": "MAJOR-5",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "64e2ba8e4f9b4f40d0362c5113b5fc6e25b26dbb0a9d1937209a308932a43acf",
+    "observed": {
+     "_pdbx_entity_branch_list": [
+      0,
+      1
+     ],
+     "_pdbx_entity_branch_link": [
+      0
+     ],
+     "_pdbx_branch_scheme": [
+      0,
+      1
+     ],
+     "branch_atoms_retained": [
+      "20",
+      "21"
+     ]
+    },
+    "id": "M5-list-and-scheme-swapped-vs-atoms",
+    "finding": "MAJOR-5",
+    "expected": "REFUSED (atoms NAG@1/BMA@2 contradict list/scheme; §11 branch<->CCD coherence)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "8a1387559512c5addacd6579f563ffae5cfb3fcce41a84c75d368c2a380cc729",
+    "observed": {
+     "_pdbx_entity_branch_list": [
+      0,
+      1
+     ],
+     "_pdbx_entity_branch_link": [
+      0
+     ],
+     "_pdbx_branch_scheme": [
+      0,
+      1
+     ],
+     "branch_atoms_retained": [
+      "20",
+      "21"
+     ]
+    },
+    "id": "M5-scheme-num-ok-atom-comp-contradicts",
+    "finding": "MAJOR-5",
+    "expected": "REFUSED (atom comp contradicts scheme/list)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "305012b72c1b51bd5c4c700d9c130507f380f1983042065d0b34186240953277",
+    "observed": {
+     "_pdbx_entity_branch_list": [
+      0,
+      1
+     ],
+     "_pdbx_branch_scheme": [
+      0,
+      1
+     ],
+     "branch_atoms_retained": [
+      "20",
+      "21"
+     ]
+    },
+    "id": "M5-link-absent",
+    "finding": "MAJOR-5",
+    "expected": "ACCEPTED (link absent: unavailability, no invented links)"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "a retained polymer/branched entity or preserved connection requires conditional categor(y/ies) ['_pdbx_entity_branch_list'], which the source does not declare",
+    "id": "M5-list-absent-with-scheme",
+    "finding": "MAJOR-5",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "e585687e399d173862ef67929fd9dca3e7916725a9b2fc6692bcc5eb70dc6375",
+    "observed": [
+     1,
+     1,
+     1
+    ],
+    "id": "m5-model-1",
+    "finding": "MINOR-5",
+    "expected": "ACCEPTED 1/1/1"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "c6c88600afb6f5525957e98f9194530273e9daa9ebc29eee0ec0e0056f9760fd",
+    "observed": [
+     1,
+     1,
+     1
+    ],
+    "id": "m5-model-01",
+    "finding": "MINOR-5",
+    "expected": "ACCEPTED 1/1/1"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "2957628d09bf2b71064a5c723b97caf0f74987b9072c2dfdaec093f0d5b592d5",
+    "observed": [
+     1,
+     1,
+     1
+    ],
+    "id": "m5-model-+1",
+    "finding": "MINOR-5",
+    "expected": "ACCEPTED 1/1/1"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_struct_special_symmetry' row 0 pdb_model_num=\"'1'\" is not a positive, unquoted ASCII decimal integer",
+    "id": "m5-model-quoted",
+    "finding": "MINOR-5",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_struct_special_symmetry' row 0 pdb_model_num='0' is not a positive, unquoted ASCII decimal integer",
+    "id": "m5-model-0",
+    "finding": "MINOR-5",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_struct_special_symmetry' row 0 pdb_model_num='-1' is not a positive, unquoted ASCII decimal integer",
+    "id": "m5-model--1",
+    "finding": "MINOR-5",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_struct_special_symmetry' row 0 pdb_model_num='1.0' is not a positive, unquoted ASCII decimal integer",
+    "id": "m5-model-1.0",
+    "finding": "MINOR-5",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_struct_special_symmetry' row 0 pdb_model_num='abc' is not a positive, unquoted ASCII decimal integer",
+    "id": "m5-model-abc",
+    "finding": "MINOR-5",
+    "expected": "REFUSED"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "6433a1eb44b1b33d08a7b3cb8f09542efd00d7f87c553569a0111c2db34f7875",
+    "observed": [
+     1,
+     1,
+     1
+    ],
+    "id": "m5-model-null",
+    "finding": "MINOR-5",
+    "expected": "ACCEPTED (no model filter, informed absent)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "46a9a4f9be4181b6c1aa5dd1ddf8cc749c021f0fa4bbc1f9aed5f59b150a9517",
+    "observed": [
+     1,
+     0,
+     0
+    ],
+    "id": "m5-model-2-nonexistent",
+    "finding": "MINOR-5",
+    "expected": "observation: model absent from source"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_pdbx_struct_special_symmetry' row 0 label_alt_id='Z' does not correspond to any altloc of the matched residue in any model",
+    "id": "m5-altloc-nonexistent",
+    "finding": "MINOR-5",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "7493dbeaab5afb400d2b4376e87657297017a5d24ea9d4ea20bac8019e2bdb69",
+    "observed": [
+     1,
+     1,
+     1
+    ],
+    "id": "m5-altloc-null",
+    "finding": "MINOR-5",
+    "expected": "ACCEPTED 1/1/1"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "UNSUPPORTED_SYMMETRY",
+    "phase": "plan",
+    "cause": null,
+    "msg": "struct_conn row 1 has an unresolved symmetry operator at K>0",
+    "id": "m6-trimmed-original-negative",
+    "finding": "MINOR-6",
+    "expected": "REFUSED UNSUPPORTED_SYMMETRY (metalc2 3_675)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "fa52289ecc40064fad04d9920afc8d8618ea95a9704d0f2f71b26ab9f52e92b2",
+    "observed": {
+     "ncs_action": "guard_then_omit",
+     "kept": [],
+     "omitted": [
+      0,
+      1
+     ],
+     "srk": "cbf14bf240e4ae6d",
+     "warnings": [
+      "coordination-connections-omitted",
+      "source-annotations-omitted",
+      "source-ncs-annotations-omitted",
+      "source-symmetry-context-only"
+     ],
+     "anisotrop_kept": 879,
+     "ncs_in_output": false,
+     "plan_key": "fa52289ecc40064f"
+    },
+    "id": "m6-isolated-full",
+    "finding": "MINOR-6",
+    "expected": "ACCEPTED; NCS guard_then_omit, rows 0,1 omitted-audited"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "UNSUPPORTED_NCS",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_struct_ncs_oper' row 0 declares a non-identity NCS operator with code='generate'; this checkpoint never applies NCS transformations",
+    "id": "m6-isolated-generate-nonidentity",
+    "finding": "MINOR-6",
+    "expected": "REFUSED (generate non-identity NCS)"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_struct_ncs_oper' row 0 declares an unrecognized NCS code 'bogus' (expected 'given', 'generate', or null)",
+    "id": "m6-isolated-unknown-code",
+    "finding": "MINOR-6",
+    "expected": "REFUSED INVALID_CIF (unknown code)"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_struct_ncs_oper' row 0 has a missing/non-finite NCS operator component 'matrix[1][1]'",
+    "id": "M2-ncs-quoted-component",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED INVALID_CIF (quoted NCS component)"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_struct_ncs_oper' row 0 has a missing/non-finite NCS operator component 'matrix[1][1]'",
+    "id": "M2-ncs-nan-component",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED INVALID_CIF"
+   },
+   {
+    "outcome": "REFUSED",
+    "class": "MaterializationExecutionError",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "cause": null,
+    "msg": "category '_atom_site_anisotrop' row 0 has a partial anisotropic tensor (some but not all of its six numeric components present/finite)",
+    "id": "M2-anisotrop-quoted-U11",
+    "finding": "MAJOR-2",
+    "expected": "REFUSED INVALID_CIF (quoted tensor component)"
+   },
+   {
+    "outcome": "ACCEPTED",
+    "plan_key": "e73e836c21f998d74b31b9cffe1438b1867b1d54cfc39a5f4f6e2670ac65d39e",
+    "observed": {
+     "ncs_action": "guard_then_omit",
+     "kept": [],
+     "omitted": [
+      0,
+      1
+     ],
+     "srk": "8820f8d901c9705c",
+     "warnings": [
+      "coordination-connections-omitted",
+      "source-annotations-omitted",
+      "source-ncs-annotations-omitted",
+      "source-symmetry-context-only"
+     ],
+     "anisotrop_kept": 879,
+     "ncs_in_output": false,
+     "plan_key": "e73e836c21f998d7"
+    },
+    "id": "M2-anisotrop-ctl-unquoted",
+    "finding": "MAJOR-2",
+    "expected": "ACCEPTED (same row re-spaced, unquoted)"
+   }
+  ]
+ },
+ "probe_m5_unobserved_v2": [
+  {
+   "outcome": "ACCEPTED",
+   "plan_key": "b7c3e120ac9ac13007f7d54fc8d70396b4f3185db5c5b05ae255c6f6164dbddc",
+   "observed": {
+    "_pdbx_entity_branch_list": [
+     0,
+     1,
+     2
+    ],
+    "_pdbx_entity_branch_link": [
+     0,
+     1
+    ],
+    "_pdbx_branch_scheme": [
+     0,
+     1,
+     2
+    ],
+    "branch_atoms_retained": [
+     "20",
+     "21"
+    ]
+   },
+   "id": "M5-valid-unobserved-monomer-v2",
+   "finding": "MAJOR-5",
+   "expected": "ACCEPTED (unobserved MAN kept; leaving atoms w/o coords not error)"
+  }
+ ],
+ "probe_interrupt_no_retry": [
+  {
+   "exc": "KeyboardInterrupt",
+   "boundary": "gemmi.cif.read_string",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "KeyboardInterrupt",
+   "boundary": "build_materialization_plan",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "KeyboardInterrupt",
+   "boundary": "resolve_connection_decisions",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "KeyboardInterrupt",
+   "boundary": "compute_category_decisions",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "KeyboardInterrupt",
+   "boundary": "serialize_cif_document021",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "KeyboardInterrupt",
+   "boundary": "reparse_and_extract_cif_dom021",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "KeyboardInterrupt",
+   "boundary": "_verify_output_reparse",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "SystemExit",
+   "boundary": "gemmi.cif.read_string",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "SystemExit",
+   "boundary": "build_materialization_plan",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "SystemExit",
+   "boundary": "resolve_connection_decisions",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "SystemExit",
+   "boundary": "compute_category_decisions",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "SystemExit",
+   "boundary": "serialize_cif_document021",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "SystemExit",
+   "boundary": "reparse_and_extract_cif_dom021",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  },
+  {
+   "exc": "SystemExit",
+   "boundary": "_verify_output_reparse",
+   "result": "SAME",
+   "injected_calls": 1,
+   "later_boundaries_called": {}
+  }
+ ],
+ "probe_note4": [
+  {
+   "outcome": "REFUSED",
+   "class": "MaterializationExecutionError",
+   "code": "UNSUPPORTED_SYMMETRY",
+   "phase": "plan",
+   "cause": null,
+   "msg": "struct_conn row 0 K=2 requires both-identity symmetry (got 'same-nonidentity')",
+   "id": "N4-op2-identity-expr-K>0",
+   "finding": "NOTE-4",
+   "expected": "REFUSED UNSUPPORTED_SYMMETRY (2_555 stays non-identity)"
+  },
+  {
+   "outcome": "ACCEPTED",
+   "plan_key": "db46e682ed367ea7203fae9fc9d12bcc05a86ca0cc11828ed26ceea1df3c502f",
+   "observed": [
+    [
+     "conn1",
+     [
+      "source-operator",
+      "source-operator"
+     ],
+     "both-identity"
+    ],
+    [
+     "conn2",
+     [
+      "source-operator",
+      "source-operator"
+     ],
+     "both-identity"
+    ]
+   ],
+   "id": "N4-ctl-1_555-with-table",
+   "finding": "NOTE-4",
+   "expected": "ACCEPTED source-operator"
+  }
+ ],
+ "probe_untyped_escape_head_vs_parent": [
+  "== HEAD 2410e122",
+  "water-no-seq pydantic_core._pydantic_core.ValidationError None None | raised in __init__ | via ['materialize_receptor_cif021', 'build_materialization_plan', '_build_occurrence_identity'] | 1 validation error for OccurrenceIdentity",
+  "atom-null-label-atom-id molecular.receptor_materialization.MaterializationExecutionError AMBIGUOUS_ENDPOINT plan | raised in _resolve_endpoint_atoms | via ['materialize_receptor_cif021', 'resolve_connection_decisions', '_resolve_endpoint_atoms'] | struct_conn endpoint names an atom absent from its resolved occurrence",
+  "atom-null-asym molecular.receptor_materialization.MaterializationExecutionError INVALID_CIF plan | raised in materialize_receptor_cif021 | via ['materialize_receptor_cif021'] | _atom_site row 3 is missing a required label_asym_id/label_entity_id/label_comp_id",
+  "atom-null-comp molecular.receptor_materialization.MaterializationExecutionError INVALID_CIF plan | raised in materialize_receptor_cif021 | via ['materialize_receptor_cif021'] | _atom_site row 3 is missing a required label_asym_id/label_entity_id/label_comp_id",
+  "== parent a807b03",
+  "water-no-seq pydantic_core._pydantic_core.ValidationError None None | raised in __init__ | via ['materialize_receptor_cif021', 'build_materialization_plan', '_build_occurrence_identity'] | 1 validation error for OccurrenceIdentity",
+  "atom-null-label-atom-id molecular.receptor_materialization.MaterializationExecutionError AMBIGUOUS_ENDPOINT plan | raised in _resolve_endpoint_atoms | via ['materialize_receptor_cif021', 'resolve_connection_decisions', '_resolve_endpoint_atoms'] | struct_conn endpoint names an atom absent from its resolved occurrence",
+  "atom-null-asym molecular.receptor_parsing.MaterializationAdapterError INVALID_CIF None | raised in _build_atom_observations | via ['materialize_receptor_cif021', '_build_atom_observations'] | _atom_site row 3 is missing a required label_asym_id/label_entity_id/label_comp_id",
+  "atom-null-comp molecular.receptor_parsing.MaterializationAdapterError INVALID_CIF None | raised in _build_atom_observations | via ['materialize_receptor_cif021', '_build_atom_observations'] | _atom_site row 3 is missing a required label_asym_id/label_entity_id/label_comp_id"
+ ],
+ "basis7_native_42_runs": [
+  {
+   "scenario": "T021-164",
+   "permute": false,
+   "raw_sha256": "5b21a07f4406cda8e000f46a6d2e6e06b87528702f1f4a37584a54d121191d4d",
+   "basis": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "both-identity",
+   "retained_endpoints": 0,
+   "plan_key": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "plan_key_recomputed": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "connection_decisions_key": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "cdk_recomputed": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "source_context_key_recomputed": true,
+   "row_key": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "row_key_recomputed": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "output_sha256": "5b5791e9d24f0fc5f9e6f8844c93d3316139dd02212fd03abbbe3c3a34562079",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-164",
+   "permute": true,
+   "raw_sha256": "5b21a07f4406cda8e000f46a6d2e6e06b87528702f1f4a37584a54d121191d4d",
+   "basis": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "both-identity",
+   "retained_endpoints": 0,
+   "plan_key": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "plan_key_recomputed": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "connection_decisions_key": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "cdk_recomputed": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "source_context_key_recomputed": true,
+   "row_key": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "row_key_recomputed": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "output_sha256": "5b5791e9d24f0fc5f9e6f8844c93d3316139dd02212fd03abbbe3c3a34562079",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-164",
+   "permute": false,
+   "raw_sha256": "5b21a07f4406cda8e000f46a6d2e6e06b87528702f1f4a37584a54d121191d4d",
+   "basis": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "both-identity",
+   "retained_endpoints": 0,
+   "plan_key": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "plan_key_recomputed": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "connection_decisions_key": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "cdk_recomputed": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "source_context_key_recomputed": true,
+   "row_key": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "row_key_recomputed": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "output_sha256": "5b5791e9d24f0fc5f9e6f8844c93d3316139dd02212fd03abbbe3c3a34562079",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-164",
+   "permute": true,
+   "raw_sha256": "5b21a07f4406cda8e000f46a6d2e6e06b87528702f1f4a37584a54d121191d4d",
+   "basis": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "both-identity",
+   "retained_endpoints": 0,
+   "plan_key": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "plan_key_recomputed": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "connection_decisions_key": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "cdk_recomputed": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "source_context_key_recomputed": true,
+   "row_key": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "row_key_recomputed": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "output_sha256": "5b5791e9d24f0fc5f9e6f8844c93d3316139dd02212fd03abbbe3c3a34562079",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-164",
+   "permute": false,
+   "raw_sha256": "5b21a07f4406cda8e000f46a6d2e6e06b87528702f1f4a37584a54d121191d4d",
+   "basis": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "both-identity",
+   "retained_endpoints": 0,
+   "plan_key": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "plan_key_recomputed": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "connection_decisions_key": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "cdk_recomputed": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "source_context_key_recomputed": true,
+   "row_key": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "row_key_recomputed": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "output_sha256": "5b5791e9d24f0fc5f9e6f8844c93d3316139dd02212fd03abbbe3c3a34562079",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-164",
+   "permute": true,
+   "raw_sha256": "5b21a07f4406cda8e000f46a6d2e6e06b87528702f1f4a37584a54d121191d4d",
+   "basis": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "both-identity",
+   "retained_endpoints": 0,
+   "plan_key": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "plan_key_recomputed": "a6b52bf75bbfc964d298c1405b0606311a34c1c810114849ed05ed2619bd2acb",
+   "connection_decisions_key": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "cdk_recomputed": "101fb8314998fff8cfdf18081b17720c0056aa0bf13dfcec568af97828b5628f",
+   "source_context_key_recomputed": true,
+   "row_key": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "row_key_recomputed": "8ccf77cf294efe5a1aa3d0676ba9f259c9dd7e68da063bb2c2e6254808858c49",
+   "output_sha256": "5b5791e9d24f0fc5f9e6f8844c93d3316139dd02212fd03abbbe3c3a34562079",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-166",
+   "permute": false,
+   "raw_sha256": "07936056e068563aa406edb715d01fec88cf511ef620d47ac6dfbb37ca9497ac",
+   "basis": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "plan_key_recomputed": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "connection_decisions_key": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "cdk_recomputed": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "source_context_key_recomputed": true,
+   "row_key": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "row_key_recomputed": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "output_sha256": "83cc8cee72a1ed0636f6010db24bb57620369b7a1046345a98c2b2b6457d888f",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-166",
+   "permute": true,
+   "raw_sha256": "07936056e068563aa406edb715d01fec88cf511ef620d47ac6dfbb37ca9497ac",
+   "basis": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "plan_key_recomputed": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "connection_decisions_key": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "cdk_recomputed": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "source_context_key_recomputed": true,
+   "row_key": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "row_key_recomputed": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "output_sha256": "83cc8cee72a1ed0636f6010db24bb57620369b7a1046345a98c2b2b6457d888f",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-166",
+   "permute": false,
+   "raw_sha256": "07936056e068563aa406edb715d01fec88cf511ef620d47ac6dfbb37ca9497ac",
+   "basis": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "plan_key_recomputed": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "connection_decisions_key": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "cdk_recomputed": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "source_context_key_recomputed": true,
+   "row_key": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "row_key_recomputed": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "output_sha256": "83cc8cee72a1ed0636f6010db24bb57620369b7a1046345a98c2b2b6457d888f",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-166",
+   "permute": true,
+   "raw_sha256": "07936056e068563aa406edb715d01fec88cf511ef620d47ac6dfbb37ca9497ac",
+   "basis": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "plan_key_recomputed": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "connection_decisions_key": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "cdk_recomputed": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "source_context_key_recomputed": true,
+   "row_key": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "row_key_recomputed": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "output_sha256": "83cc8cee72a1ed0636f6010db24bb57620369b7a1046345a98c2b2b6457d888f",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-166",
+   "permute": false,
+   "raw_sha256": "07936056e068563aa406edb715d01fec88cf511ef620d47ac6dfbb37ca9497ac",
+   "basis": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "plan_key_recomputed": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "connection_decisions_key": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "cdk_recomputed": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "source_context_key_recomputed": true,
+   "row_key": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "row_key_recomputed": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "output_sha256": "83cc8cee72a1ed0636f6010db24bb57620369b7a1046345a98c2b2b6457d888f",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-166",
+   "permute": true,
+   "raw_sha256": "07936056e068563aa406edb715d01fec88cf511ef620d47ac6dfbb37ca9497ac",
+   "basis": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "pdbx-1_555-convention",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "plan_key_recomputed": "06d5055defe6b703f793d214e05f3ac99b85a04b0d7bebf4b0f1872c62946e2a",
+   "connection_decisions_key": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "cdk_recomputed": "c11477105f4b45ca6869d51107400440f9cdfab248998686ffa21d7654a1ee6d",
+   "source_context_key_recomputed": true,
+   "row_key": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "row_key_recomputed": "6f23b0cf4784c46fed0e43e16a721d2104db05c71da83ee5450fedd72e4a0c52",
+   "output_sha256": "83cc8cee72a1ed0636f6010db24bb57620369b7a1046345a98c2b2b6457d888f",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-168",
+   "permute": false,
+   "raw_sha256": "d4ea78bf097e666c04110377c3e74857fe4bd92dfc76bba92c567c4a333f0724",
+   "basis": [
+    "source-operator",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "source-operator"
+   ],
+   "symmetry_class": "same-nonidentity",
+   "retained_endpoints": 0,
+   "plan_key": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "plan_key_recomputed": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "connection_decisions_key": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "cdk_recomputed": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "source_context_key_recomputed": true,
+   "row_key": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "row_key_recomputed": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "output_sha256": "399d7f8b49b0f204c53b0ec82975e485303d05e3d7a954258fd8320df9e83e98",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-168",
+   "permute": true,
+   "raw_sha256": "d4ea78bf097e666c04110377c3e74857fe4bd92dfc76bba92c567c4a333f0724",
+   "basis": [
+    "source-operator",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "source-operator"
+   ],
+   "symmetry_class": "same-nonidentity",
+   "retained_endpoints": 0,
+   "plan_key": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "plan_key_recomputed": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "connection_decisions_key": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "cdk_recomputed": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "source_context_key_recomputed": true,
+   "row_key": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "row_key_recomputed": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "output_sha256": "399d7f8b49b0f204c53b0ec82975e485303d05e3d7a954258fd8320df9e83e98",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-168",
+   "permute": false,
+   "raw_sha256": "d4ea78bf097e666c04110377c3e74857fe4bd92dfc76bba92c567c4a333f0724",
+   "basis": [
+    "source-operator",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "source-operator"
+   ],
+   "symmetry_class": "same-nonidentity",
+   "retained_endpoints": 0,
+   "plan_key": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "plan_key_recomputed": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "connection_decisions_key": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "cdk_recomputed": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "source_context_key_recomputed": true,
+   "row_key": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "row_key_recomputed": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "output_sha256": "399d7f8b49b0f204c53b0ec82975e485303d05e3d7a954258fd8320df9e83e98",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-168",
+   "permute": true,
+   "raw_sha256": "d4ea78bf097e666c04110377c3e74857fe4bd92dfc76bba92c567c4a333f0724",
+   "basis": [
+    "source-operator",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "source-operator"
+   ],
+   "symmetry_class": "same-nonidentity",
+   "retained_endpoints": 0,
+   "plan_key": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "plan_key_recomputed": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "connection_decisions_key": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "cdk_recomputed": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "source_context_key_recomputed": true,
+   "row_key": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "row_key_recomputed": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "output_sha256": "399d7f8b49b0f204c53b0ec82975e485303d05e3d7a954258fd8320df9e83e98",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-168",
+   "permute": false,
+   "raw_sha256": "d4ea78bf097e666c04110377c3e74857fe4bd92dfc76bba92c567c4a333f0724",
+   "basis": [
+    "source-operator",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "source-operator"
+   ],
+   "symmetry_class": "same-nonidentity",
+   "retained_endpoints": 0,
+   "plan_key": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "plan_key_recomputed": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "connection_decisions_key": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "cdk_recomputed": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "source_context_key_recomputed": true,
+   "row_key": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "row_key_recomputed": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "output_sha256": "399d7f8b49b0f204c53b0ec82975e485303d05e3d7a954258fd8320df9e83e98",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-168",
+   "permute": true,
+   "raw_sha256": "d4ea78bf097e666c04110377c3e74857fe4bd92dfc76bba92c567c4a333f0724",
+   "basis": [
+    "source-operator",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "source-operator"
+   ],
+   "symmetry_class": "same-nonidentity",
+   "retained_endpoints": 0,
+   "plan_key": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "plan_key_recomputed": "6a5f510be31467dd4dae154f493fbf93af964eb49d54fee5dec26db9f4d1e829",
+   "connection_decisions_key": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "cdk_recomputed": "970806e0e41a5f31e1096cb1b0dd7aa25c2bce256e153a5b7f7bdc38cae4f516",
+   "source_context_key_recomputed": true,
+   "row_key": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "row_key_recomputed": "459a511c5a7a10e870dc73e5f5c278cc964ee384d35d2de12188aaa47b2edbb1",
+   "output_sha256": "399d7f8b49b0f204c53b0ec82975e485303d05e3d7a954258fd8320df9e83e98",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-169",
+   "permute": false,
+   "raw_sha256": "c16b5904cbe7516e89737acb5b4fc0c96f206e32af010add2983f9e8577409d1",
+   "basis": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "plan_key_recomputed": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "connection_decisions_key": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "cdk_recomputed": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "source_context_key_recomputed": true,
+   "row_key": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "row_key_recomputed": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "output_sha256": "97d495cb57988bfc0d6630c9aaca637a9accd261d109558f739305eedba7378f",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-169",
+   "permute": true,
+   "raw_sha256": "c16b5904cbe7516e89737acb5b4fc0c96f206e32af010add2983f9e8577409d1",
+   "basis": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "plan_key_recomputed": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "connection_decisions_key": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "cdk_recomputed": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "source_context_key_recomputed": true,
+   "row_key": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "row_key_recomputed": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "output_sha256": "97d495cb57988bfc0d6630c9aaca637a9accd261d109558f739305eedba7378f",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-169",
+   "permute": false,
+   "raw_sha256": "c16b5904cbe7516e89737acb5b4fc0c96f206e32af010add2983f9e8577409d1",
+   "basis": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "plan_key_recomputed": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "connection_decisions_key": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "cdk_recomputed": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "source_context_key_recomputed": true,
+   "row_key": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "row_key_recomputed": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "output_sha256": "97d495cb57988bfc0d6630c9aaca637a9accd261d109558f739305eedba7378f",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-169",
+   "permute": true,
+   "raw_sha256": "c16b5904cbe7516e89737acb5b4fc0c96f206e32af010add2983f9e8577409d1",
+   "basis": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "plan_key_recomputed": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "connection_decisions_key": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "cdk_recomputed": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "source_context_key_recomputed": true,
+   "row_key": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "row_key_recomputed": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "output_sha256": "97d495cb57988bfc0d6630c9aaca637a9accd261d109558f739305eedba7378f",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-169",
+   "permute": false,
+   "raw_sha256": "c16b5904cbe7516e89737acb5b4fc0c96f206e32af010add2983f9e8577409d1",
+   "basis": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "plan_key_recomputed": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "connection_decisions_key": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "cdk_recomputed": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "source_context_key_recomputed": true,
+   "row_key": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "row_key_recomputed": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "output_sha256": "97d495cb57988bfc0d6630c9aaca637a9accd261d109558f739305eedba7378f",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-169",
+   "permute": true,
+   "raw_sha256": "c16b5904cbe7516e89737acb5b4fc0c96f206e32af010add2983f9e8577409d1",
+   "basis": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "source-operator",
+    "not-applicable"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "plan_key_recomputed": "9a3f33119f6e64f926a9ff0098c38d9ff98631f567b73225fdddd67fc9524b8e",
+   "connection_decisions_key": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "cdk_recomputed": "5b81a123a75052f5b0d5b0547e4a7f9eec796ddd3f08f8a6a5d33a4a904fa96a",
+   "source_context_key_recomputed": true,
+   "row_key": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "row_key_recomputed": "ab66058bf232bf8023b90d52348a631fdecb3bf34b4e2bfef57586c066c222ac",
+   "output_sha256": "97d495cb57988bfc0d6630c9aaca637a9accd261d109558f739305eedba7378f",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-170",
+   "permute": false,
+   "raw_sha256": "fa67f61a99c1400828c345fac596c58f3bbb78ff3ba55e293a5decc77998006a",
+   "basis": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "plan_key_recomputed": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "connection_decisions_key": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "cdk_recomputed": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "source_context_key_recomputed": true,
+   "row_key": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "row_key_recomputed": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "output_sha256": "683ec3778c8dcc44a6d67f0aa146f65998e0fe7663288a2141258414f5c30f20",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-170",
+   "permute": true,
+   "raw_sha256": "fa67f61a99c1400828c345fac596c58f3bbb78ff3ba55e293a5decc77998006a",
+   "basis": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "plan_key_recomputed": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "connection_decisions_key": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "cdk_recomputed": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "source_context_key_recomputed": true,
+   "row_key": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "row_key_recomputed": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "output_sha256": "683ec3778c8dcc44a6d67f0aa146f65998e0fe7663288a2141258414f5c30f20",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-170",
+   "permute": false,
+   "raw_sha256": "fa67f61a99c1400828c345fac596c58f3bbb78ff3ba55e293a5decc77998006a",
+   "basis": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "plan_key_recomputed": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "connection_decisions_key": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "cdk_recomputed": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "source_context_key_recomputed": true,
+   "row_key": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "row_key_recomputed": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "output_sha256": "683ec3778c8dcc44a6d67f0aa146f65998e0fe7663288a2141258414f5c30f20",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-170",
+   "permute": true,
+   "raw_sha256": "fa67f61a99c1400828c345fac596c58f3bbb78ff3ba55e293a5decc77998006a",
+   "basis": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "plan_key_recomputed": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "connection_decisions_key": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "cdk_recomputed": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "source_context_key_recomputed": true,
+   "row_key": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "row_key_recomputed": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "output_sha256": "683ec3778c8dcc44a6d67f0aa146f65998e0fe7663288a2141258414f5c30f20",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-170",
+   "permute": false,
+   "raw_sha256": "fa67f61a99c1400828c345fac596c58f3bbb78ff3ba55e293a5decc77998006a",
+   "basis": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "plan_key_recomputed": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "connection_decisions_key": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "cdk_recomputed": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "source_context_key_recomputed": true,
+   "row_key": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "row_key_recomputed": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "output_sha256": "683ec3778c8dcc44a6d67f0aa146f65998e0fe7663288a2141258414f5c30f20",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-170",
+   "permute": true,
+   "raw_sha256": "fa67f61a99c1400828c345fac596c58f3bbb78ff3ba55e293a5decc77998006a",
+   "basis": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "pdbx-1_555-convention"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "plan_key_recomputed": "5411d76b2765d7893d9129406c2ef47a3d458b8fe87db14b10ec895baefa9a3b",
+   "connection_decisions_key": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "cdk_recomputed": "53febb7f3680cca302300fa724f1e9e4bf4a21c43b626b9021e237ac7aa25dbb",
+   "source_context_key_recomputed": true,
+   "row_key": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "row_key_recomputed": "71f44e01360375a0820c44660cb1ac67eb11526bbb99ece7a7eb5c8909c20276",
+   "output_sha256": "683ec3778c8dcc44a6d67f0aa146f65998e0fe7663288a2141258414f5c30f20",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-171",
+   "permute": false,
+   "raw_sha256": "e7e91c6250647db3aefda0b2d91223f219dc173b28552c9ebd8de9f275159954",
+   "basis": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "plan_key_recomputed": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "connection_decisions_key": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "cdk_recomputed": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "source_context_key_recomputed": true,
+   "row_key": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "row_key_recomputed": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "output_sha256": "1736eb5dbb6308801baa1a9b7741d27aa1bf561f669bd047424fdcfb2485a4df",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-171",
+   "permute": true,
+   "raw_sha256": "e7e91c6250647db3aefda0b2d91223f219dc173b28552c9ebd8de9f275159954",
+   "basis": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "plan_key_recomputed": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "connection_decisions_key": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "cdk_recomputed": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "source_context_key_recomputed": true,
+   "row_key": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "row_key_recomputed": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "output_sha256": "1736eb5dbb6308801baa1a9b7741d27aa1bf561f669bd047424fdcfb2485a4df",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-171",
+   "permute": false,
+   "raw_sha256": "e7e91c6250647db3aefda0b2d91223f219dc173b28552c9ebd8de9f275159954",
+   "basis": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "plan_key_recomputed": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "connection_decisions_key": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "cdk_recomputed": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "source_context_key_recomputed": true,
+   "row_key": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "row_key_recomputed": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "output_sha256": "1736eb5dbb6308801baa1a9b7741d27aa1bf561f669bd047424fdcfb2485a4df",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-171",
+   "permute": true,
+   "raw_sha256": "e7e91c6250647db3aefda0b2d91223f219dc173b28552c9ebd8de9f275159954",
+   "basis": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "plan_key_recomputed": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "connection_decisions_key": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "cdk_recomputed": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "source_context_key_recomputed": true,
+   "row_key": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "row_key_recomputed": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "output_sha256": "1736eb5dbb6308801baa1a9b7741d27aa1bf561f669bd047424fdcfb2485a4df",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-171",
+   "permute": false,
+   "raw_sha256": "e7e91c6250647db3aefda0b2d91223f219dc173b28552c9ebd8de9f275159954",
+   "basis": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "plan_key_recomputed": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "connection_decisions_key": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "cdk_recomputed": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "source_context_key_recomputed": true,
+   "row_key": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "row_key_recomputed": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "output_sha256": "1736eb5dbb6308801baa1a9b7741d27aa1bf561f669bd047424fdcfb2485a4df",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-171",
+   "permute": true,
+   "raw_sha256": "e7e91c6250647db3aefda0b2d91223f219dc173b28552c9ebd8de9f275159954",
+   "basis": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "source-operator"
+   ],
+   "symmetry_class": "one-null",
+   "retained_endpoints": 0,
+   "plan_key": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "plan_key_recomputed": "cbc2c910f6a69184a2acd84e9bcce24b5a8458b61466f1cf5bb9939495972bd3",
+   "connection_decisions_key": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "cdk_recomputed": "5ae1de08fc97b6c0da2d49c887e299a94d9a8e609533ac3ce4617ec240766f69",
+   "source_context_key_recomputed": true,
+   "row_key": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "row_key_recomputed": "3c8574261f4e3e0cf70ad89aea2626db760e5e2ff5e6c389e178ec057d5107e6",
+   "output_sha256": "1736eb5dbb6308801baa1a9b7741d27aa1bf561f669bd047424fdcfb2485a4df",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-172",
+   "permute": false,
+   "raw_sha256": "f83b22ea0a61ed4be4817fcf6398c2d1ec7c0ccf5d8ba0fa6191f87c9a9eea24",
+   "basis": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "symmetry_class": "both-null",
+   "retained_endpoints": 0,
+   "plan_key": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "plan_key_recomputed": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "connection_decisions_key": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "cdk_recomputed": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "source_context_key_recomputed": true,
+   "row_key": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "row_key_recomputed": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "output_sha256": "2f4c52d8ab458cbddf98a9bf9c78b2d366e0dd38228961cb099258d4ce545a3b",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-172",
+   "permute": true,
+   "raw_sha256": "f83b22ea0a61ed4be4817fcf6398c2d1ec7c0ccf5d8ba0fa6191f87c9a9eea24",
+   "basis": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "symmetry_class": "both-null",
+   "retained_endpoints": 0,
+   "plan_key": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "plan_key_recomputed": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "connection_decisions_key": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "cdk_recomputed": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "source_context_key_recomputed": true,
+   "row_key": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "row_key_recomputed": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "output_sha256": "2f4c52d8ab458cbddf98a9bf9c78b2d366e0dd38228961cb099258d4ce545a3b",
+   "seed": "0"
+  },
+  {
+   "scenario": "T021-172",
+   "permute": false,
+   "raw_sha256": "f83b22ea0a61ed4be4817fcf6398c2d1ec7c0ccf5d8ba0fa6191f87c9a9eea24",
+   "basis": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "symmetry_class": "both-null",
+   "retained_endpoints": 0,
+   "plan_key": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "plan_key_recomputed": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "connection_decisions_key": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "cdk_recomputed": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "source_context_key_recomputed": true,
+   "row_key": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "row_key_recomputed": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "output_sha256": "2f4c52d8ab458cbddf98a9bf9c78b2d366e0dd38228961cb099258d4ce545a3b",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-172",
+   "permute": true,
+   "raw_sha256": "f83b22ea0a61ed4be4817fcf6398c2d1ec7c0ccf5d8ba0fa6191f87c9a9eea24",
+   "basis": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "symmetry_class": "both-null",
+   "retained_endpoints": 0,
+   "plan_key": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "plan_key_recomputed": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "connection_decisions_key": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "cdk_recomputed": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "source_context_key_recomputed": true,
+   "row_key": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "row_key_recomputed": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "output_sha256": "2f4c52d8ab458cbddf98a9bf9c78b2d366e0dd38228961cb099258d4ce545a3b",
+   "seed": "1"
+  },
+  {
+   "scenario": "T021-172",
+   "permute": false,
+   "raw_sha256": "f83b22ea0a61ed4be4817fcf6398c2d1ec7c0ccf5d8ba0fa6191f87c9a9eea24",
+   "basis": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "symmetry_class": "both-null",
+   "retained_endpoints": 0,
+   "plan_key": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "plan_key_recomputed": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "connection_decisions_key": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "cdk_recomputed": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "source_context_key_recomputed": true,
+   "row_key": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "row_key_recomputed": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "output_sha256": "2f4c52d8ab458cbddf98a9bf9c78b2d366e0dd38228961cb099258d4ce545a3b",
+   "seed": "12345"
+  },
+  {
+   "scenario": "T021-172",
+   "permute": true,
+   "raw_sha256": "f83b22ea0a61ed4be4817fcf6398c2d1ec7c0ccf5d8ba0fa6191f87c9a9eea24",
+   "basis": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "basis_expected": [
+    "not-applicable",
+    "not-applicable"
+   ],
+   "symmetry_class": "both-null",
+   "retained_endpoints": 0,
+   "plan_key": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "plan_key_recomputed": "8587fe39ae109344ec1694e8b169ea40392beeb95608fec38bc02b36a90faa80",
+   "connection_decisions_key": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "cdk_recomputed": "9b74c241053b9c3ac572bf06d0b80d7f4c0485cc0fe203a5c8b181f956ea90f7",
+   "source_context_key_recomputed": true,
+   "row_key": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "row_key_recomputed": "7644093f1ec276da296b1582044dc36bf2870a01f10c204dce3d0b75ab34e934",
+   "output_sha256": "2f4c52d8ab458cbddf98a9bf9c78b2d366e0dd38228961cb099258d4ce545a3b",
+   "seed": "12345"
+  }
+ ]
+}

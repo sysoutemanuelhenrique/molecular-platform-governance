@@ -1,0 +1,53 @@
+021-CHECKPOINT2-FOCAL-REVIEW - reviewer-own execution log (Claude independent reviewer, 2026-11-29)
+
+ENVIRONMENT (own)
+OS: Linux x86_64 (Anthropic cloud workspace), user root
+Python 3.13.18; pytest 9.1.1; pydantic 2.13.5; PyYAML 6.0.3; click 8.5.0 (preinstalled)
+typer 0.20.0, rich v14.2.0, markdown-it-py v4.0.0, mdurl 0.1.2, shellingham 1.5.4: GitHub tags, isolated PYTHONPATH /tmp/nat/site (collection only)
+Gemmi 0.7.5 native: project-gemmi/gemmi@5cc1c23c6007e0e6cbd69289c6f7c0bff50e943e (v0.7.5) + wjakob/nanobind v2.9.2 (116e098c),
+  cmake -G Ninja -DUSE_PYTHON=ON -DBUILD_GEMMI_PROGRAM=OFF -DGENERATE_STUBS=OFF -DCMAKE_BUILD_TYPE=Release; isolated /tmp, no global install
+  gemmi_ext.cpython-313-x86_64-linux-gnu.so sha256 b2ead32c13bcab9a048ed03cba0115a5870ed5f25677ae59b48d25c601551856 ; gemmi.__version__ == 0.7.5
+RDKit: absent. PyPI unreachable from this session (pip download gemmi==0.7.5 -> no distribution); no install attempted beyond that probe.
+Code: git archive 2410e1220febd79cfc81f348720429bb1ac28cfe -> /tmp/run ; git archive a807b03f44089eb3cbacc14f871b63689a21aec9 -> /tmp/runp (read-only copies; repository untouched)
+PYTHONPATH=<copy>/src:/tmp/nat/site
+
+REFS (git ls-remote, verified before work)
+gov docs/020-a-candidate1-review-20261020 = 60b00b772097a28b638ace97ec6f4bb1cd07d21b (dispatch)
+gov main = a47183dfec8213c765ed43ae482c8c227760a3d5
+gov claude/021-cp2-review-corrections-20261125 = 962ba452c41a0529295d258339326734aaeb612b
+gov claude/021-cp2-adversarial-review-20261125 = 85c605e04ae61b2dad39f7d65d4531db860f71d4
+code feature/increment-021-receptor-materialization = 2410e1220febd79cfc81f348720429bb1ac28cfe (parent a807b03)
+code main = 08b797e0985e123ffd4d7ca7e5a5e8f040e63851
+Input identities: 21 task-listed blobs + 41 manifest inputs (INDEPENDENT_CP2_FOCAL_REVIEW_INPUT_IDENTITIES.json): size/SHA-256/Git blob all match (0 mismatches)
+
+COMMANDS AND OUTCOMES (own)
+python -B -m pytest -p no:cacheprovider --collect-only -q             HEAD: 1603 collected; parent: 1569
+  -> +34 node ids, 0 removed (claude-cp2-focal-review-added-node-ids.txt). 1603 vs supplied 1698: tests/test_promotion_service.py and
+     tests/test_rdkit_tautomer.py skip at module level (importorskip rdkit) and are not collected here.
+python -B -m pytest -p no:cacheprovider tests/test_receptor_parsing.py tests/test_receptor_materialization.py -q -rs   -> 248 passed (11.76s)
+python -B -m pytest -p no:cacheprovider tests/test_receptor_{inspection,selection,resolution,registry,service}.py -q -rs -> 121 passed
+python -B -m pytest -p no:cacheprovider -q -rs -W ignore::DeprecationWarning   HEAD -> 1531 passed, 67 failed, 7 skipped
+  67 failed = 65 tests/test_atomic.py (RawArtifactNoFollowUnavailableError: Route B validated only on Windows 11/NTFS, fails closed on Linux)
+            + 2 tests/test_cli.py (ModuleNotFoundError rdkit). Same failing set at parent a807b03 (68 = same 67 + flaky
+            test_promotion_registry.py::test_eight_processes_same_key_same_ids_exactly_one_winner, which passed 3/3 reruns in isolation).
+  Outcome diff parent->HEAD on 1571 common node ids: 1 change (that flaky test FAILED->PASSED), 0 regressions; 34 new all PASSED.
+git diff --check a807b03..HEAD -- src tests/*.py   -> 0 lines
+git diff --check a807b03..HEAD                     -> 8645 warnings, all in tests/fixtures/.../1A2P_ncs_isolated.cif (deposited bytes, NOTE-1)
+git show --check HEAD -- src + 2 test files        -> 0
+git diff --name-status 08b797e..HEAD / ea8dac9..HEAD / a807b03..HEAD -> only the 4 allowlisted paths + tests/fixtures/receptor_materialization/
+diff 1A2P_trimmed.cif 1A2P_ncs_isolated.cif -> exactly one line removed (metalc2 ... 3_675 D ZN ...); 3 originals/trimmed sha256 unchanged
+late import: import molecular.receptor_materialization, molecular.receptor_parsing (normal and -O) -> gemmi/rdkit not in sys.modules
+production assert statements in both modules: 0 ; parse_receptor_raw (020 reader) not in delta hunks
+AST: test_receptor_materialization.py 0 changed / 0 removed / 6 added top-level defs; test_receptor_parsing.py 0 removed, 15 added,
+     changed: _cp2_source_context, _cp2_resolution, _MINIMAL_CIF (atom 3 CA->CB), _real_fixture_materialize, test_..._over_16mib (assertions to 021 taxonomy)
+
+NATIVE PROBES (own; scripts claude-probe-*.py, raw results claude-cp2-focal-review-native-probes.json)
+cd /tmp && python3 -B /tmp/probes/probes_major.py ; python3 -B /tmp/probes/probes_more.py
+python3 -B /tmp/probes/probe_escape.py /tmp/run ; python3 -B /tmp/probes/probe_escape.py /tmp/runp
+python3 -B /tmp/probes/probe_interrupt.py
+for s in T021-164 166 168 169 170 171 172; seed in 0 1 12345; permute in 0 1: PYTHONHASHSEED=$seed python3 -B /tmp/probes/probe_basis7.py $s $permute  (42 runs)
+(Script file names were prefixed claude-probe- only for the authorized publication path; they import each other by the original names.)
+
+SUPPLIED, NOT RE-EXECUTED BY ME (implementer, Windows 11, Python 3.14.7, Gemmi 0.7.5, Pydantic 2.13.5)
+focus 248 passed; 020 regression 121 passed; full 1693 passed / 5 skipped; 1698 collected.
+NOT EXECUTED: Windows/NTFS, RDKit, CP3/CP4 paths.
