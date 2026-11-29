@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-29",
+  "role": "codex-architect; reconciliation not independent closure",
+  "refs": {
+    "coord": "60b00b772097a28b638ace97ec6f4bb1cd07d21b",
+    "review": "2be191ef39460ec860cf35ef878e05ed7b7d6e66",
+    "code": "2410e1220febd79cfc81f348720429bb1ac28cfe",
+    "main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+    "govmain": "a47183dfec8213c765ed43ae482c8c227760a3d5",
+    "report": "962ba452c41a0529295d258339326734aaeb612b"
+  },
+  "review_outputs_verified": 12,
+  "manifest_declared_outputs_excluding_itself": 11,
+  "review_commit_parent": "60b00b772097a28b638ace97ec6f4bb1cd07d21b",
+  "review_paths_additive_only": true,
+  "input_identities": 59,
+  "scenario_counts": {
+    "COVERED": 78,
+    "PARTIAL": 1
+  },
+  "scenario_total": 79,
+  "remaining_partial_scenario": "T021-072",
+  "independent_closed_findings": [
+    "MAJOR-1",
+    "MAJOR-3",
+    "MAJOR-4",
+    "MAJOR-6",
+    "MINOR-1",
+    "MINOR-2",
+    "MINOR-3",
+    "MINOR-6"
+  ],
+  "independent_partial_findings": [
+    "MAJOR-2",
+    "MAJOR-5",
+    "MAJOR-7",
+    "MINOR-4",
+    "MINOR-5"
+  ],
+  "notes_preserved": [
+    "NOTE-1",
+    "NOTE-2",
+    "NOTE-3",
+    "NOTE-4"
+  ],
+  "qualifications": [
+    {
+      "id": "O-1",
+      "disposition": "NO_ADDITIONAL_CONTRACTUAL_CHANGE",
+      "classification": "NOTE_NONBLOCKING",
+      "basis": "Frozen section6 mandates global atom_site.id uniqueness and distinguishable occurrences; section9 mandates unambiguous connection endpoints. It does not prescribe a universal physical duplicate-atom validator outside connections. Prior source/resolver suggestion offered an implementation location, not a new domain obligation.",
+      "instruction": "Keep MAJOR-6 independently closed. Do not add blanket duplicate-physical-atom rejection or change atom identities outside endpoint resolution. Do not advertise chemical validation of such input."
+    },
+    {
+      "id": "O-2",
+      "disposition": "ACCEPTED_WITHIN_MINOR-5",
+      "classification": "EXISTING_CONTRACT_CONTEXT_FAILURE",
+      "basis": "SPECIAL_POSITION_GUARD_THEN_OMIT requires a resolvable model/residue/altloc context before omission. An informed model absent from the entire RAW cannot be treated as a known excluded model.",
+      "instruction": "Require informed model token to identify actual source model and an unambiguous matching residue/altloc context in that model. A valid matching context in a different, really existing excluded model still yields 1/0/0. Null model retains existing supported interpretation; do not expand missing-residue rules to special positions."
+    },
+    {
+      "id": "N-A",
+      "disposition": "ACCEPTED_FOR_CORRECTION",
+      "classification": "MINOR_PREEXISTING_AUDIT_IDENTITY",
+      "basis": "SCHEMAS exact row envelope uses category and catalogue/CategoryDecision canonical categories use leading underscore. One source row needs a single canonical category namespace across connection and category audit. This qualification is an architectural inference from the combined frozen rules, not an explicit quoted sentence defining underscore.",
+      "instruction": "Use _struct_conn in ConnectionDecision row envelope as in CategoryDecision. Preserve source tokens/ordinal/context. Add literal independent-envelope equality proof and deliberately update affected CP2 row/connection/plan goldens after this fix; preserve all CP1 goldens. Do not rewrite hashes for other categories or treat this as a new profile."
+    },
+    {
+      "id": "N-B",
+      "disposition": "ACCEPTED_DOCUMENTATION_NOTE",
+      "classification": "NOTE_NONBLOCKING",
+      "basis": "NCS isolation intentionally removes exactly one struct_conn row while unrelated omitted source annotations still mention its original coordination. MINOR-6 was independently closed; those source tokens must not be silently rewritten.",
+      "instruction": "Record residual annotations (_pdbx_struct_conn_angle and _struct_site_gen) in new report/provenance addendum. No need to rewrite the existing CIF or reopen the native NCS result."
+    },
+    {
+      "id": "CP3-source-entry-id",
+      "disposition": "CARRIED_TO_CP3_GATE",
+      "classification": "FUTURE_GATE_WITHIN_EXISTING_021",
+      "basis": "Frozen AuditRecord already declares source_entry_id; CP2 source row hashing is closed.",
+      "instruction": "Keep explicit handoff reminder for CP3 audit mapping; do not implement CP3 now."
+    }
+  ],
+  "own_execution": {
+    "python": "3.12.14",
+    "native_gemmi": false,
+    "pytest": false,
+    "rdkit": false,
+    "pure_probes_normal_and_optimized": true,
+    "source": "actual unchanged 2410e122 modules, external copy with optional imports blocked"
+  },
+  "peer_execution": {
+    "os": "Linux",
+    "python": "3.13.18",
+    "gemmi": "0.7.5 native pinned build",
+    "focus_passed": 248,
+    "regression020_passed": 121,
+    "collected": 1603,
+    "passed": 1531,
+    "environment_failures": 67,
+    "skips_reported": 7,
+    "module_level_skips": 2,
+    "item_skips": 5,
+    "rdkit_items_not_collected": 95,
+    "new_items": 34,
+    "removed_items": 0,
+    "preexisting_flaky_concurrency_case": "FAILED->PASSED, three isolated peer reruns passed; do not claim every old outcome identical",
+    "native_probes_declared": 171,
+    "native_basis_runs": 42,
+    "execution_by_architect": false
+  },
+  "implementer_windows_evidence_reference_only": {
+    "passed": 1693,
+    "skipped": 5,
+    "collected": 1698,
+    "reexecuted_by_architect": false
+  },
+  "no_owner_decision_needed_for_within_scope_repairs": true,
+  "independent_closure_of_residuals": false,
+  "code_modified_by_architect": false
+}

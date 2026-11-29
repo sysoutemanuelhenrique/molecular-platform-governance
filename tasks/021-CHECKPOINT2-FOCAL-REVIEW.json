@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "task_id": "021-CHECKPOINT2-FOCAL-REVIEW",
-  "status": "AUTHORIZED_INDEPENDENT_FOCAL_REVIEW",
+  "status": "FOCAL_REVIEW_RECEIVED_REQUEST_CHANGES_RECONCILED",
   "assigned_role": "claude-independent-reviewer-separate-from-implementer",
   "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
   "coordination_branch": "docs/020-a-candidate1-review-20261020",
@@ -89,11 +89,13 @@
     "git_blob_sha": "362879a8d1ca94a3185944c96efd95248d0af1ab"
   },
   "architect_reconciliation": {
-    "path": "increments/021/41-checkpoint2-review-reconciliation/CODEX_INCREMENT_021_CHECKPOINT2_REVIEW_RECONCILIATION.md",
-    "lines": 221,
-    "size_bytes": 22112,
-    "sha256": "a0793d918ef773801c4cbeda0877e65c684169237f3d339a7ba9cd5fbbdf57ab",
-    "git_blob_sha": "36c74849f8ca432ed7cc7dcdc25a148ea428398f"
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "path": "increments/021/44-checkpoint2-focal-review-reconciliation/CODEX_INCREMENT_021_CHECKPOINT2_FOCAL_REVIEW_RECONCILIATION.md",
+    "lines_lf": 119,
+    "size_bytes": 14111,
+    "sha256": "5079ec22cc28a4807dbc4d808470182f93ee7ef9ae835bcaa0ed2ca35bde2708",
+    "git_blob_sha": "647a2e50929ddaa4bd5e5667e7b935cdcf42a63c"
   },
   "corrections_task_at_input": {
     "path": "tasks/021-CHECKPOINT2-REVIEW-CORRECTIONS.json",
@@ -575,5 +577,7 @@
     "No PR/merge/main/config/tag/release/force/rebase/amend/reset/clean/stash or protected local item access",
     "No new chemical scope, CP3 storage/service or CP4 CLI; no automatic agent activation",
     "No requirement to run Windows in a Linux review; preserve actual Windows gates for stages that require them"
-  ]
+  ],
+  "published_review_commit": "2be191ef39460ec860cf35ef878e05ed7b7d6e66",
+  "next_task": "tasks/021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS.json"
 }

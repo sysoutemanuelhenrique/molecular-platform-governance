@@ -1,0 +1,95 @@
+{
+  "note": "Manifest excludes itself; final remote ref/tree/blob identities independently checked after publication",
+  "files": [
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "STATUS.md",
+      "lines_lf": 35,
+      "size_bytes": 2775,
+      "sha256": "c177b224b2739733e53d517218785dfd78823ba778beb5d0d44a89fae74e82a1",
+      "git_blob_sha": "e02796cb7c0ce555605efe954155c2597b6a18bf"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/CODEX_INCREMENT_021_CHECKPOINT2_FOCAL_REVIEW_RECONCILIATION.md",
+      "lines_lf": 119,
+      "size_bytes": 14111,
+      "sha256": "5079ec22cc28a4807dbc4d808470182f93ee7ef9ae835bcaa0ed2ca35bde2708",
+      "git_blob_sha": "647a2e50929ddaa4bd5e5667e7b935cdcf42a63c"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/ARCHITECT_CP2_FOCAL_RESIDUAL_PROBES.py",
+      "lines_lf": 56,
+      "size_bytes": 5288,
+      "sha256": "8f0a372a40bc4bd865a68ee886fbcf7d783a861dacd0e2c7e01d09823babe2ea",
+      "git_blob_sha": "088d22af9dcd33f72939e57adb685bce73097b68"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/ARCHITECT_FOCAL_RECONCILIATION_VERIFICATION.json",
+      "lines_lf": 120,
+      "size_bytes": 5606,
+      "sha256": "40edafce3a3bb4205bcfed1c44ea4d52d5eea643c6ae2b74a94e0ebfb2b99b8d",
+      "git_blob_sha": "5bb781ed5d1657039c4ee1c1ddb31b08e978e431"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/ARCHITECT_PURE_PROBES_NORMAL.json",
+      "lines_lf": 45,
+      "size_bytes": 1324,
+      "sha256": "11f26447629fb6ae673a044f572b988a5cc0770f623f4d074674d7b435d918c6",
+      "git_blob_sha": "31745ffa728403d08ea546bbb6cae9baeeaab9a0"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/ARCHITECT_PURE_PROBES_OPTIMIZED.json",
+      "lines_lf": 45,
+      "size_bytes": 1323,
+      "sha256": "8e109b0ecbe76f84c4b79f1504baf51552c149691f1a77a73776d690b2f9f727",
+      "git_blob_sha": "707c052e854e3ef69a599fc4cf551f7adc12d074"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/FOCAL_RESIDUAL_INPUT_IDENTITIES.json",
+      "lines_lf": 536,
+      "size_bytes": 23080,
+      "sha256": "fd7bc0fabe4920ab760b77291f71be715a43a901c2fa5ce9b967375b862ec757",
+      "git_blob_sha": "acf200787fd7d058514dd60c081f7e6bfbbedd55"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/PRIMARY_SOURCE_CHECKS.json",
+      "lines_lf": 62,
+      "size_bytes": 3633,
+      "sha256": "ca70265298105fcb207e3a52d3d12382780477159629e0bdb43d37b14cab45be",
+      "git_blob_sha": "f5922c2de2846fd025cefd16670515a5d5748d5c"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "tasks/021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS.json",
+      "lines_lf": 594,
+      "size_bytes": 33408,
+      "sha256": "d092c05216337e2638f8dc0469ead43d7d0da0a25b66721ed8cb33f528ee28ff",
+      "git_blob_sha": "76d5cdcb2f10444e02c1e2a27dc082f0b328338f"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "tasks/021-CHECKPOINT2-FOCAL-REVIEW.json",
+      "lines_lf": 583,
+      "size_bytes": 35530,
+      "sha256": "dc886667c376ea21fb0741f53e526e9e2b9cc3c69a842f817a2bd0a10d8e6a05",
+      "git_blob_sha": "c5ebaf09b62c1c6f45b9a34f20e6dd949bbe4bf3"
+    }
+  ]
+}

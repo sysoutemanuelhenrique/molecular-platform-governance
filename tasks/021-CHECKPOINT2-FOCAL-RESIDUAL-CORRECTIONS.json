@@ -1,0 +1,594 @@
+{
+  "schema_version": "1.0",
+  "task_id": "021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS",
+  "status": "AUTHORIZED_CORRECTIONS_WITHIN_EXISTING_CP2_SCOPE",
+  "assigned_role": "claude-implementer-separate-from-independent-reviewer",
+  "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
+  "coordination_branch": "docs/020-a-candidate1-review-20261020",
+  "coordination_head_before_publication": "60b00b772097a28b638ace97ec6f4bb1cd07d21b",
+  "execution_snapshot": "Exact new dispatch SHA supplied after remote verification. Confirm coordination head equals it; old60b00b77 is historical input, not execution head.",
+  "read_before_work": [
+    "AGENTS.md",
+    "protocol/AGENT_WORKFLOW.md",
+    "STATUS.md",
+    "tasks/021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS.json"
+  ],
+  "code_repository": "sysoutemanuelhenrique/molecular-platform",
+  "code_branch": "feature/increment-021-receptor-materialization",
+  "code_head_before_corrections": "2410e1220febd79cfc81f348720429bb1ac28cfe",
+  "approved_cp1_commit": "ea8dac9cdc203c337d7f3f9947b54042291f7484",
+  "code_baseline": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+  "expected_code_main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+  "expected_governance_main": "a47183dfec8213c765ed43ae482c8c227760a3d5",
+  "independent_review_branch": "claude/021-cp2-focal-review-20261129",
+  "independent_review_commit": "2be191ef39460ec860cf35ef878e05ed7b7d6e66",
+  "independent_review_report": {
+    "path": "increments/021/43-checkpoint2-focal-review/CLAUDE_INCREMENT_021_CHECKPOINT2_FOCAL_REVIEW.md",
+    "size_bytes": 20745,
+    "lines_lf": 230,
+    "sha256": "030cd02f3df197700ea7d0bd21070d9a27f00c6bc9b11e17329508f20fef2672",
+    "git_blob_sha": "609e3a90e8b240cc3dcf144b347991dd72cfdc6d",
+    "repository": "governance",
+    "commit": "2be191ef39460ec860cf35ef878e05ed7b7d6e66"
+  },
+  "independent_scenario_table": {
+    "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-cp2-focal-review-scenario-matrix.csv",
+    "size_bytes": 26766,
+    "lines_lf": 80,
+    "sha256": "60fefe2ce1aa36f44257525d476787e5cc0297fb1932837ee7e0cbc6a83a47f6",
+    "git_blob_sha": "da35f70c257c3be71e67b95f98aa2f298aef14bd",
+    "repository": "governance",
+    "commit": "2be191ef39460ec860cf35ef878e05ed7b7d6e66"
+  },
+  "independent_output_manifest": {
+    "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-cp2-focal-review-output-identities.json",
+    "size_bytes": 4293,
+    "lines_lf": 114,
+    "sha256": "cba0f66309ee60a25a6859853bb4dee60fca903c53c9743f26e219ef000a6626",
+    "git_blob_sha": "69cb746612a704838959e879d01a01afd2d6ccc8",
+    "repository": "governance",
+    "commit": "2be191ef39460ec860cf35ef878e05ed7b7d6e66"
+  },
+  "prior_implementation_report_branch": "claude/021-cp2-review-corrections-20261125",
+  "prior_implementation_report_commit": "962ba452c41a0529295d258339326734aaeb612b",
+  "architect_reconciliation": {
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "path": "increments/021/44-checkpoint2-focal-review-reconciliation/CODEX_INCREMENT_021_CHECKPOINT2_FOCAL_REVIEW_RECONCILIATION.md",
+    "lines_lf": 119,
+    "size_bytes": 14111,
+    "sha256": "5079ec22cc28a4807dbc4d808470182f93ee7ef9ae835bcaa0ed2ca35bde2708",
+    "git_blob_sha": "647a2e50929ddaa4bd5e5667e7b935cdcf42a63c"
+  },
+  "architect_verification": {
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/ARCHITECT_FOCAL_RECONCILIATION_VERIFICATION.json",
+    "lines_lf": 120,
+    "size_bytes": 5606,
+    "sha256": "40edafce3a3bb4205bcfed1c44ea4d52d5eea643c6ae2b74a94e0ebfb2b99b8d",
+    "git_blob_sha": "5bb781ed5d1657039c4ee1c1ddb31b08e978e431"
+  },
+  "input_manifest": {
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/FOCAL_RESIDUAL_INPUT_IDENTITIES.json",
+    "lines_lf": 536,
+    "size_bytes": 23080,
+    "sha256": "fd7bc0fabe4920ab760b77291f71be715a43a901c2fa5ce9b967375b862ec757",
+    "git_blob_sha": "acf200787fd7d058514dd60c081f7e6bfbbedd55"
+  },
+  "official_source_checks": {
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/PRIMARY_SOURCE_CHECKS.json",
+    "lines_lf": 62,
+    "size_bytes": 3633,
+    "sha256": "ca70265298105fcb207e3a52d3d12382780477159629e0bdb43d37b14cab45be",
+    "git_blob_sha": "f5922c2de2846fd025cefd16670515a5d5748d5c"
+  },
+  "architect_pure_probes": [
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/ARCHITECT_CP2_FOCAL_RESIDUAL_PROBES.py",
+      "lines_lf": 56,
+      "size_bytes": 5288,
+      "sha256": "8f0a372a40bc4bd865a68ee886fbcf7d783a861dacd0e2c7e01d09823babe2ea",
+      "git_blob_sha": "088d22af9dcd33f72939e57adb685bce73097b68"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/ARCHITECT_PURE_PROBES_NORMAL.json",
+      "lines_lf": 45,
+      "size_bytes": 1324,
+      "sha256": "11f26447629fb6ae673a044f572b988a5cc0770f623f4d074674d7b435d918c6",
+      "git_blob_sha": "31745ffa728403d08ea546bbb6cae9baeeaab9a0"
+    },
+    {
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/evidence/ARCHITECT_PURE_PROBES_OPTIMIZED.json",
+      "lines_lf": 45,
+      "size_bytes": 1323,
+      "sha256": "8e109b0ecbe76f84c4b79f1504baf51552c149691f1a77a73776d690b2f9f727",
+      "git_blob_sha": "707c052e854e3ef69a599fc4cf551f7adc12d074"
+    }
+  ],
+  "frozen_specification": {
+    "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+    "lines": 377,
+    "size_bytes": 64746,
+    "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8"
+  },
+  "normative_annexes": [
+    {
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "lines": 106,
+      "size_bytes": 16601,
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "lines": 2045,
+      "size_bytes": 50480,
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "lines": 174,
+      "size_bytes": 23307,
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "lines": 173,
+      "size_bytes": 6937,
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb"
+    }
+  ],
+  "normative_package_key": "d1726d1ae0ae5929e6f8a97f9bb0916e3e205af6d841246b7fba58972570f69b",
+  "specification_freeze_commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+  "implementation_brief": {
+    "path": "increments/021/34-checkpoint2-preparation/CHECKPOINT2_IMPLEMENTATION_BRIEF.md",
+    "lines": 109,
+    "size_bytes": 20421,
+    "sha256": "9bab402c9bb103ab5da0d127bf2c966a0382bae944c8d8178c09efc82dffe4b3",
+    "git_blob_sha": "866d8cf4257c9b40f9b12a7f3083022eefa4a675"
+  },
+  "owner_authorization_record": {
+    "path": "increments/021/34-checkpoint2-preparation/OWNER_CHECKPOINT2_IMPLEMENTATION_AUTHORIZATION.md",
+    "lines": 64,
+    "size_bytes": 5146,
+    "sha256": "24fd79e8c59ff34b2e4d321617f295014a9ebac2656ad10ef405a4b42d8d0e66",
+    "git_blob_sha": "1f0987e4c50caad26b585c5c96e5f419183034a7"
+  },
+  "owner_message_literal": "Autorizo somente o Checkpoint 2 do Incremento 021,\nconforme tasks/021-CHECKPOINT2-IMPLEMENTATION.json\npublicada no commit\na0b6083dfcaa456bcebb288120d198e3de2bf5be.\n\nAutorizo implementação, testes, commit e push apenas\nna allowlist da tarefa, na branch\nfeature/increment-021-receptor-materialization,\npartindo de ea8dac9cdc203c337d7f3f9947b54042291f7484.\n\nAutorizo o relatório nos caminhos definidos,\nem branch própria do governance.\n\nNão autorizo CP3, alteração do contrato congelado,\nPR, merge ou alteração de main.",
+  "authorization_basis": "Existing explicit owner CP2 implementation/tests/commit/push and own governance report authorization. These are in-scope repairs to accepted frozen obligations; no additional checkpoint or approval inferred.",
+  "implementation_authorized": true,
+  "code_commit_push_authorized": true,
+  "own_governance_report_commit_push_authorized": true,
+  "code_allowlist": [
+    "src/molecular/receptor_parsing.py",
+    "src/molecular/receptor_materialization.py",
+    "tests/test_receptor_parsing.py",
+    "tests/test_receptor_materialization.py"
+  ],
+  "new_fixture_root_allowlist": "tests/fixtures/receptor_materialization/",
+  "fixture_content": "Scientific fixtures, provenance, oracles only, no executable scripts in fixture subtree",
+  "independent_dispositions_preserved": [
+    {
+      "id": "MAJOR-1",
+      "independent_status": "CLOSED",
+      "architect_disposition": "ACCEPTED_AND_PRESERVED",
+      "further_work": "Regression controls only; do not reopen by preference"
+    },
+    {
+      "id": "MAJOR-3",
+      "independent_status": "CLOSED",
+      "architect_disposition": "ACCEPTED_AND_PRESERVED",
+      "further_work": "Regression controls only; do not reopen by preference"
+    },
+    {
+      "id": "MAJOR-4",
+      "independent_status": "CLOSED",
+      "architect_disposition": "ACCEPTED_AND_PRESERVED",
+      "further_work": "Regression controls only; do not reopen by preference"
+    },
+    {
+      "id": "MAJOR-6",
+      "independent_status": "CLOSED",
+      "architect_disposition": "ACCEPTED_AND_PRESERVED",
+      "further_work": "Regression controls only; do not reopen by preference"
+    },
+    {
+      "id": "MINOR-1",
+      "independent_status": "CLOSED",
+      "architect_disposition": "ACCEPTED_AND_PRESERVED",
+      "further_work": "Regression controls only; do not reopen by preference"
+    },
+    {
+      "id": "MINOR-2",
+      "independent_status": "CLOSED",
+      "architect_disposition": "ACCEPTED_AND_PRESERVED",
+      "further_work": "Regression controls only; do not reopen by preference"
+    },
+    {
+      "id": "MINOR-3",
+      "independent_status": "CLOSED",
+      "architect_disposition": "ACCEPTED_AND_PRESERVED",
+      "further_work": "Regression controls only; do not reopen by preference"
+    },
+    {
+      "id": "MINOR-6",
+      "independent_status": "CLOSED",
+      "architect_disposition": "ACCEPTED_AND_PRESERVED",
+      "further_work": "Regression controls only; do not reopen by preference"
+    },
+    {
+      "id": "MAJOR-2",
+      "independent_status": "PARTIAL",
+      "architect_disposition": "ACCEPTED_RESIDUAL",
+      "further_work": "Permanent raw-numeric native cases and factual report addendum; behavior independently confirmed"
+    },
+    {
+      "id": "MAJOR-5",
+      "independent_status": "PARTIAL",
+      "architect_disposition": "ACCEPTED_RESIDUAL",
+      "further_work": "Retained branched atom occurrence to scheme/list mapping with source namespaces"
+    },
+    {
+      "id": "MAJOR-7",
+      "independent_status": "PARTIAL",
+      "architect_disposition": "ACCEPTED_RESIDUAL",
+      "further_work": "Narrow adapter refusal/typed translation for indistinguishable occurrence"
+    },
+    {
+      "id": "MINOR-4",
+      "independent_status": "PARTIAL",
+      "architect_disposition": "ACCEPTED_RESIDUAL",
+      "further_work": "Permanent native seven-pair tests with real metadata/RAW, independent envelopes and actual visit permutation"
+    },
+    {
+      "id": "MINOR-5",
+      "independent_status": "PARTIAL",
+      "architect_disposition": "ACCEPTED_RESIDUAL",
+      "further_work": "Permanent special-position cases plus O-2 invalid source-model qualification"
+    },
+    {
+      "id": "NOTE-1",
+      "independent_status": "PRESERVED",
+      "architect_disposition": "ACCEPTED_CARRIED",
+      "further_work": "Preserve prior qualified disposition; no new scientific scope"
+    },
+    {
+      "id": "NOTE-2",
+      "independent_status": "PRESERVED",
+      "architect_disposition": "ACCEPTED_CARRIED",
+      "further_work": "Preserve prior qualified disposition; no new scientific scope"
+    },
+    {
+      "id": "NOTE-3",
+      "independent_status": "PRESERVED",
+      "architect_disposition": "ACCEPTED_CARRIED",
+      "further_work": "Preserve prior qualified disposition; no new scientific scope"
+    },
+    {
+      "id": "NOTE-4",
+      "independent_status": "PRESERVED",
+      "architect_disposition": "ACCEPTED_CARRIED",
+      "further_work": "Preserve prior qualified disposition; no new scientific scope"
+    }
+  ],
+  "architect_qualifications": [
+    {
+      "id": "O-1",
+      "disposition": "NO_ADDITIONAL_CONTRACTUAL_CHANGE",
+      "classification": "NOTE_NONBLOCKING",
+      "basis": "Frozen section6 mandates global atom_site.id uniqueness and distinguishable occurrences; section9 mandates unambiguous connection endpoints. It does not prescribe a universal physical duplicate-atom validator outside connections. Prior source/resolver suggestion offered an implementation location, not a new domain obligation.",
+      "instruction": "Keep MAJOR-6 independently closed. Do not add blanket duplicate-physical-atom rejection or change atom identities outside endpoint resolution. Do not advertise chemical validation of such input."
+    },
+    {
+      "id": "O-2",
+      "disposition": "ACCEPTED_WITHIN_MINOR-5",
+      "classification": "EXISTING_CONTRACT_CONTEXT_FAILURE",
+      "basis": "SPECIAL_POSITION_GUARD_THEN_OMIT requires a resolvable model/residue/altloc context before omission. An informed model absent from the entire RAW cannot be treated as a known excluded model.",
+      "instruction": "Require informed model token to identify actual source model and an unambiguous matching residue/altloc context in that model. A valid matching context in a different, really existing excluded model still yields 1/0/0. Null model retains existing supported interpretation; do not expand missing-residue rules to special positions."
+    },
+    {
+      "id": "N-A",
+      "disposition": "ACCEPTED_FOR_CORRECTION",
+      "classification": "MINOR_PREEXISTING_AUDIT_IDENTITY",
+      "basis": "SCHEMAS exact row envelope uses category and catalogue/CategoryDecision canonical categories use leading underscore. One source row needs a single canonical category namespace across connection and category audit. This qualification is an architectural inference from the combined frozen rules, not an explicit quoted sentence defining underscore.",
+      "instruction": "Use _struct_conn in ConnectionDecision row envelope as in CategoryDecision. Preserve source tokens/ordinal/context. Add literal independent-envelope equality proof and deliberately update affected CP2 row/connection/plan goldens after this fix; preserve all CP1 goldens. Do not rewrite hashes for other categories or treat this as a new profile."
+    },
+    {
+      "id": "N-B",
+      "disposition": "ACCEPTED_DOCUMENTATION_NOTE",
+      "classification": "NOTE_NONBLOCKING",
+      "basis": "NCS isolation intentionally removes exactly one struct_conn row while unrelated omitted source annotations still mention its original coordination. MINOR-6 was independently closed; those source tokens must not be silently rewritten.",
+      "instruction": "Record residual annotations (_pdbx_struct_conn_angle and _struct_site_gen) in new report/provenance addendum. No need to rewrite the existing CIF or reopen the native NCS result."
+    },
+    {
+      "id": "CP3-source-entry-id",
+      "disposition": "CARRIED_TO_CP3_GATE",
+      "classification": "FUTURE_GATE_WITHIN_EXISTING_021",
+      "basis": "Frozen AuditRecord already declares source_entry_id; CP2 source row hashing is closed.",
+      "instruction": "Keep explicit handoff reminder for CP3 audit mapping; do not implement CP3 now."
+    }
+  ],
+  "correction_groups": [
+    {
+      "id": "FR-01",
+      "findings": [
+        "MAJOR-5",
+        "T021-072"
+      ],
+      "kind": "PRODUCTION_AND_NATIVE_TESTS",
+      "contract": "section11 and catalogue retained branch/scheme coherence",
+      "implementation": "Map each retained branched residue occurrence in M to source scheme using label asym/entity plus supported PDB locators: scheme.pdb_seq_num -> atom_site.auth_seq_id, pdb_asym_id -> auth_asym_id when informed, pdb_ins_code -> pdbx_PDB_ins_code with raw-null distinction. Then validate scheme(mon_id,num,entity) against branch_list(comp_id,num,entity) and atom label CCD. mon_id maps label_comp_id; pdb_mon_id maps auth_comp_id only where that source field exists. Read optional atom raw columns by ordinal; do not extend frozen DTO/schema or infer auth_comp from label. Do not alias auth_seq_num to atom_site.auth_seq_id or num to author numbering. Multiple valid microheterogeneity/altloc rows are not first-match evidence: full occurrence/compound mapping must be unambiguous. If supported source locator is absent/contradictory and mapping cannot be proved, reject typed INVALID_CIF/plan with concise profile-context explanation. Keep declared unobserved monomers/leaving atoms; no graph reconstruction.",
+      "acceptance": [
+        "Native valid NAG/BMA branch kept in full, declared unobserved MAN and no-coordinates leaving atoms accepted, absent branch_link still unavailability",
+        "Both reviewer counterexamples refused: coherent list/scheme swapped vs actual atoms, and atom component contradicting scheme/list",
+        "Nontrivial positive auth_seq != branch num, author/label component aliases distinct, author seq alphanumeric/negative where valid; no arbitrary numeric scientific-ID normalization",
+        "Native contradiction/ambiguous/missing mapping/insertion context refused without graph repair; relevant original scalar/compound checks and source/output order preserved",
+        "If a pure positive fixture previously lacked a provable locator, enrich it explicitly and document the rationale; never weaken a correct old assertion just to make tests green"
+      ]
+    },
+    {
+      "id": "FR-02",
+      "findings": [
+        "MAJOR-7"
+      ],
+      "kind": "NARROW_PRODUCTION_GUARD_AND_NATIVE_TEST",
+      "contract": "section6 distinguishability and frozen error taxonomy",
+      "implementation": "Prefer an explicit missing label_seq_id AND auth_seq_id guard in _build_atom_observations before OccurrenceIdentity construction. Raise existing MaterializationAdapterError(INVALID_CIF), translated by the existing narrow public-boundary catch to MaterializationExecutionError(INVALID_CIF,phase=plan) from cause. Alternative equally narrow identity-construction translation needs exact validation-error scope; never catch ValidationError around the whole pipeline or generic Exception/BaseException. Preserve pure model validation, CP1 behavior and original KI/SystemExit.",
+      "acceptance": [
+        "Public native water-no-seq counterexample produces typed INVALID_CIF/plan with correct cause and no raw pydantic ValidationError",
+        "Valid auth-only occurrence accepted, valid label sequence accepted; raw quoted null lookalikes not silently turned into null",
+        "Existing raw/parse/engine taxonomy cases and14 interruption controls unchanged"
+      ]
+    },
+    {
+      "id": "FR-03",
+      "findings": [
+        "MAJOR-2",
+        "A42-02"
+      ],
+      "kind": "PERMANENT_TESTS_AND_REPORT_ERRATUM",
+      "contract": "accepted raw numeric/finite/integer obligations; behavior already independently confirmed",
+      "implementation": "Add permanent production/native cases for quoted occupancy/B (single/double/multiline or chosen representative with clear lexical controls), real nulls/zero/signed/exponent/su positives and malformed placements; formal_charge null/0/signed integer vs quoted/float/abc/underscore/non-ASCII negatives; quoted/nonfinite NCS matrix/vector and U/B tensor fields in actual pipeline. Reuse genuine isolated1A2P source for NCS/tensor full-flow evidence where useful, no success mock. Add a new report erratum stating older claimed test extensions did not exist; preserve historical report.",
+      "acceptance": [
+        "Cases exercise real public pipeline and assert code/phase and token preservation for valid entries, not only helper names",
+        "No chemical charge range/calculation or canonical-spelling restriction for +1/01; preserve distinction from exact operator/native IDs",
+        "Report maps every new parameter/nodeID to production call and actual result; no unsupported assertion of existing coverage"
+      ]
+    },
+    {
+      "id": "FR-04",
+      "findings": [
+        "MINOR-4",
+        "A42-01"
+      ],
+      "kind": "PERMANENT_NATIVE_DETERMINISM_PROOF",
+      "contract": "section10.1 seven reachable pairs and fixed RAW/hash production tests",
+      "implementation": "Add repository native seven-pair tests calling materialize_receptor_cif021 with genuine RAW bytes and real four-document snapshots. For each pair compare unchanged RAW/metadata across PYTHONHASHSEED variants and an effective recorded in-memory category/column visit reversal. A wrapper may only reorder original real DOM dictionaries; real parsing/serialization/verification must remain, never fabricate success. Recompute frozen H envelopes independently, pin literal goldens after FR-06 and record their input/derivation. Different pairs can legitimately have different RAW hashes; only visits/seeds of the same pair share bytes. Reviewer basis7 script is a vetted reference, not a required external dependency; adapt imports and paths to permanent tests.",
+      "acceptance": [
+        "Seven native reachable bases, two rejected impossible DTO pairs, actual visit order changed and same bytes/keys/output within each pair",
+        "Permanent tests fail when relevant sorting/identity basis/row category changes; literals not obtained from the same function under test at assertion time",
+        "Old useful pure tests retained or explicitly strengthened, not removed wholesale; preserve CP1 13goldens"
+      ]
+    },
+    {
+      "id": "FR-05",
+      "findings": [
+        "MINOR-5",
+        "O-2",
+        "A42-02"
+      ],
+      "kind": "PERMANENT_TESTS_AND_SOURCE_CONTEXT_GUARD",
+      "contract": "SPECIAL_POSITION_GUARD_THEN_OMIT invalid versus known removed context",
+      "implementation": "Add native permanent special-position cases for1/01/+1/null model positives, quoted/0/negative/float/malformed model refusals and unknown-altloc refusal. Before converting no matches into zero overlap, validate that informed model exists in RAW and residue/altloc context is resolvable in that declared model; do not ignore an informed field because a similar residue exists elsewhere. Preserve numeric model comparison and literal source tokens. Keep valid zero-overlap for a fully matching context in another actually present excluded model or a removed component.",
+      "acceptance": [
+        "Single-model3DG1 annotated model2 refuses typed INVALID_CIF/plan rather than1/0/0",
+        "Real multi-model positive with matching residue in excludedmodel yields1/0/0; model exists elsewhere but named residue does not match must refuse as unresolved",
+        "Existing1/1/3 and unique atom counters, retained-only warning, null/model/altloc and removed cases preserved; no changes to missing-residue category semantics"
+      ]
+    },
+    {
+      "id": "FR-06",
+      "findings": [
+        "N-A"
+      ],
+      "kind": "CANONICAL_ROW_IDENTITY_FIX_AND_GOLDENS",
+      "contract": "SCHEMAS row_key envelope plus canonical category audit",
+      "implementation": "Align connection compute_row_key call category with canonical _struct_conn. Do not globally normalize scientific IDs/tokens or alter unrelated parser naming conventions. Validate same RAW/source_context/ordinal/tag-token row has the same row_key through connection and category-audit paths. Record expected downstream connection/plan key changes as correction to existing frozen envelope implementation. No released/persisted CP2 bundle is being migrated; do not add migration/storage code.",
+      "acceptance": [
+        "Independent hand-written H envelope with category=_struct_conn equals actual ConnectionDecision row_key and corresponding compute_source_rows_key row input",
+        "Native proof plus permanent source-row equality/golden case; preserve ordinals, raw quoting/nulls, partner order and tokens",
+        "Explicitly update only affected CP2 hashes/oracles after all fixes, with independently reconstructed payloads; keep all13CP1goldens unchanged"
+      ]
+    }
+  ],
+  "normative_scenarios": [
+    "T021-041",
+    "T021-042",
+    "T021-043",
+    "T021-044",
+    "T021-045",
+    "T021-046",
+    "T021-047",
+    "T021-048",
+    "T021-049",
+    "T021-050",
+    "T021-051",
+    "T021-052",
+    "T021-053",
+    "T021-054",
+    "T021-055",
+    "T021-056",
+    "T021-057",
+    "T021-058",
+    "T021-059",
+    "T021-060",
+    "T021-061",
+    "T021-062",
+    "T021-063",
+    "T021-064",
+    "T021-065",
+    "T021-066",
+    "T021-067",
+    "T021-068",
+    "T021-069",
+    "T021-070",
+    "T021-071",
+    "T021-072",
+    "T021-073",
+    "T021-074",
+    "T021-075",
+    "T021-076",
+    "T021-077",
+    "T021-078",
+    "T021-079",
+    "T021-080",
+    "T021-081",
+    "T021-082",
+    "T021-083",
+    "T021-084",
+    "T021-085",
+    "T021-086",
+    "T021-087",
+    "T021-088",
+    "T021-089",
+    "T021-090",
+    "T021-141",
+    "T021-142",
+    "T021-143",
+    "T021-144",
+    "T021-145",
+    "T021-146",
+    "T021-147",
+    "T021-148",
+    "T021-149",
+    "T021-150",
+    "T021-151",
+    "T021-152",
+    "T021-153",
+    "T021-154",
+    "T021-155",
+    "T021-156",
+    "T021-157",
+    "T021-158",
+    "T021-162",
+    "T021-164",
+    "T021-165",
+    "T021-166",
+    "T021-167",
+    "T021-168",
+    "T021-169",
+    "T021-170",
+    "T021-171",
+    "T021-172",
+    "T021-173"
+  ],
+  "normative_scenario_count": 79,
+  "independent_coverage_reference": {
+    "COVERED": 78,
+    "PARTIAL": 1,
+    "GAP": 0
+  },
+  "remaining_partial_scenario": "T021-072",
+  "existing_independent_closed_findings": [
+    "MAJOR-1",
+    "MAJOR-3",
+    "MAJOR-4",
+    "MAJOR-6",
+    "MINOR-1",
+    "MINOR-2",
+    "MINOR-3",
+    "MINOR-6"
+  ],
+  "preflight": [
+    "Confirm dispatch/code/review/report/bothmain remote refs exactly, read instructions/fullreconciliation and relevant frozen/peer evidence; identity drift stops work without resets.",
+    "Inspect local clone/origin/branch/index/diff before work. Preserve authorized partial changes/untracked protected items; do not return to olda807b03 or redo completed patches. 020A remains STAND-BY.",
+    "Use actual native Gemmi0.7.5 in isolated environment, preserving project/frozen pins. Existing project dependencies may be prepared in external disposable environment when session permits; no global installs/new project dependency/pyproject edits or unverified third-party scripts.",
+    "Cloud session does not grant PR/merge or main access. If platform enforces a different code branch and cannot publish the explicitly owner-authorized feature branch, report limitation; do not silently expand code publication authorization."
+  ],
+  "required_work": [
+    "Implement/verify all six groups as one coherent repair set. FR-03/04 are proof/report tasks for behavior already independently demonstrated, not a new scientific rewrite.",
+    "Do FR-06 canonical row identity before final native/pure CP2 golden calculation; document expected affected hashes and keep CP1 13 goldens/R1 immutable unless a real regression requires architect reconciliation.",
+    "Read reviewed peer scripts as reproducible evidence, vet before use and adapt their session paths/import prefixes; do not add them as dependencies or fabricate native success with a mock.",
+    "No global duplicate physical-atom validator per O-1; strict informed-model contextual mapping per O-2; N-B documentation addendum; carry original entry id to CP3 gate only.",
+    "Add report erratum identifying the previously inaccurate claims about tests; preserve previous report/review files. Provide each residual mapping to exact permanent function/parameter/nodeID and actual outcome.",
+    "Reconcile79 scenarios with previous78coverage inherited honestly and permanent proof distinguished. Preserve alreadyclosed8/findings/4NOTES, 15cells, native NCS fixture/negative and output validation.",
+    "Run focus and regression020, then fullsuite in available real environment; report commands, exact collection/skips/nativeversions, distinguish all67 known Linux environment failures from changed code outcomes. Do not claim Windows tests or1693+5 as new execution.",
+    "Do not remove or weaken previous correct tests, snapshots or RAWs to force green status; record enriched pure fixtures and every deliberate CP2 oracle update.",
+    "Before additive code commit/push check delta/cumulativeallowlist, sourceswhitespace separately from depositedCIF and remote SHAs/mains. Only own explicitpaths staged, no gitaddall/reset/clean/stash/rebase/amend/force.",
+    "Publish a complete own report, 79matrix, actual logs and allcode/fixture Git-blob identities in ownbranch from exactdispatch, verifyremote. If interrupted, preserve work and mark partial; do not declare allclosed/completed or redo patches on resume.",
+    "Stop after delivery for architect receipt and focused independent closure; do not selfapproveCP2 or prepare/implementCP3."
+  ],
+  "verification_commands": [
+    "python -B -m pytest --collect-only -q",
+    "python -B -m pytest -p no:cacheprovider tests/test_receptor_parsing.py tests/test_receptor_materialization.py -q -rs",
+    "python -B -m pytest -p no:cacheprovider tests/test_receptor_inspection.py tests/test_receptor_selection.py tests/test_receptor_resolution.py tests/test_receptor_registry.py tests/test_receptor_service.py -q -rs",
+    "python -B -m pytest -p no:cacheprovider -q -rs",
+    "git diff --check",
+    "git diff --name-status ea8dac9cdc203c337d7f3f9947b54042291f7484..HEAD",
+    "git diff --name-status 08b797e0985e123ffd4d7ca7e5a5e8f040e63851..HEAD",
+    "git show --check"
+  ],
+  "supplied_independent_evidence_not_implementer_reexecution": {
+    "os": "Linux",
+    "python": "3.13.18",
+    "gemmi": "0.7.5 native pinned build",
+    "focus_passed": 248,
+    "regression020_passed": 121,
+    "collected": 1603,
+    "passed": 1531,
+    "environment_failures": 67,
+    "skips_reported": 7,
+    "module_level_skips": 2,
+    "item_skips": 5,
+    "rdkit_items_not_collected": 95,
+    "new_items": 34,
+    "removed_items": 0,
+    "preexisting_flaky_concurrency_case": "FAILED->PASSED, three isolated peer reruns passed; do not claim every old outcome identical",
+    "native_probes_declared": 171,
+    "native_basis_runs": 42,
+    "execution_by_architect": false
+  },
+  "suggested_governance_output_branch": "claude/021-cp2-focal-residual-corrections-20261129",
+  "governance_output_branch_rule": "New own branch from exact new dispatch SHA; document session-enforced prefix if required. Never move coordination/main or reviewer branches.",
+  "allowed_governance_output_paths": [
+    "increments/021/35-checkpoint2-implementation/evidence/claude-cp2-focal-residual-corrections-report-20261129.md",
+    "increments/021/35-checkpoint2-implementation/evidence/claude-focal-residual-*"
+  ],
+  "required_report": [
+    "Exacttask/authorization/inputSHA/frozenidentity and ownactualenvironment",
+    "Every FR-01..06/O-1/O-2/N-A/N-B disposition with preciseproduction/tests; previous independentclosures preserved, not reaudited by preference",
+    "Actualcollect/focus/020/fullresults, allskips/environmentfailures, priorWindowsfigures supplied only; no generated/fabricated execution",
+    "79matrix distinction independentcoverage/inherited/permanenttests; no forecast of future results",
+    "Independent golden payload derivation and explicit affectedCP2hashes, same source row namespace proof, CP1 preservation",
+    "New factual erratum and NCS residual annotation note; source_entry_id carry to CP3 without implementation",
+    "Final4code+allfixtures Git-byte identity manifest, normal parent/remote refs and mains, ownreportpublication identity",
+    "No independentclosure/CP2approvalorCP3authorization"
+  ],
+  "next_gate": "Architect receives concrete residual delivery, prepares independent targeted closure; owner CP2 decision only after satisfactory independent evidence",
+  "owner_decision_required_now": false,
+  "independent_focal_closure_required": true,
+  "checkpoint2_approved": false,
+  "ready_for_owner_cp2_decision": false,
+  "cp3_implementation_authorized": false,
+  "cp4_implementation_authorized": false,
+  "final_specification_frozen": true,
+  "increment020a": "STAND-BY",
+  "automated_dispatch": false,
+  "restrictions": [
+    "No frozen docs/schema/catalogue/pyproject/code outside allowlist",
+    "No API/CLI/storage/service/registry/activity/CP3/CP4 or future chemistry",
+    "No editing reviewer/architect/historicalreports or STATUS/tasks by implementer",
+    "No PR/merge/main/tag/release/config/formalapproval/comment/force",
+    "No touching protected local items or020A; no automatic agent activation"
+  ]
+}
