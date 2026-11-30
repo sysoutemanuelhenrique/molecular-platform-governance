@@ -1,0 +1,36 @@
+{
+  "code_commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+  "native_executed": false,
+  "pytest_executed": false,
+  "optimized": true,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "observed": {
+    "M5_list_and_scheme_coherent_but_swapped_against_atom_occurrences": {
+      "accepted": false,
+      "type": "MaterializationExecutionError",
+      "code": "INVALID_CIF",
+      "phase": "plan"
+    },
+    "pure_DTO_empty_label_comp_id_is_validationerror": {
+      "accepted": false,
+      "type": "ValidationError",
+      "code": null,
+      "phase": null
+    },
+    "O2_model_not_present_in_source_returns_zero_intersection": {
+      "accepted": false,
+      "type": "MaterializationExecutionError",
+      "code": "INVALID_CIF",
+      "phase": "plan"
+    },
+    "NA_same_tokens_different_category_namespace": {
+      "rowkeys": {
+        "struct_conn": "9d28a53da8dfb7a860a48fad000120b1a686700484673eacbe59952bb043f3cd",
+        "_struct_conn": "5eab9a71b49b3bf8b73a4d797900b91321129befc56a7aaf4b6be5a02e6a9cd8"
+      },
+      "different": true,
+      "independent_envelope_recomputation_matches": true,
+      "callsite_actual_category": "_struct_conn"
+    }
+  }
+}

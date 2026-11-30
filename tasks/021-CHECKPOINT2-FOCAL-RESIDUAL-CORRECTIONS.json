@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "task_id": "021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS",
-  "status": "AUTHORIZED_CORRECTIONS_WITHIN_EXISTING_CP2_SCOPE",
+  "status": "RESIDUAL_DELIVERY_RECEIVED_ADAPTER_ERROR_QUALIFIED",
   "assigned_role": "claude-implementer-separate-from-independent-reviewer",
   "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
   "coordination_branch": "docs/020-a-candidate1-review-20261020",
@@ -590,5 +590,18 @@
     "No editing reviewer/architect/historicalreports or STATUS/tasks by implementer",
     "No PR/merge/main/tag/release/config/formalapproval/comment/force",
     "No touching protected local items or020A; no automatic agent activation"
-  ]
+  ],
+  "delivery_code_commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+  "delivery_report_commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+  "architect_receipt": {
+    "path": "increments/021/45-checkpoint2-residual-delivery-receipt/CODEX_INCREMENT_021_CHECKPOINT2_RESIDUAL_DELIVERY_RECEIPT.md",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 71,
+    "size_bytes": 8652,
+    "sha256": "e8077f72916204550bfd5d37131e18abb66e4baf386120e19ca42af9ac6f62f3",
+    "git_blob_sha": "5aa66a8b91d5d7e992b143234d9eb2173fce9c9b"
+  },
+  "next_task": "tasks/021-CHECKPOINT2-ADAPTER-VALIDATION-ERROR-CORRECTION.json",
+  "independent_focal_closure_pending": true
 }

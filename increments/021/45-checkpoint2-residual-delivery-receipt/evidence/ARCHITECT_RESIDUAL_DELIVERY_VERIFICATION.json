@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-29 America/Sao_Paulo",
+  "role": "codex-architect; receipt not independent closure",
+  "refs": {
+    "coord": "09d9356eae784f1960db181501fbe4d835cdab93",
+    "code": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+    "report": "8a689a58145eebf4834408d834a4e64df2d28696",
+    "review": "2be191ef39460ec860cf35ef878e05ed7b7d6e66",
+    "main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+    "govmain": "a47183dfec8213c765ed43ae482c8c227760a3d5"
+  },
+  "code_parent": "2410e1220febd79cfc81f348720429bb1ac28cfe",
+  "report_parent": "09d9356eae784f1960db181501fbe4d835cdab93",
+  "code_manifest_blobs_verified": 23,
+  "delivery_blobs_verified": 7,
+  "fixtures_unchanged": 19,
+  "delta_files": [
+    "src/molecular/receptor_parsing.py",
+    "src/molecular/receptor_materialization.py",
+    "tests/test_receptor_parsing.py",
+    "tests/test_receptor_materialization.py"
+  ],
+  "ast": [
+    {
+      "path": "tests/test_receptor_parsing.py",
+      "old_test_functions": 76,
+      "new_test_functions": 105,
+      "added": [
+        "test_fr01_native_absent_branch_link_is_unavailability_not_invention",
+        "test_fr01_native_component_contradictions_refused",
+        "test_fr01_native_declared_unobserved_monomer_and_coordinate_free_leaving_atoms_accepted",
+        "test_fr01_native_label_component_never_inferred_as_author_component",
+        "test_fr01_native_locator_namespaces_positive",
+        "test_fr01_native_microheterogeneity_resolved_by_full_component_key",
+        "test_fr01_native_missing_or_ambiguous_mapping_refused",
+        "test_fr01_native_original_compound_checks_still_refuse_first",
+        "test_fr01_native_valid_branch_kept_whole",
+        "test_fr02_distinguishable_occurrences_still_accepted",
+        "test_fr02_label_seq_only_occurrence_accepted",
+        "test_fr02_occurrence_without_label_or_auth_seq_is_typed_invalid_cif_plan",
+        "test_fr03_atom_site_numeric_malformed_or_quoted_refused",
+        "test_fr03_atom_site_numeric_valid_tokens_preserved",
+        "test_fr03_formal_charge_quoted_float_or_non_integer_refused",
+        "test_fr03_formal_charge_valid_integer_or_real_null_preserved",
+        "test_fr03_real_1a2p_quoted_or_nonfinite_ncs_component_refused",
+        "test_fr03_real_1a2p_tensor_quoted_or_nonfinite_refused_and_valid_families_accepted",
+        "test_fr04_seven_native_pairs_have_distinct_plan_keys",
+        "test_fr04_seven_native_pairs_stable_across_seeds_and_visit_permutation",
+        "test_fr05_special_position_altloc_unknown_refused_null_accepted",
+        "test_fr05_special_position_matching_context_in_present_excluded_model_is_zero_overlap",
+        "test_fr05_special_position_model_absent_from_source_refused",
+        "test_fr05_special_position_model_quoted_or_non_positive_refused",
+        "test_fr05_special_position_model_valid_spellings_and_null",
+        "test_fr05_special_position_present_model_without_named_residue_refused",
+        "test_fr05_special_position_removed_component_is_zero_overlap",
+        "test_fr06_connection_and_category_audit_share_one_struct_conn_row_identity",
+        "test_fr06_row_identity_preserves_raw_null_markers_and_partner_order"
+      ],
+      "removed": [],
+      "modified_existing": []
+    },
+    {
+      "path": "tests/test_receptor_materialization.py",
+      "old_test_functions": 139,
+      "new_test_functions": 140,
+      "added": [
+        "test_fr06_pure_connection_row_key_equals_category_audit_row_input"
+      ],
+      "removed": [],
+      "modified_existing": [
+        "test_remaining_retained_categories_individually",
+        "test_branch_compound_references_reject_wrong_endpoint_and_swapped_scheme"
+      ]
+    }
+  ],
+  "new_node_ids_supplied_counted": 97,
+  "new_node_prefix_counts": {
+    "fr06": 3,
+    "fr01": 22,
+    "fr02": 5,
+    "fr03": 39,
+    "fr04": 8,
+    "fr05": 20
+  },
+  "scenario_matrix_rows": 79,
+  "supplied_execution": {
+    "executor": "Claude implementer, cloud Linux",
+    "python": "3.13.18",
+    "gemmi": "0.7.5 native wheel",
+    "rdkit": "2026.3.6 installed",
+    "pydantic": "2.14.4",
+    "focus_passed": 345,
+    "regression020_passed": 121,
+    "collected": 1795,
+    "passed": 1700,
+    "environment_failures": 91,
+    "skipped": 4,
+    "parent_collected": 1698,
+    "parent_passed": 1603,
+    "parent_environment_failures": 91,
+    "parent_skipped": 4,
+    "common_outcomes_reported_unchanged": 1698,
+    "linux_environment_failure_breakdown": {
+      "test_atomic": 65,
+      "test_promotion_service": 25,
+      "test_cli": 1
+    },
+    "windows_reexecuted": false,
+    "reexecuted_by_architect": false
+  },
+  "own_execution": {
+    "python": "3.12.14",
+    "native_gemmi": false,
+    "pytest": false,
+    "rdkit": false,
+    "pure_probes_normal_and_optimized": true,
+    "byte_and_ast_verification": true,
+    "source_test_added_modified_line_whitespace": "clean",
+    "git_diff_check_executed": false
+  },
+  "qualification": {
+    "id": "R-EMPTY",
+    "original_finding": "MAJOR-7 typed public-boundary errors",
+    "status": "ACKNOWLEDGED_BY_IMPLEMENTER; ARCHITECT_QUALIFIED_WITHIN_EXISTING_SCOPE; INDEPENDENT_CLOSURE_PENDING",
+    "problem": "Quoted empty CIF NativeId (for example _atom_site.label_comp_id with token single/double quoted empty string) is already refused by AtomObservation but its pydantic ValidationError escapes the public adapter without code/phase.",
+    "frozen_basis": [
+      "SCHEMAS_021 section1: NativeId is nonempty decoded str up to256 without controls",
+      "Specification section6 atom identity requirements",
+      "Specification section16 typed execution failures, INVALID_CIF",
+      "Accepted MAJOR-7/FR-02 narrow raw/atom mapping taxonomy; no broad wrapping"
+    ],
+    "evidence_split": {
+      "native_public_reproducer": "Reported explicitly in delivered implementer report FR-02; not independently natively executed by architect",
+      "own_pure_probe": "Actual3390550 AtomObservation(ccd=empty) raises ValidationError with no code/phase; expected model rejection",
+      "own_source_inspection": "_build_atom_observations invokes rm.AtomObservation outside any validation-error translation; public materialize boundary catches MaterializationAdapterError for that stage, not raw pydantic ValidationError"
+    },
+    "disposition": "Correct error translation only. No new scientific validation, no change in accepted/rejected RAW set, no schema/contract change; no repetition of delivered FR-01..06.",
+    "implementation": "Catch pydantic.ValidationError only around the one rm.AtomObservation constructor in _build_atom_observations, raise existing MaterializationAdapterError(INVALID_CIF) from cause; preserve existing public narrow translation to MaterializationExecutionError(INVALID_CIF,phase=plan). Equivalent narrowly scoped invariant-specific adapter guards are acceptable if they cover the actual constructible DTO validation failures without widening catches. No catch around whole parser/planner/service.",
+    "error_message": "Fixed bounded template with source row index; do not concatenate str(validation_error), raw CIF content, traceback or filesystem paths into a new public message. Preserve full cause privately.",
+    "acceptance": [
+      "Reproduce original quoted-empty-label_comp_id escape before patch using real public function",
+      "Permanent native regression for that case plus a small representative second NativeId field and valid controls; assert INVALID_CIF/plan and causal chain (Execution->Adapter->ValidationError for constructor catch)",
+      "Only pydantic.ValidationError at exact raw-row DTO construction is translated; original KeyboardInterrupt/SystemExit, existing typed errors and scientific rules remain unchanged",
+      "FR-01..06,345focus baseline controls,13CP1goldens,97newnodes/nativebases and fixtures preserved; only expected new regression items added"
+    ]
+  },
+  "independent_fr01_to_fr06_closure": false,
+  "owner_cp2_decision_ready": false,
+  "cp3_authorized": false,
+  "increment020a": "STAND-BY"
+}

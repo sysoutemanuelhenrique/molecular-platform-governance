@@ -1,0 +1,86 @@
+{
+  "note": "Manifest excludes itself; final remote commit/ref/blob verification performed separately",
+  "files": [
+    {
+      "path": "STATUS.md",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 34,
+      "size_bytes": 2580,
+      "sha256": "d3bd3f7132f95ad9f4ae85ba3e5545d4327d9bb33786799d10b680676d5e694a",
+      "git_blob_sha": "0f33aeb4ab7f34cb4bec4b7ab224a6711f3bbc2b"
+    },
+    {
+      "path": "increments/021/45-checkpoint2-residual-delivery-receipt/CODEX_INCREMENT_021_CHECKPOINT2_RESIDUAL_DELIVERY_RECEIPT.md",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 71,
+      "size_bytes": 8652,
+      "sha256": "e8077f72916204550bfd5d37131e18abb66e4baf386120e19ca42af9ac6f62f3",
+      "git_blob_sha": "5aa66a8b91d5d7e992b143234d9eb2173fce9c9b"
+    },
+    {
+      "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ADAPTER_CORRECTION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 410,
+      "size_bytes": 17585,
+      "sha256": "b6f88c3baf582aeabac7f3377ae747a6a5c111ba2a655db62c4cfd7b400956b8",
+      "git_blob_sha": "ab63d05679747d1bafd35278f9c275d1e5cede7f"
+    },
+    {
+      "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ARCHITECT_CP2_RESIDUAL_RECEIPT_PURE_PROBES.py",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 56,
+      "size_bytes": 5289,
+      "sha256": "a9fa8f304948ce763c39d8c3be3edcb108ebebe055b5352a2c0b49fa714a9042",
+      "git_blob_sha": "e1e0de27acf645a51cfe79dd280f53a60a8ad2e5"
+    },
+    {
+      "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ARCHITECT_PURE_PROBES_NORMAL.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 36,
+      "size_bytes": 1195,
+      "sha256": "5973dcc51a799c9f21d332db8ada024eea76db0abfea76df0c3873d5f8eb7ede",
+      "git_blob_sha": "cf9d1ef45f48ca81cdddca74f8bfc55d324ef6e8"
+    },
+    {
+      "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ARCHITECT_PURE_PROBES_OPTIMIZED.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 36,
+      "size_bytes": 1194,
+      "sha256": "be937170cc981430bb77e6cc8f3d13ee81c02eb7d71706eb24fea3a590abce9d",
+      "git_blob_sha": "6ab6806c8462aac6d957e781105e24534b3ddd46"
+    },
+    {
+      "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ARCHITECT_RESIDUAL_DELIVERY_VERIFICATION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 151,
+      "size_bytes": 8002,
+      "sha256": "ece26d5623077fec7faca9c7d4be9ed1bcccad743a5315bf9b47f4c4101a4d78",
+      "git_blob_sha": "4da4384f27da287dd6d9ad41b8d9f09f11d66137"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT2-ADAPTER-VALIDATION-ERROR-CORRECTION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 258,
+      "size_bytes": 16561,
+      "sha256": "50d0ae39440a660d443e7922bc636cbeaac85983696c75e5a8beaf55a1075986",
+      "git_blob_sha": "7fdd6336e109e0aa00d28689159fc8297aaae85b"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 607,
+      "size_bytes": 34095,
+      "sha256": "c065b219410eb3004c305da39c4c301a72e6d0920a55ec60ea63015b14d0c9bd",
+      "git_blob_sha": "9b155d0796abf6060dedd901924bad19fabb72ed"
+    }
+  ]
+}

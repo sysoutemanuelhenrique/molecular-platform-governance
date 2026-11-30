@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "task_id": "021-CHECKPOINT2-ADAPTER-VALIDATION-ERROR-CORRECTION",
+  "status": "AUTHORIZED_NARROW_CORRECTION_WITHIN_EXISTING_CP2_SCOPE",
+  "assigned_role": "claude-implementer-separate-from-independent-reviewer",
+  "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
+  "coordination_branch": "docs/020-a-candidate1-review-20261020",
+  "coordination_head_before_publication": "09d9356eae784f1960db181501fbe4d835cdab93",
+  "execution_snapshot": "Exact new publication SHA supplied in handoff after remote verification; verify coordination equals it, not historical09d9356.",
+  "read_before_work": [
+    "AGENTS.md",
+    "protocol/AGENT_WORKFLOW.md",
+    "STATUS.md",
+    "tasks/021-CHECKPOINT2-ADAPTER-VALIDATION-ERROR-CORRECTION.json"
+  ],
+  "code_repository": "sysoutemanuelhenrique/molecular-platform",
+  "code_branch": "feature/increment-021-receptor-materialization",
+  "code_head_before_correction": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+  "expected_code_main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+  "expected_governance_main": "a47183dfec8213c765ed43ae482c8c227760a3d5",
+  "delivery_report_branch": "claude/021-cp2-focal-residual-corrections-20261129",
+  "delivery_report_commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+  "delivery_report": {
+    "path": "increments/021/35-checkpoint2-implementation/evidence/claude-cp2-focal-residual-corrections-report-20261129.md",
+    "repository": "governance",
+    "commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+    "size_bytes": 19781,
+    "lines_lf": 257,
+    "sha256": "aab0d42ccecf81150f230e42e46b38be246ed6b6f9f8c6e8d2622fa5841b73c3",
+    "git_blob_sha": "f2261bcbf74d1f02a0f6c4351a54c4e175d900ed"
+  },
+  "independent_previous_review_commit": "2be191ef39460ec860cf35ef878e05ed7b7d6e66",
+  "independent_previous_review_branch": "claude/021-cp2-focal-review-20261129",
+  "architect_receipt": {
+    "path": "increments/021/45-checkpoint2-residual-delivery-receipt/CODEX_INCREMENT_021_CHECKPOINT2_RESIDUAL_DELIVERY_RECEIPT.md",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 71,
+    "size_bytes": 8652,
+    "sha256": "e8077f72916204550bfd5d37131e18abb66e4baf386120e19ca42af9ac6f62f3",
+    "git_blob_sha": "5aa66a8b91d5d7e992b143234d9eb2173fce9c9b"
+  },
+  "architect_verification": {
+    "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ARCHITECT_RESIDUAL_DELIVERY_VERIFICATION.json",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 151,
+    "size_bytes": 8002,
+    "sha256": "ece26d5623077fec7faca9c7d4be9ed1bcccad743a5315bf9b47f4c4101a4d78",
+    "git_blob_sha": "4da4384f27da287dd6d9ad41b8d9f09f11d66137"
+  },
+  "input_manifest": {
+    "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ADAPTER_CORRECTION_INPUT_IDENTITIES.json",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 410,
+    "size_bytes": 17585,
+    "sha256": "b6f88c3baf582aeabac7f3377ae747a6a5c111ba2a655db62c4cfd7b400956b8",
+    "git_blob_sha": "ab63d05679747d1bafd35278f9c275d1e5cede7f"
+  },
+  "pure_probe_evidence": [
+    {
+      "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ARCHITECT_CP2_RESIDUAL_RECEIPT_PURE_PROBES.py",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 56,
+      "size_bytes": 5289,
+      "sha256": "a9fa8f304948ce763c39d8c3be3edcb108ebebe055b5352a2c0b49fa714a9042",
+      "git_blob_sha": "e1e0de27acf645a51cfe79dd280f53a60a8ad2e5"
+    },
+    {
+      "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ARCHITECT_PURE_PROBES_NORMAL.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 36,
+      "size_bytes": 1195,
+      "sha256": "5973dcc51a799c9f21d332db8ada024eea76db0abfea76df0c3873d5f8eb7ede",
+      "git_blob_sha": "cf9d1ef45f48ca81cdddca74f8bfc55d324ef6e8"
+    },
+    {
+      "path": "increments/021/45-checkpoint2-residual-delivery-receipt/evidence/ARCHITECT_PURE_PROBES_OPTIMIZED.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 36,
+      "size_bytes": 1194,
+      "sha256": "be937170cc981430bb77e6cc8f3d13ee81c02eb7d71706eb24fea3a590abce9d",
+      "git_blob_sha": "6ab6806c8462aac6d957e781105e24534b3ddd46"
+    }
+  ],
+  "original_residual_task_snapshot": {
+    "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+    "path": "tasks/021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS.json"
+  },
+  "frozen_specification": {
+    "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+    "lines": 377,
+    "size_bytes": 64746,
+    "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8"
+  },
+  "normative_annexes": [
+    {
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "lines": 106,
+      "size_bytes": 16601,
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "lines": 2045,
+      "size_bytes": 50480,
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "lines": 174,
+      "size_bytes": 23307,
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "lines": 173,
+      "size_bytes": 6937,
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb"
+    }
+  ],
+  "normative_package_key": "d1726d1ae0ae5929e6f8a97f9bb0916e3e205af6d841246b7fba58972570f69b",
+  "specification_freeze_commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+  "implementation_brief": {
+    "path": "increments/021/34-checkpoint2-preparation/CHECKPOINT2_IMPLEMENTATION_BRIEF.md",
+    "lines": 109,
+    "size_bytes": 20421,
+    "sha256": "9bab402c9bb103ab5da0d127bf2c966a0382bae944c8d8178c09efc82dffe4b3",
+    "git_blob_sha": "866d8cf4257c9b40f9b12a7f3083022eefa4a675"
+  },
+  "owner_authorization_record": {
+    "path": "increments/021/34-checkpoint2-preparation/OWNER_CHECKPOINT2_IMPLEMENTATION_AUTHORIZATION.md",
+    "lines": 64,
+    "size_bytes": 5146,
+    "sha256": "24fd79e8c59ff34b2e4d321617f295014a9ebac2656ad10ef405a4b42d8d0e66",
+    "git_blob_sha": "1f0987e4c50caad26b585c5c96e5f419183034a7"
+  },
+  "owner_message_literal": "Autorizo somente o Checkpoint 2 do Incremento 021,\nconforme tasks/021-CHECKPOINT2-IMPLEMENTATION.json\npublicada no commit\na0b6083dfcaa456bcebb288120d198e3de2bf5be.\n\nAutorizo implementação, testes, commit e push apenas\nna allowlist da tarefa, na branch\nfeature/increment-021-receptor-materialization,\npartindo de ea8dac9cdc203c337d7f3f9947b54042291f7484.\n\nAutorizo o relatório nos caminhos definidos,\nem branch própria do governance.\n\nNão autorizo CP3, alteração do contrato congelado,\nPR, merge ou alteração de main.",
+  "authorization_basis": "Original owner CP2 implementation/tests/commit/push/report permission; within allowed source paths, same scientific rejections, only typed error translation. No new checkpoint/contract authorization inferred.",
+  "implementation_authorized": true,
+  "code_commit_push_authorized": true,
+  "own_report_commit_push_authorized": true,
+  "code_allowlist": [
+    "src/molecular/receptor_parsing.py",
+    "tests/test_receptor_parsing.py"
+  ],
+  "other_cp2_files_read_only": [
+    "src/molecular/receptor_materialization.py",
+    "tests/test_receptor_materialization.py",
+    "tests/fixtures/receptor_materialization/"
+  ],
+  "scope": {
+    "id": "R-EMPTY",
+    "original_finding": "MAJOR-7 typed public-boundary errors",
+    "status": "ACKNOWLEDGED_BY_IMPLEMENTER; ARCHITECT_QUALIFIED_WITHIN_EXISTING_SCOPE; INDEPENDENT_CLOSURE_PENDING",
+    "problem": "Quoted empty CIF NativeId (for example _atom_site.label_comp_id with token single/double quoted empty string) is already refused by AtomObservation but its pydantic ValidationError escapes the public adapter without code/phase.",
+    "frozen_basis": [
+      "SCHEMAS_021 section1: NativeId is nonempty decoded str up to256 without controls",
+      "Specification section6 atom identity requirements",
+      "Specification section16 typed execution failures, INVALID_CIF",
+      "Accepted MAJOR-7/FR-02 narrow raw/atom mapping taxonomy; no broad wrapping"
+    ],
+    "evidence_split": {
+      "native_public_reproducer": "Reported explicitly in delivered implementer report FR-02; not independently natively executed by architect",
+      "own_pure_probe": "Actual3390550 AtomObservation(ccd=empty) raises ValidationError with no code/phase; expected model rejection",
+      "own_source_inspection": "_build_atom_observations invokes rm.AtomObservation outside any validation-error translation; public materialize boundary catches MaterializationAdapterError for that stage, not raw pydantic ValidationError"
+    },
+    "disposition": "Correct error translation only. No new scientific validation, no change in accepted/rejected RAW set, no schema/contract change; no repetition of delivered FR-01..06.",
+    "implementation": "Catch pydantic.ValidationError only around the one rm.AtomObservation constructor in _build_atom_observations, raise existing MaterializationAdapterError(INVALID_CIF) from cause; preserve existing public narrow translation to MaterializationExecutionError(INVALID_CIF,phase=plan). Equivalent narrowly scoped invariant-specific adapter guards are acceptable if they cover the actual constructible DTO validation failures without widening catches. No catch around whole parser/planner/service.",
+    "error_message": "Fixed bounded template with source row index; do not concatenate str(validation_error), raw CIF content, traceback or filesystem paths into a new public message. Preserve full cause privately.",
+    "acceptance": [
+      "Reproduce original quoted-empty-label_comp_id escape before patch using real public function",
+      "Permanent native regression for that case plus a small representative second NativeId field and valid controls; assert INVALID_CIF/plan and causal chain (Execution->Adapter->ValidationError for constructor catch)",
+      "Only pydantic.ValidationError at exact raw-row DTO construction is translated; original KeyboardInterrupt/SystemExit, existing typed errors and scientific rules remain unchanged",
+      "FR-01..06,345focus baseline controls,13CP1goldens,97newnodes/nativebases and fixtures preserved; only expected new regression items added"
+    ]
+  },
+  "required_work": [
+    "Confirm dispatch, code3390550, report8a689a, review2be191e and bothmain refs exactly; verify instruction/input hashes; stop on drift. Preserve localauthorizedpartialchanges and all protected items, noreset/clean/stash/rebase/amend/force.",
+    "Read the delivered report explicit observation FR02 and receipt qualification; reproduce quotedemptyNativeId escape via native materialize_receptor_cif021 before editing. If not reproducible, document actual cause/result and stop for architect; do not manufacture a failing test.",
+    "Catch only pydantic.ValidationError around exactly the raw-row AtomObservation constructor in _build_atom_observations; existing adapter/public error chain is reused. Equivalent narrow invariant-specific translation acceptable with same coverage. Never wrap whole pipeline or catch Exception/BaseException.",
+    "Use fixed bounded message/rowindex, preserve cause, no free error dump/rawvalues/nativepaths. Keep all existing valid/invalid scientific outcomes and metadata preflight unchanged.",
+    "Add native permanent regression for emptyquoted label_comp_id plus small representative otherNativeId empty case and valid controls, assert INVALID_CIF/plan and exact appropriate cause chain. No general CIF hardening or new validationpolicy.",
+    "Preserve all FR01..06 changes, CP113goldens, 97newnodes,345focuscontrols,19fixtures, permanent native basis tests and all independentclosedfindings/NOTES. Do not edit receptor_materialization.py or repin anygolden.",
+    "Use realGemmi0.7.5, available cloud isolated environment. Do notchange projectdependencies/pins/pyproject, installglobaltools, or represent Linux as Windows. Existing authorized disposableenv/test dependencies allowed when session permits.",
+    "Run targeted tests then both CP2files/020regression/fullsuite once after fix. Record collection and allskips/environmentfailures; compare to sameenv3390550 when needed. 1700passed/91failed/4skipped suppliedbaseline is not a green suite or a new own result.",
+    "Normal additive code commit/push only twoallowedpaths; checkparent3390550, sourcesdiffcheck, cumulativeallowlist and remote mains; noPR/merge/main or change to protecteditems/020A.",
+    "Publish own new report/log/node IDs and complete4code+19fixture Git-byte manifest under original35/evidence/claude-* in ownnewbranch from exactdispatch; preserve all olderreports and centralfiles. Verify remotepublication. If interrupted markpartial and preservework.",
+    "Stop for architect receipt and one consolidated independent focal closure of priorresiduals plusR-EMPTY; no selfapproval ofCP2 or implementation ofCP3/CP4."
+  ],
+  "supplied_baseline_reference_only": {
+    "executor": "Claude implementer, cloud Linux",
+    "python": "3.13.18",
+    "gemmi": "0.7.5 native wheel",
+    "rdkit": "2026.3.6 installed",
+    "pydantic": "2.14.4",
+    "focus_passed": 345,
+    "regression020_passed": 121,
+    "collected": 1795,
+    "passed": 1700,
+    "environment_failures": 91,
+    "skipped": 4,
+    "parent_collected": 1698,
+    "parent_passed": 1603,
+    "parent_environment_failures": 91,
+    "parent_skipped": 4,
+    "common_outcomes_reported_unchanged": 1698,
+    "linux_environment_failure_breakdown": {
+      "test_atomic": 65,
+      "test_promotion_service": 25,
+      "test_cli": 1
+    },
+    "windows_reexecuted": false,
+    "reexecuted_by_architect": false
+  },
+  "native_reexecution_by_architect": false,
+  "suggested_verification_commands": [
+    "python -B -m pytest --collect-only -q",
+    "python -B -m pytest -p no:cacheprovider tests/test_receptor_parsing.py tests/test_receptor_materialization.py -q -rs",
+    "python -B -m pytest -p no:cacheprovider tests/test_receptor_inspection.py tests/test_receptor_selection.py tests/test_receptor_resolution.py tests/test_receptor_registry.py tests/test_receptor_service.py -q -rs",
+    "python -B -m pytest -p no:cacheprovider -q -rs",
+    "git diff --check",
+    "git diff --name-status ea8dac9cdc203c337d7f3f9947b54042291f7484..HEAD",
+    "git diff --name-status 08b797e0985e123ffd4d7ca7e5a5e8f040e63851..HEAD",
+    "git show --check"
+  ],
+  "suggested_governance_output_branch": "claude/021-cp2-adapter-validation-correction-20261129",
+  "allowed_governance_output_paths": [
+    "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-correction-report-20261129.md",
+    "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-*"
+  ],
+  "required_report": [
+    "Exacttask/dispatch/codeparent/frozenauthorization identities",
+    "Before native repro and after typed execution error/phase/cause, exact tests/node IDs and validcontrol results",
+    "Actual env/collect/focus/020/full results and failure classes, Windows not run unless actually run",
+    "Deltaonly2paths, unchangedother2CP2files/all19fixtures and priorgoldens, full4+19Gitblobmanifest and remote refs/mains",
+    "New report addresses R-EMPTY only and preserves existing sixgroupdelivery; no independentclosure/CP2approval/CP3authorization"
+  ],
+  "owner_decision_required_now": false,
+  "next_gate": "Architect receives exact correctedcommit then prepares consolidated independent focal closure; not a new full review",
+  "checkpoint2_approved": false,
+  "ready_for_owner_cp2_decision": false,
+  "cp3_implementation_authorized": false,
+  "cp4_implementation_authorized": false,
+  "final_specification_frozen": true,
+  "increment020a": "STAND-BY",
+  "automated_dispatch": false,
+  "restrictions": [
+    "No new scientificrules/frozencontract/catalogue/schema/pyproject changes",
+    "No othercode/test/fixture changes, no new futurefeatures/CP3/CP4",
+    "No historicalreports/reviewer/STATUS/tasks edits by implementer",
+    "No PR/merge/main/tag/release/config/formalapproval/comment/force; no protectedlocalitems/020A changes"
+  ]
+}

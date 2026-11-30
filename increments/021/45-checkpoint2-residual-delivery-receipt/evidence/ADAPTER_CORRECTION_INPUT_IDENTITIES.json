@@ -1,0 +1,410 @@
+{
+  "method": "Current immutable remote tree vs exact bytes SHA-256/SHA-1/size/LF; historical peer identities retained at unchanged reviewed commit",
+  "inputs": [
+    {
+      "path": "src/molecular/receptor_materialization.py",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 242413,
+      "lines_lf": 4992,
+      "sha256": "f4983d3be6e32a39a97e5a8d28c8626158dfbc3ed2744543828ef689627f69d8",
+      "git_blob_sha": "16ec92ce08058d2748704adc43e3693cf6d54937"
+    },
+    {
+      "path": "src/molecular/receptor_parsing.py",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 78695,
+      "lines_lf": 1870,
+      "sha256": "f457f734b3e89aaa608f688d09c8c383e0c0654fd0d2bdce93a2d68ecbcb51a4",
+      "git_blob_sha": "7bf022d1bd59ea3c0e42994290d80dddd26ecd1c"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/1pfe/1PFE.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 127057,
+      "lines_lf": 2431,
+      "sha256": "1a548463a4ef08bf33be030b5ad8a0a6179d2623f41c9ac0a711cd2a02429315",
+      "git_blob_sha": "63f2451ac850c6afc40a73fc341ca45791c0a66c"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/1pfe/1PFE_trimmed.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 124615,
+      "lines_lf": 2386,
+      "sha256": "e0653ce8e25e4ef8cc5e37b08d6a4f6cab19eb6928e18e462a3a91f83139dc73",
+      "git_blob_sha": "80cb517fca62b02e7019beb7a0f0b4aa5a5d4247"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/1pfe/PROVENANCE.json",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 2486,
+      "lines_lf": 33,
+      "sha256": "43062faa228d7aa58e78fbd836142a72a61ed9075338cbde8808233eaacae39a",
+      "git_blob_sha": "2b67c5ffe905a114c10d426ed1970e51e1893a6a"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/3dg1/3DG1.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 33774,
+      "lines_lf": 862,
+      "sha256": "a624586501d72b6ff82976f8e2f882e3c39a6d4ca58eebe632cd358ffd90c6c9",
+      "git_blob_sha": "b1e8cea6cc3a616b32b370ea874369461ca4367d"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/3dg1/3DG1_trimmed.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 31732,
+      "lines_lf": 819,
+      "sha256": "49926dfc5f524634bcc8e5c7b23aba352ce0ac32431f3621b02e022b267ebf58",
+      "git_blob_sha": "acec964bf121db0763c88eceae8c81f9fd20c32e"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/3dg1/PROVENANCE.json",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 1690,
+      "lines_lf": 32,
+      "sha256": "a1ae8ec3859d8d5802d201b0533f548c2bd84d696e68590eb5e6e9b03ce54238",
+      "git_blob_sha": "cdd06f0e9f6b37535add9e64f908b21f4cfe21f4"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/5i55/5I55.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 77527,
+      "lines_lf": 1747,
+      "sha256": "07b3b7d82c8f8fb1cef0fafe88c25b9e3025194a32f085a14015e22bfac3d127",
+      "git_blob_sha": "3c54c15211bebc5900dfbcc4c6b16be7f3d6c9a2"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/5i55/5I55_trimmed.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 74947,
+      "lines_lf": 1702,
+      "sha256": "eba9584da11b29537c0ec30f23fa01fd27ad5ccc96ce8649450eb457530b9567",
+      "git_blob_sha": "1478892f78fb4acff3736ebe3dc665c9098756e4"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/5i55/PROVENANCE.json",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 3512,
+      "lines_lf": 30,
+      "sha256": "69c599618f36bbb6c8f65bd16dbf4791c4cafbe5ef187708f27c400d785e2ca0",
+      "git_blob_sha": "a66dd45d74ce8b4235b792dcb9c942e1d0269041"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/em_7dwu/7DWU.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 263873,
+      "lines_lf": 5773,
+      "sha256": "85961fa6dda237fb93f9e134a9c07b6f1ec4bf37f482f5b5f669d5a56755c390",
+      "git_blob_sha": "64d8638933c85508f065cb7c95092884d85e26f5"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/em_7dwu/7DWU_trimmed.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 260777,
+      "lines_lf": 5712,
+      "sha256": "3da1fed528cee1e0c4db53b47f0155aceaf012bd9a334d0f8219929eefa22e8e",
+      "git_blob_sha": "2faae69dc8a6e84c69f85cc8d888de39b02d4f74"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/em_7dwu/PROVENANCE.json",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 2023,
+      "lines_lf": 36,
+      "sha256": "2d0e52d4f7025d506abc9427fb5aba5f68f7851c31fb6bc730067ca7962c0aa0",
+      "git_blob_sha": "6a338985f58f5453b6c5d373a9a26e7f75f6ec35"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/ncs_1a2p/1A2P.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 618844,
+      "lines_lf": 8785,
+      "sha256": "50b78c9c7e95c699e81610db9b140855762bbfb70a7dd821a0acef179d9e54d7",
+      "git_blob_sha": "28be987e9070412d544d68ed20116f464547a9d1"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/ncs_1a2p/1A2P_ncs_isolated.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 613947,
+      "lines_lf": 8698,
+      "sha256": "e470c25f8f002958955f2d97656b41e90609796d5836a8f7340a030b54d5774d",
+      "git_blob_sha": "660c4ecb67f09d547cfdb41b5379ada4f29d4af8"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/ncs_1a2p/1A2P_trimmed.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 614058,
+      "lines_lf": 8699,
+      "sha256": "7a6f3d3e0f958d6be34a4b28fe869d024b3cdadf409d821b70dcde6a68b53431",
+      "git_blob_sha": "69271fe56a1a0b3946d5093527f1ae278b0c87bc"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/ncs_1a2p/PROVENANCE.json",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 4360,
+      "lines_lf": 37,
+      "sha256": "281707ebc8afd872caa99efa8e770812b2a83ed6e2d7918074f41c5aedc814e2",
+      "git_blob_sha": "7a59c8e8e715c67c20702393adab3b3dfe5460ee"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/nmr_2jof/2JOF.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 702738,
+      "lines_lf": 8995,
+      "sha256": "9148fe7cc4eddc849a35e2069e01e2e74350b5c80c4e316c8c4fd4b04e9a3d7d",
+      "git_blob_sha": "cccc35da16fab3f22d77ba77b71314be2079533b"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/nmr_2jof/2JOF_trimmed.cif",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 701226,
+      "lines_lf": 8964,
+      "sha256": "837023fd1b0fc1bf5676a24fcc56f97c50346e6d5871ea65f1c6d76d98144c9b",
+      "git_blob_sha": "df9f885838eae4c65b8c3020ece5e56fa6eff411"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/nmr_2jof/PROVENANCE.json",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 1685,
+      "lines_lf": 30,
+      "sha256": "aea2598c151f0cbfc8f25731f971264fa141431c3ed76aa59d51ed90c32281fc",
+      "git_blob_sha": "74d205f2c64c6967d2607359a7d7e13d7f1f1b53"
+    },
+    {
+      "path": "tests/test_receptor_materialization.py",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 181154,
+      "lines_lf": 3403,
+      "sha256": "b154a2355218ed7e54d99cbc3f8b0e9bef83095fc35d452f775a0e10adf9690a",
+      "git_blob_sha": "078eb3ab537e8fd078ea01aea5bb37e6f5ab9fee"
+    },
+    {
+      "path": "tests/test_receptor_parsing.py",
+      "repository": "code",
+      "commit": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+      "size_bytes": 129791,
+      "lines_lf": 2758,
+      "sha256": "d9c7ed9e2dc122ed532abd398595e0c4f7edead06af7a0733b5e5b0c1579e7e5",
+      "git_blob_sha": "2a44589deb058f278006981abf0f7d558359b6f4"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-cp2-focal-residual-corrections-report-20261129.md",
+      "repository": "governance",
+      "commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+      "size_bytes": 19781,
+      "lines_lf": 257,
+      "sha256": "aab0d42ccecf81150f230e42e46b38be246ed6b6f9f8c6e8d2622fa5841b73c3",
+      "git_blob_sha": "f2261bcbf74d1f02a0f6c4351a54c4e175d900ed"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-focal-residual-added-node-ids.txt",
+      "repository": "governance",
+      "commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+      "size_bytes": 12781,
+      "lines_lf": 97,
+      "sha256": "dd1ff9ffc4af5625b33483a19fd502071fb1128948d91b72fbf8767adc4e595e",
+      "git_blob_sha": "68f9a44db50e5bede30ef81d9b06459958e5bf89"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-focal-residual-derive-pure7-oracles.py",
+      "repository": "governance",
+      "commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+      "size_bytes": 2599,
+      "lines_lf": 36,
+      "sha256": "65248f2cac00bc2cefc284507bb3e3379ee3a2515c0871ac318ab54dea401cfb",
+      "git_blob_sha": "2df7d1608576426b7ffe0a2fbf74f67a998bc9cc"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-focal-residual-golden-derivation.json",
+      "repository": "governance",
+      "commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+      "size_bytes": 9251,
+      "lines_lf": 131,
+      "sha256": "c31c15ea2463b61bfb24e148299c38f0fc1caaf952e4e759d6f73a869acb516e",
+      "git_blob_sha": "7d86eedf5b8e2278d693a9ea55798343556c21f1"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-focal-residual-identity-manifest.json",
+      "repository": "governance",
+      "commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+      "size_bytes": 9318,
+      "lines_lf": 226,
+      "sha256": "dc9e680f77597bc41414112c9cd20e95118a19bb35502d2b002a78e3022f758e",
+      "git_blob_sha": "e1fbdf5a6ed42e2d43d5cb5ef85c7f263ef6075c"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-focal-residual-scenario-matrix.csv",
+      "repository": "governance",
+      "commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+      "size_bytes": 21337,
+      "lines_lf": 80,
+      "sha256": "dbfcbb9f11cda310f316f46a546fd9613f71038f2483855e777c2e2cefb44e59",
+      "git_blob_sha": "72138342312418acaad875b19510b4dea9001d2a"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-focal-residual-test-logs.txt",
+      "repository": "governance",
+      "commit": "8a689a58145eebf4834408d834a4e64df2d28696",
+      "size_bytes": 17728,
+      "lines_lf": 208,
+      "sha256": "c39f2437e27c64d1b9ce1650b9396783869e3615eb842f71aac7705487fd574f",
+      "git_blob_sha": "355a89b5ea54bbb044963d5ac7ef3ea3e3c372e1"
+    },
+    {
+      "path": "AGENTS.md",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 32,
+      "size_bytes": 3168,
+      "sha256": "4029ee7b4d897d5ba4cd9800f009ef47039068a0cc874ac90cede99f0294e815",
+      "git_blob_sha": "b2f5c2da64b14d2311e03b13855ccdacd7b979c8"
+    },
+    {
+      "path": "protocol/AGENT_WORKFLOW.md",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 55,
+      "size_bytes": 5518,
+      "sha256": "ded0ac5da52263ccf348832a0d61cf4018b022eb6aedf96389167e46c1d78186",
+      "git_blob_sha": "360e4bc3a292044254d0ad1cbb75bf0e6fd8501c"
+    },
+    {
+      "path": "STATUS.md",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 35,
+      "size_bytes": 2775,
+      "sha256": "c177b224b2739733e53d517218785dfd78823ba778beb5d0d44a89fae74e82a1",
+      "git_blob_sha": "e02796cb7c0ce555605efe954155c2597b6a18bf"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT2-FOCAL-RESIDUAL-CORRECTIONS.json",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 594,
+      "size_bytes": 33408,
+      "sha256": "d092c05216337e2638f8dc0469ead43d7d0da0a25b66721ed8cb33f528ee28ff",
+      "git_blob_sha": "76d5cdcb2f10444e02c1e2a27dc082f0b328338f"
+    },
+    {
+      "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 377,
+      "size_bytes": 64746,
+      "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8",
+      "git_blob_sha": "971d4dbaa8b651845f1601b3253496474589598c"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 106,
+      "size_bytes": 16601,
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1",
+      "git_blob_sha": "a0db7a2eb8ef89f13b0feb1603242dc155095fc2"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 2045,
+      "size_bytes": 50480,
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03",
+      "git_blob_sha": "eed05f36f13ad8d9221f895cf8c9e814e860d9f0"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 174,
+      "size_bytes": 23307,
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b",
+      "git_blob_sha": "5d41d129a7adb1d273e74b648f714609e5ba49f6"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 173,
+      "size_bytes": 6937,
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb",
+      "git_blob_sha": "615198785d380a428ffd7c38555620e22373e2bf"
+    },
+    {
+      "path": "increments/021/34-checkpoint2-preparation/CHECKPOINT2_IMPLEMENTATION_BRIEF.md",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 109,
+      "size_bytes": 20421,
+      "sha256": "9bab402c9bb103ab5da0d127bf2c966a0382bae944c8d8178c09efc82dffe4b3",
+      "git_blob_sha": "866d8cf4257c9b40f9b12a7f3083022eefa4a675"
+    },
+    {
+      "path": "increments/021/34-checkpoint2-preparation/OWNER_CHECKPOINT2_IMPLEMENTATION_AUTHORIZATION.md",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 64,
+      "size_bytes": 5146,
+      "sha256": "24fd79e8c59ff34b2e4d321617f295014a9ebac2656ad10ef405a4b42d8d0e66",
+      "git_blob_sha": "1f0987e4c50caad26b585c5c96e5f419183034a7"
+    },
+    {
+      "path": "increments/021/44-checkpoint2-focal-review-reconciliation/CODEX_INCREMENT_021_CHECKPOINT2_FOCAL_REVIEW_RECONCILIATION.md",
+      "repository": "governance",
+      "commit": "09d9356eae784f1960db181501fbe4d835cdab93",
+      "lines_lf": 119,
+      "size_bytes": 14111,
+      "sha256": "5079ec22cc28a4807dbc4d808470182f93ee7ef9ae835bcaa0ed2ca35bde2708",
+      "git_blob_sha": "647a2e50929ddaa4bd5e5667e7b935cdcf42a63c"
+    },
+    {
+      "path": "increments/021/43-checkpoint2-focal-review/CLAUDE_INCREMENT_021_CHECKPOINT2_FOCAL_REVIEW.md",
+      "size_bytes": 20745,
+      "lines_lf": 230,
+      "sha256": "030cd02f3df197700ea7d0bd21070d9a27f00c6bc9b11e17329508f20fef2672",
+      "git_blob_sha": "609e3a90e8b240cc3dcf144b347991dd72cfdc6d",
+      "repository": "governance",
+      "commit": "2be191ef39460ec860cf35ef878e05ed7b7d6e66"
+    },
+    {
+      "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-cp2-focal-review-output-identities.json",
+      "size_bytes": 4293,
+      "lines_lf": 114,
+      "sha256": "cba0f66309ee60a25a6859853bb4dee60fca903c53c9743f26e219ef000a6626",
+      "git_blob_sha": "69cb746612a704838959e879d01a01afd2d6ccc8",
+      "repository": "governance",
+      "commit": "2be191ef39460ec860cf35ef878e05ed7b7d6e66"
+    },
+    {
+      "path": "increments/021/43-checkpoint2-focal-review/evidence/claude-cp2-focal-review-scenario-matrix.csv",
+      "size_bytes": 26766,
+      "lines_lf": 80,
+      "sha256": "60fefe2ce1aa36f44257525d476787e5cc0297fb1932837ee7e0cbc6a83a47f6",
+      "git_blob_sha": "da35f70c257c3be71e67b95f98aa2f298aef14bd",
+      "repository": "governance",
+      "commit": "2be191ef39460ec860cf35ef878e05ed7b7d6e66"
+    }
+  ]
+}
