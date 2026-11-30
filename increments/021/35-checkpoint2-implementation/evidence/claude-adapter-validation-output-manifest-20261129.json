@@ -1,0 +1,93 @@
+{
+  "task_id": "021-CHECKPOINT2-ADAPTER-VALIDATION-ERROR-CORRECTION",
+  "governance_branch": "claude/021-cp2-adapter-validation-correction-20261129",
+  "governance_parent": "c9a693790c136eab227f9551e3d9e50e262aa788",
+  "code_commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+  "excludes_self": true,
+  "files": [
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-code-manifest-20261129.json",
+      "size_bytes": 9809,
+      "lines_lf": 223,
+      "sha256": "acc58bd8c902ea82d90450668943fb5dadd0e7482b5616bed6cdb83deecde6c9",
+      "git_blob_sha": "d08907a2298c57606390e127f707da62071f42c1"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-correction-report-20261129.md",
+      "size_bytes": 10443,
+      "lines_lf": 107,
+      "sha256": "83e423ff42f9ecf38666aacf3f747b6815d506ca4b3e0666399da3504d5cd1a7",
+      "git_blob_sha": "db46456614bf0721fa93872f9ac10b8891858026"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-focus-20261129.log",
+      "size_bytes": 421,
+      "lines_lf": 6,
+      "sha256": "cfcde7c72b872ba07c8fc93a448f83b136b69ce91d3e810fdf1c267473cc20db",
+      "git_blob_sha": "1fad2c5b13736f2e04f7060fd757b26ca7a8d4b2"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-full-suite-856bcc5-20261129.log",
+      "size_bytes": 398403,
+      "lines_lf": 7885,
+      "sha256": "eb7b6ec5cda338e64f7ed23f619604cbba40d14f40e22fd22608ca6a2508cd3f",
+      "git_blob_sha": "051193cd7b2787dcf4e9311024fbf255f3cabdbf"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-full-suite-parent-3390550-20261129.log",
+      "size_bytes": 398323,
+      "lines_lf": 7884,
+      "sha256": "170543a0b82562c37d0144fcaca7f70aaaffb5c227fd1fbc1cd970c59bc9a522",
+      "git_blob_sha": "47b22c979519cdf8d6102b9e82c2be3a1b9ea397"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-native-reproducer-20261129.py",
+      "size_bytes": 1755,
+      "lines_lf": 34,
+      "sha256": "e1d3cfc8c0a17755508865d07c007f0508ea0c9878975932a0bda89810b8e636",
+      "git_blob_sha": "15d99a44e034aeea87589670bef6aa451645323c"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-new-node-ids-20261129.txt",
+      "size_bytes": 1055,
+      "lines_lf": 10,
+      "sha256": "ab2e64271675dfb4f4d17cb2e70df6f5c06d65b8974f44768feefeae695197df",
+      "git_blob_sha": "c90fc6a7bfd807bbb0536cb7d001a56b8b629198"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-new-tests-on-parent-20261129.log",
+      "size_bytes": 26847,
+      "lines_lf": 468,
+      "sha256": "5d05e4db67816909fa505ff5e9e75e9d4adbeb3cfd0996c71ab3a4ab1d4cc8b9",
+      "git_blob_sha": "687a37065f4611779896da532818b733404a0d96"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-outcome-comparison-20261129.txt",
+      "size_bytes": 1485,
+      "lines_lf": 17,
+      "sha256": "1a03833957141586ad7d73704b848d34560a92a154a173a9798686b3ee681b95",
+      "git_blob_sha": "999400d0858e09eb52ef00b4f96ce345455dcb33"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-regression020-20261129.log",
+      "size_bytes": 180,
+      "lines_lf": 3,
+      "sha256": "38c8f7cfbe0f59e88a2ef94ffa34b0b59993fab7188d3f97c3a1c86eed0bde86",
+      "git_blob_sha": "4a0a8927fb82149a097259398ca78f2faf106363"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-repro-after-patch-20261129.json",
+      "size_bytes": 2471,
+      "lines_lf": 62,
+      "sha256": "b4fa2e514918d71860a47a1985e3946868e10d788d30b9fdcf26ad683936579c",
+      "git_blob_sha": "c192a8a1b41588ca4e73c9761969a7406eb052b9"
+    },
+    {
+      "path": "increments/021/35-checkpoint2-implementation/evidence/claude-adapter-validation-repro-before-3390550-20261129.json",
+      "size_bytes": 1445,
+      "lines_lf": 57,
+      "sha256": "a3496c3c09e23960d115643fb9e559009d7ea8ea1662392d908494ec295329a2",
+      "git_blob_sha": "7c69fd708bafb57735af5ba17d34424de50ca90d"
+    }
+  ]
+}

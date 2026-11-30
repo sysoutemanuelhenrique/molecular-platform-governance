@@ -1,0 +1,57 @@
+{
+  "code_head": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+  "label_comp_id_single_quoted_empty": {
+    "outcome": "UNTYPED_ESCAPE",
+    "type": "pydantic_core._pydantic_core.ValidationError",
+    "has_code": false,
+    "has_phase": false,
+    "fields": [
+      "ccd"
+    ],
+    "error_count": 1
+  },
+  "label_comp_id_double_quoted_empty": {
+    "outcome": "UNTYPED_ESCAPE",
+    "type": "pydantic_core._pydantic_core.ValidationError",
+    "has_code": false,
+    "has_phase": false,
+    "fields": [
+      "ccd"
+    ],
+    "error_count": 1
+  },
+  "label_asym_id_single_quoted_empty": {
+    "outcome": "UNTYPED_ESCAPE",
+    "type": "pydantic_core._pydantic_core.ValidationError",
+    "has_code": false,
+    "has_phase": false,
+    "fields": [
+      "label_asym_id"
+    ],
+    "error_count": 1
+  },
+  "auth_asym_id_single_quoted_empty": {
+    "outcome": "UNTYPED_ESCAPE",
+    "type": "pydantic_core._pydantic_core.ValidationError",
+    "has_code": false,
+    "has_phase": false,
+    "fields": [
+      "auth_asym_id"
+    ],
+    "error_count": 1
+  },
+  "label_atom_id_single_quoted_empty": {
+    "outcome": "UNTYPED_ESCAPE",
+    "type": "pydantic_core._pydantic_core.ValidationError",
+    "has_code": false,
+    "has_phase": false,
+    "fields": [
+      "label_atom_id"
+    ],
+    "error_count": 1
+  },
+  "control_valid_baseline": {
+    "outcome": "ACCEPTED",
+    "plan_key": "4f326091e5aed5830c059afcf74f01fc732377598536dea6b6f3b05271be183a"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "code_head": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+  "label_comp_id_single_quoted_empty": {
+    "outcome": "TYPED",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "message": "_atom_site row 0 has a token refused by the atom observation model (Section 6 / SCHEMAS Section 1)",
+    "cause_chain": [
+      "molecular.receptor_materialization.MaterializationExecutionError",
+      "molecular.receptor_parsing.MaterializationAdapterError",
+      "pydantic_core._pydantic_core.ValidationError"
+    ]
+  },
+  "label_comp_id_double_quoted_empty": {
+    "outcome": "TYPED",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "message": "_atom_site row 0 has a token refused by the atom observation model (Section 6 / SCHEMAS Section 1)",
+    "cause_chain": [
+      "molecular.receptor_materialization.MaterializationExecutionError",
+      "molecular.receptor_parsing.MaterializationAdapterError",
+      "pydantic_core._pydantic_core.ValidationError"
+    ]
+  },
+  "label_asym_id_single_quoted_empty": {
+    "outcome": "TYPED",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "message": "_atom_site row 0 has a token refused by the atom observation model (Section 6 / SCHEMAS Section 1)",
+    "cause_chain": [
+      "molecular.receptor_materialization.MaterializationExecutionError",
+      "molecular.receptor_parsing.MaterializationAdapterError",
+      "pydantic_core._pydantic_core.ValidationError"
+    ]
+  },
+  "auth_asym_id_single_quoted_empty": {
+    "outcome": "TYPED",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "message": "_atom_site row 0 has a token refused by the atom observation model (Section 6 / SCHEMAS Section 1)",
+    "cause_chain": [
+      "molecular.receptor_materialization.MaterializationExecutionError",
+      "molecular.receptor_parsing.MaterializationAdapterError",
+      "pydantic_core._pydantic_core.ValidationError"
+    ]
+  },
+  "label_atom_id_single_quoted_empty": {
+    "outcome": "TYPED",
+    "code": "INVALID_CIF",
+    "phase": "plan",
+    "message": "_atom_site row 0 has a token refused by the atom observation model (Section 6 / SCHEMAS Section 1)",
+    "cause_chain": [
+      "molecular.receptor_materialization.MaterializationExecutionError",
+      "molecular.receptor_parsing.MaterializationAdapterError",
+      "pydantic_core._pydantic_core.ValidationError"
+    ]
+  },
+  "control_valid_baseline": {
+    "outcome": "ACCEPTED",
+    "plan_key": "4f326091e5aed5830c059afcf74f01fc732377598536dea6b6f3b05271be183a"
+  }
+}

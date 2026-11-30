@@ -1,0 +1,17 @@
+head 1805 Counter({'passed': 1710, 'failed': 91, 'skipped': 4})
+parent 1795 Counter({'passed': 1700, 'failed': 91, 'skipped': 4})
+common 1795 changed 0
+only_parent []
+only_head:
+  passed tests.test_receptor_parsing::test_rempty_nonempty_native_ids_still_accepted[auth_asym_id-quoted-nonempty]
+  passed tests.test_receptor_parsing::test_rempty_nonempty_native_ids_still_accepted[baseline]
+  passed tests.test_receptor_parsing::test_rempty_nonempty_native_ids_still_accepted[label_comp_id-quoted-nonempty]
+  passed tests.test_receptor_parsing::test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[auth_asym_id-single]
+  passed tests.test_receptor_parsing::test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[label_asym_id-single]
+  passed tests.test_receptor_parsing::test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[label_comp_id-double]
+  passed tests.test_receptor_parsing::test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[label_comp_id-single]
+  passed tests.test_receptor_parsing::test_rempty_translation_is_validation_error_only[KeyboardInterrupt]
+  passed tests.test_receptor_parsing::test_rempty_translation_is_validation_error_only[RuntimeError]
+  passed tests.test_receptor_parsing::test_rempty_translation_is_validation_error_only[SystemExit]
+head failures by module Counter({'tests.test_atomic': 65, 'tests.test_promotion_service': 25, 'tests.test_cli': 1})
+skips by module Counter({'tests.test_application': 2, 'tests.test_cli': 2})

@@ -1,0 +1,468 @@
+FFFF......                                                               [100%]
+=================================== FAILURES ===================================
+_ test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[label_comp_id-single] _
+
+row = "ATOM 1 C CA . '' A E1 1 A 1 ? 1", field = 'ccd'
+
+    @pytest.mark.parametrize(
+        "row,field",
+        [
+            ("ATOM 1 C CA . '' A E1 1 A 1 ? 1", "ccd"),  # original: label_comp_id single-quoted empty
+            ('ATOM 1 C CA . "" A E1 1 A 1 ? 1', "ccd"),  # label_comp_id double-quoted empty
+            ("ATOM 1 C CA . ALA '' E1 1 A 1 ? 1", "label_asym_id"),  # representative required NativeId
+            ("ATOM 1 C CA . ALA A E1 1 '' 1 ? 1", "auth_asym_id"),  # representative optional NativeId
+        ],
+        ids=["label_comp_id-single", "label_comp_id-double", "label_asym_id-single", "auth_asym_id-single"],
+    )
+    def test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan(row, field):  # R-EMPTY / MAJOR-7
+        from pydantic import ValidationError as PydanticValidationError
+    
+>       error = _fr_refusal(_fr_sub(_REMPTY_ATOM1, row))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_receptor_parsing.py:2790: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_receptor_parsing.py:1944: in _fr_refusal
+    _materialize_mutated_minimal_cif(text)
+tests/test_receptor_parsing.py:1005: in _materialize_mutated_minimal_cif
+    return materialize_receptor_cif021(
+src/molecular/receptor_parsing.py:1802: in materialize_receptor_cif021
+    atoms = _build_atom_observations(dom, entity_type_by_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+dom = ParsedCifDom021(category_names=('atom_site', 'atom_type', 'audit_author', 'cell', 'chem_comp', 'entity', 'entity_poly'...thor', row_count=1, columns={'name': ("'Doe, J.'",)})}, parser_name='gemmi', parser_version='0.7.5', block_name='5XYZ')
+entity_type_by_id = {'E1': 'polymer', 'E2': 'polymer'}
+
+    def _build_atom_observations(
+        dom: ParsedCifDom021, entity_type_by_id: "Dict[str, str]"
+    ) -> Tuple["rm.AtomObservation", ...]:
+        table = dom.categories.get("atom_site")
+        if table is None:
+            raise MaterializationAdapterError("INVALID_CIF", "RAW content has no _atom_site category")
+    
+        atoms: List["rm.AtomObservation"] = []
+        for row_index in range(table.row_count):
+            def get(column: str) -> Optional[str]:
+                return _decoded_token(table.get(row_index, column))
+    
+            atom_id = get("id")
+            if atom_id is None:
+                raise MaterializationAdapterError("INVALID_CIF", f"_atom_site row {row_index} has a null id")
+            # MAJOR-2/MINOR-5 (adversarial review 20261125): a genuinely
+            # unquoted ASCII decimal integer ([+-]?[0-9]+) read from the
+            # *raw* token - never Python's own lax int() grammar (accepts
+            # underscores/unicode digits/whitespace §6 never permits), and
+            # never a quoted value decoded first. "+1"/"01" are valid signed/
+            # zero-padded spellings of this integer type, never rejected for
+            # their written form alone.
+            raw_model_token = table.get(row_index, "pdbx_pdb_model_num")
+            model = _validate_ascii_integer_token(raw_model_token)
+            if model is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} pdbx_pdb_model_num={raw_model_token!r} is not a real, "
+                    "unquoted ASCII decimal integer",
+                )
+            if model < 1:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF", f"_atom_site row {row_index} pdbx_pdb_model_num={model} must be positive"
+                )
+    
+            label_asym_id = get("label_asym_id")
+            entity_id = get("label_entity_id")
+            ccd = get("label_comp_id")
+            if label_asym_id is None or entity_id is None or ccd is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} is missing a required label_asym_id/label_entity_id/label_comp_id",
+                )
+            entity_type = entity_type_by_id.get(entity_id)
+            if entity_type is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} entity_id={entity_id!r} has no matching _entity.id",
+                )
+            # FR-02 (focal residual corrections 20261129, MAJOR-7): Section 6
+            # refuses an occurrence that cannot be distinguished - with
+            # neither a real label_seq_id nor a real auth_seq_id there is no
+            # residue identity at all. Guarded here, before the pure
+            # `rm.OccurrenceIdentity` model would raise its own (correct)
+            # pydantic ValidationError, so the public boundary reports the
+            # frozen INVALID_CIF/plan taxonomy instead of an untyped escape.
+            # Only real CIF nulls count: a quoted '?'/'.' is a genuine token
+            # (`_decoded_token` keeps it non-null) and is never collapsed here.
+            label_seq_id = get("label_seq_id")
+            auth_seq_id = get("auth_seq_id")
+            if label_seq_id is None and auth_seq_id is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} has neither a label_seq_id nor an auth_seq_id; "
+                    "its occurrence cannot be distinguished (Section 6)",
+                )
+    
+            atoms.append(
+>               rm.AtomObservation(
+                    ordinal=row_index, atom_id=atom_id, model=model, label_asym_id=label_asym_id, entity_id=entity_id,
+                    entity_type=entity_type, ccd=ccd, label_seq_id=label_seq_id, auth_asym_id=get("auth_asym_id"),
+                    auth_seq_id=auth_seq_id, insertion_token=get("pdbx_pdb_ins_code"),
+                    label_atom_id=get("label_atom_id"), altloc=get("label_alt_id"),
+                )
+            )
+E           pydantic_core._pydantic_core.ValidationError: 1 validation error for AtomObservation
+E           ccd
+E             String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+E               For further information visit https://errors.pydantic.dev/2.14/v/string_too_short
+
+src/molecular/receptor_parsing.py:1455: ValidationError
+_ test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[label_comp_id-double] _
+
+row = 'ATOM 1 C CA . "" A E1 1 A 1 ? 1', field = 'ccd'
+
+    @pytest.mark.parametrize(
+        "row,field",
+        [
+            ("ATOM 1 C CA . '' A E1 1 A 1 ? 1", "ccd"),  # original: label_comp_id single-quoted empty
+            ('ATOM 1 C CA . "" A E1 1 A 1 ? 1', "ccd"),  # label_comp_id double-quoted empty
+            ("ATOM 1 C CA . ALA '' E1 1 A 1 ? 1", "label_asym_id"),  # representative required NativeId
+            ("ATOM 1 C CA . ALA A E1 1 '' 1 ? 1", "auth_asym_id"),  # representative optional NativeId
+        ],
+        ids=["label_comp_id-single", "label_comp_id-double", "label_asym_id-single", "auth_asym_id-single"],
+    )
+    def test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan(row, field):  # R-EMPTY / MAJOR-7
+        from pydantic import ValidationError as PydanticValidationError
+    
+>       error = _fr_refusal(_fr_sub(_REMPTY_ATOM1, row))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_receptor_parsing.py:2790: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_receptor_parsing.py:1944: in _fr_refusal
+    _materialize_mutated_minimal_cif(text)
+tests/test_receptor_parsing.py:1005: in _materialize_mutated_minimal_cif
+    return materialize_receptor_cif021(
+src/molecular/receptor_parsing.py:1802: in materialize_receptor_cif021
+    atoms = _build_atom_observations(dom, entity_type_by_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+dom = ParsedCifDom021(category_names=('atom_site', 'atom_type', 'audit_author', 'cell', 'chem_comp', 'entity', 'entity_poly'...thor', row_count=1, columns={'name': ("'Doe, J.'",)})}, parser_name='gemmi', parser_version='0.7.5', block_name='5XYZ')
+entity_type_by_id = {'E1': 'polymer', 'E2': 'polymer'}
+
+    def _build_atom_observations(
+        dom: ParsedCifDom021, entity_type_by_id: "Dict[str, str]"
+    ) -> Tuple["rm.AtomObservation", ...]:
+        table = dom.categories.get("atom_site")
+        if table is None:
+            raise MaterializationAdapterError("INVALID_CIF", "RAW content has no _atom_site category")
+    
+        atoms: List["rm.AtomObservation"] = []
+        for row_index in range(table.row_count):
+            def get(column: str) -> Optional[str]:
+                return _decoded_token(table.get(row_index, column))
+    
+            atom_id = get("id")
+            if atom_id is None:
+                raise MaterializationAdapterError("INVALID_CIF", f"_atom_site row {row_index} has a null id")
+            # MAJOR-2/MINOR-5 (adversarial review 20261125): a genuinely
+            # unquoted ASCII decimal integer ([+-]?[0-9]+) read from the
+            # *raw* token - never Python's own lax int() grammar (accepts
+            # underscores/unicode digits/whitespace §6 never permits), and
+            # never a quoted value decoded first. "+1"/"01" are valid signed/
+            # zero-padded spellings of this integer type, never rejected for
+            # their written form alone.
+            raw_model_token = table.get(row_index, "pdbx_pdb_model_num")
+            model = _validate_ascii_integer_token(raw_model_token)
+            if model is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} pdbx_pdb_model_num={raw_model_token!r} is not a real, "
+                    "unquoted ASCII decimal integer",
+                )
+            if model < 1:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF", f"_atom_site row {row_index} pdbx_pdb_model_num={model} must be positive"
+                )
+    
+            label_asym_id = get("label_asym_id")
+            entity_id = get("label_entity_id")
+            ccd = get("label_comp_id")
+            if label_asym_id is None or entity_id is None or ccd is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} is missing a required label_asym_id/label_entity_id/label_comp_id",
+                )
+            entity_type = entity_type_by_id.get(entity_id)
+            if entity_type is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} entity_id={entity_id!r} has no matching _entity.id",
+                )
+            # FR-02 (focal residual corrections 20261129, MAJOR-7): Section 6
+            # refuses an occurrence that cannot be distinguished - with
+            # neither a real label_seq_id nor a real auth_seq_id there is no
+            # residue identity at all. Guarded here, before the pure
+            # `rm.OccurrenceIdentity` model would raise its own (correct)
+            # pydantic ValidationError, so the public boundary reports the
+            # frozen INVALID_CIF/plan taxonomy instead of an untyped escape.
+            # Only real CIF nulls count: a quoted '?'/'.' is a genuine token
+            # (`_decoded_token` keeps it non-null) and is never collapsed here.
+            label_seq_id = get("label_seq_id")
+            auth_seq_id = get("auth_seq_id")
+            if label_seq_id is None and auth_seq_id is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} has neither a label_seq_id nor an auth_seq_id; "
+                    "its occurrence cannot be distinguished (Section 6)",
+                )
+    
+            atoms.append(
+>               rm.AtomObservation(
+                    ordinal=row_index, atom_id=atom_id, model=model, label_asym_id=label_asym_id, entity_id=entity_id,
+                    entity_type=entity_type, ccd=ccd, label_seq_id=label_seq_id, auth_asym_id=get("auth_asym_id"),
+                    auth_seq_id=auth_seq_id, insertion_token=get("pdbx_pdb_ins_code"),
+                    label_atom_id=get("label_atom_id"), altloc=get("label_alt_id"),
+                )
+            )
+E           pydantic_core._pydantic_core.ValidationError: 1 validation error for AtomObservation
+E           ccd
+E             String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+E               For further information visit https://errors.pydantic.dev/2.14/v/string_too_short
+
+src/molecular/receptor_parsing.py:1455: ValidationError
+_ test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[label_asym_id-single] _
+
+row = "ATOM 1 C CA . ALA '' E1 1 A 1 ? 1", field = 'label_asym_id'
+
+    @pytest.mark.parametrize(
+        "row,field",
+        [
+            ("ATOM 1 C CA . '' A E1 1 A 1 ? 1", "ccd"),  # original: label_comp_id single-quoted empty
+            ('ATOM 1 C CA . "" A E1 1 A 1 ? 1', "ccd"),  # label_comp_id double-quoted empty
+            ("ATOM 1 C CA . ALA '' E1 1 A 1 ? 1", "label_asym_id"),  # representative required NativeId
+            ("ATOM 1 C CA . ALA A E1 1 '' 1 ? 1", "auth_asym_id"),  # representative optional NativeId
+        ],
+        ids=["label_comp_id-single", "label_comp_id-double", "label_asym_id-single", "auth_asym_id-single"],
+    )
+    def test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan(row, field):  # R-EMPTY / MAJOR-7
+        from pydantic import ValidationError as PydanticValidationError
+    
+>       error = _fr_refusal(_fr_sub(_REMPTY_ATOM1, row))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_receptor_parsing.py:2790: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_receptor_parsing.py:1944: in _fr_refusal
+    _materialize_mutated_minimal_cif(text)
+tests/test_receptor_parsing.py:1005: in _materialize_mutated_minimal_cif
+    return materialize_receptor_cif021(
+src/molecular/receptor_parsing.py:1802: in materialize_receptor_cif021
+    atoms = _build_atom_observations(dom, entity_type_by_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+dom = ParsedCifDom021(category_names=('atom_site', 'atom_type', 'audit_author', 'cell', 'chem_comp', 'entity', 'entity_poly'...thor', row_count=1, columns={'name': ("'Doe, J.'",)})}, parser_name='gemmi', parser_version='0.7.5', block_name='5XYZ')
+entity_type_by_id = {'E1': 'polymer', 'E2': 'polymer'}
+
+    def _build_atom_observations(
+        dom: ParsedCifDom021, entity_type_by_id: "Dict[str, str]"
+    ) -> Tuple["rm.AtomObservation", ...]:
+        table = dom.categories.get("atom_site")
+        if table is None:
+            raise MaterializationAdapterError("INVALID_CIF", "RAW content has no _atom_site category")
+    
+        atoms: List["rm.AtomObservation"] = []
+        for row_index in range(table.row_count):
+            def get(column: str) -> Optional[str]:
+                return _decoded_token(table.get(row_index, column))
+    
+            atom_id = get("id")
+            if atom_id is None:
+                raise MaterializationAdapterError("INVALID_CIF", f"_atom_site row {row_index} has a null id")
+            # MAJOR-2/MINOR-5 (adversarial review 20261125): a genuinely
+            # unquoted ASCII decimal integer ([+-]?[0-9]+) read from the
+            # *raw* token - never Python's own lax int() grammar (accepts
+            # underscores/unicode digits/whitespace §6 never permits), and
+            # never a quoted value decoded first. "+1"/"01" are valid signed/
+            # zero-padded spellings of this integer type, never rejected for
+            # their written form alone.
+            raw_model_token = table.get(row_index, "pdbx_pdb_model_num")
+            model = _validate_ascii_integer_token(raw_model_token)
+            if model is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} pdbx_pdb_model_num={raw_model_token!r} is not a real, "
+                    "unquoted ASCII decimal integer",
+                )
+            if model < 1:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF", f"_atom_site row {row_index} pdbx_pdb_model_num={model} must be positive"
+                )
+    
+            label_asym_id = get("label_asym_id")
+            entity_id = get("label_entity_id")
+            ccd = get("label_comp_id")
+            if label_asym_id is None or entity_id is None or ccd is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} is missing a required label_asym_id/label_entity_id/label_comp_id",
+                )
+            entity_type = entity_type_by_id.get(entity_id)
+            if entity_type is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} entity_id={entity_id!r} has no matching _entity.id",
+                )
+            # FR-02 (focal residual corrections 20261129, MAJOR-7): Section 6
+            # refuses an occurrence that cannot be distinguished - with
+            # neither a real label_seq_id nor a real auth_seq_id there is no
+            # residue identity at all. Guarded here, before the pure
+            # `rm.OccurrenceIdentity` model would raise its own (correct)
+            # pydantic ValidationError, so the public boundary reports the
+            # frozen INVALID_CIF/plan taxonomy instead of an untyped escape.
+            # Only real CIF nulls count: a quoted '?'/'.' is a genuine token
+            # (`_decoded_token` keeps it non-null) and is never collapsed here.
+            label_seq_id = get("label_seq_id")
+            auth_seq_id = get("auth_seq_id")
+            if label_seq_id is None and auth_seq_id is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} has neither a label_seq_id nor an auth_seq_id; "
+                    "its occurrence cannot be distinguished (Section 6)",
+                )
+    
+            atoms.append(
+>               rm.AtomObservation(
+                    ordinal=row_index, atom_id=atom_id, model=model, label_asym_id=label_asym_id, entity_id=entity_id,
+                    entity_type=entity_type, ccd=ccd, label_seq_id=label_seq_id, auth_asym_id=get("auth_asym_id"),
+                    auth_seq_id=auth_seq_id, insertion_token=get("pdbx_pdb_ins_code"),
+                    label_atom_id=get("label_atom_id"), altloc=get("label_alt_id"),
+                )
+            )
+E           pydantic_core._pydantic_core.ValidationError: 1 validation error for AtomObservation
+E           label_asym_id
+E             String should have at least 1 character [type=string_too_short, input_value='', input_type=str]
+E               For further information visit https://errors.pydantic.dev/2.14/v/string_too_short
+
+src/molecular/receptor_parsing.py:1455: ValidationError
+_ test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[auth_asym_id-single] _
+
+row = "ATOM 1 C CA . ALA A E1 1 '' 1 ? 1", field = 'auth_asym_id'
+
+    @pytest.mark.parametrize(
+        "row,field",
+        [
+            ("ATOM 1 C CA . '' A E1 1 A 1 ? 1", "ccd"),  # original: label_comp_id single-quoted empty
+            ('ATOM 1 C CA . "" A E1 1 A 1 ? 1', "ccd"),  # label_comp_id double-quoted empty
+            ("ATOM 1 C CA . ALA '' E1 1 A 1 ? 1", "label_asym_id"),  # representative required NativeId
+            ("ATOM 1 C CA . ALA A E1 1 '' 1 ? 1", "auth_asym_id"),  # representative optional NativeId
+        ],
+        ids=["label_comp_id-single", "label_comp_id-double", "label_asym_id-single", "auth_asym_id-single"],
+    )
+    def test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan(row, field):  # R-EMPTY / MAJOR-7
+        from pydantic import ValidationError as PydanticValidationError
+    
+>       error = _fr_refusal(_fr_sub(_REMPTY_ATOM1, row))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_receptor_parsing.py:2790: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_receptor_parsing.py:1944: in _fr_refusal
+    _materialize_mutated_minimal_cif(text)
+tests/test_receptor_parsing.py:1005: in _materialize_mutated_minimal_cif
+    return materialize_receptor_cif021(
+src/molecular/receptor_parsing.py:1802: in materialize_receptor_cif021
+    atoms = _build_atom_observations(dom, entity_type_by_id)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+dom = ParsedCifDom021(category_names=('atom_site', 'atom_type', 'audit_author', 'cell', 'chem_comp', 'entity', 'entity_poly'...thor', row_count=1, columns={'name': ("'Doe, J.'",)})}, parser_name='gemmi', parser_version='0.7.5', block_name='5XYZ')
+entity_type_by_id = {'E1': 'polymer', 'E2': 'polymer'}
+
+    def _build_atom_observations(
+        dom: ParsedCifDom021, entity_type_by_id: "Dict[str, str]"
+    ) -> Tuple["rm.AtomObservation", ...]:
+        table = dom.categories.get("atom_site")
+        if table is None:
+            raise MaterializationAdapterError("INVALID_CIF", "RAW content has no _atom_site category")
+    
+        atoms: List["rm.AtomObservation"] = []
+        for row_index in range(table.row_count):
+            def get(column: str) -> Optional[str]:
+                return _decoded_token(table.get(row_index, column))
+    
+            atom_id = get("id")
+            if atom_id is None:
+                raise MaterializationAdapterError("INVALID_CIF", f"_atom_site row {row_index} has a null id")
+            # MAJOR-2/MINOR-5 (adversarial review 20261125): a genuinely
+            # unquoted ASCII decimal integer ([+-]?[0-9]+) read from the
+            # *raw* token - never Python's own lax int() grammar (accepts
+            # underscores/unicode digits/whitespace §6 never permits), and
+            # never a quoted value decoded first. "+1"/"01" are valid signed/
+            # zero-padded spellings of this integer type, never rejected for
+            # their written form alone.
+            raw_model_token = table.get(row_index, "pdbx_pdb_model_num")
+            model = _validate_ascii_integer_token(raw_model_token)
+            if model is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} pdbx_pdb_model_num={raw_model_token!r} is not a real, "
+                    "unquoted ASCII decimal integer",
+                )
+            if model < 1:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF", f"_atom_site row {row_index} pdbx_pdb_model_num={model} must be positive"
+                )
+    
+            label_asym_id = get("label_asym_id")
+            entity_id = get("label_entity_id")
+            ccd = get("label_comp_id")
+            if label_asym_id is None or entity_id is None or ccd is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} is missing a required label_asym_id/label_entity_id/label_comp_id",
+                )
+            entity_type = entity_type_by_id.get(entity_id)
+            if entity_type is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} entity_id={entity_id!r} has no matching _entity.id",
+                )
+            # FR-02 (focal residual corrections 20261129, MAJOR-7): Section 6
+            # refuses an occurrence that cannot be distinguished - with
+            # neither a real label_seq_id nor a real auth_seq_id there is no
+            # residue identity at all. Guarded here, before the pure
+            # `rm.OccurrenceIdentity` model would raise its own (correct)
+            # pydantic ValidationError, so the public boundary reports the
+            # frozen INVALID_CIF/plan taxonomy instead of an untyped escape.
+            # Only real CIF nulls count: a quoted '?'/'.' is a genuine token
+            # (`_decoded_token` keeps it non-null) and is never collapsed here.
+            label_seq_id = get("label_seq_id")
+            auth_seq_id = get("auth_seq_id")
+            if label_seq_id is None and auth_seq_id is None:
+                raise MaterializationAdapterError(
+                    "INVALID_CIF",
+                    f"_atom_site row {row_index} has neither a label_seq_id nor an auth_seq_id; "
+                    "its occurrence cannot be distinguished (Section 6)",
+                )
+    
+            atoms.append(
+>               rm.AtomObservation(
+                    ordinal=row_index, atom_id=atom_id, model=model, label_asym_id=label_asym_id, entity_id=entity_id,
+                    entity_type=entity_type, ccd=ccd, label_seq_id=label_seq_id, auth_asym_id=get("auth_asym_id"),
+                    auth_seq_id=auth_seq_id, insertion_token=get("pdbx_pdb_ins_code"),
+                    label_atom_id=get("label_atom_id"), altloc=get("label_alt_id"),
+                )
+            )
+E           pydantic_core._pydantic_core.ValidationError: 1 validation error for AtomObservation
+E           auth_asym_id
+E             Value error, NativeId must be a non-empty str (got '') [type=value_error, input_value='', input_type=str]
+E               For further information visit https://errors.pydantic.dev/2.14/v/value_error
+
+src/molecular/receptor_parsing.py:1455: ValidationError
+=========================== short test summary info ============================
+FAILED tests/test_receptor_parsing.py::test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[label_comp_id-single]
+FAILED tests/test_receptor_parsing.py::test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[label_comp_id-double]
+FAILED tests/test_receptor_parsing.py::test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[label_asym_id-single]
+FAILED tests/test_receptor_parsing.py::test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan[auth_asym_id-single]
+4 failed, 6 passed, 185 deselected in 0.90s
