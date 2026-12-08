@@ -1,0 +1,55 @@
+021-CHECKPOINT2-CONSOLIDATED-FOCAL-REVIEW - reviewer-own execution log (Claude independent reviewer, 2026-12-08)
+
+ENVIRONMENT (own)
+Linux x86_64 (Anthropic cloud workspace); Python 3.13.18; pytest 9.1.1; pydantic 2.13.5; PyYAML 6.0.3; click 8.5.0
+Gemmi 0.7.5 native, same isolated build as 2026-11-29: project-gemmi/gemmi@5cc1c23 (v0.7.5) + nanobind v2.9.2,
+  gemmi_ext.cpython-313-x86_64-linux-gnu.so sha256 b2ead32c13bcab9a048ed03cba0115a5870ed5f25677ae59b48d25c601551856, PYTHONPATH /tmp/nat/site (no global install, no stub)
+typer/rich/markdown-it-py/mdurl/shellingham from GitHub tags (collection only). RDKit absent. Windows not available.
+Code copies (read-only, git archive): 856bcc5 -> /tmp/h ; 3390550 -> /tmp/p ; 2410e122 -> /tmp/run
+Mixed copies for discrimination: /tmp/x = src 3390550 + tests 856bcc5 ; /tmp/y = src 2410e122 + tests 856bcc5
+
+REFS (git ls-remote before work)
+gov docs/020-a-candidate1-review-20261020 = 0c640eba1eeae5920d29ec96ed2f5901d2cebfb7 (descendant of 60b00b7)
+gov main = a47183dfec8213c765ed43ae482c8c227760a3d5 ; code main = 08b797e0985e123ffd4d7ca7e5a5e8f040e63851
+gov claude/021-cp2-adapter-validation-correction-20261129 = a4dd9e55c97dc26f30e96b00a75c119a21c62517
+gov claude/021-cp2-focal-residual-corrections-20261129 = 8a689a58145eebf4834408d834a4e64df2d28696
+gov claude/021-cp2-focal-review-20261129 = 2be191ef39460ec860cf35ef878e05ed7b7d6e66
+code feature/increment-021-receptor-materialization = 856bcc5ac377f619febf7fc58643b50506303ef1 (parent 3390550, grandparent 2410e122)
+Input identities: 22 task-listed + 59 manifest (CONSOLIDATED_FOCAL_REVIEW_INPUT_IDENTITIES.json): size/SHA-256/Git blob, 0 mismatches
+
+SCOPE (own git on clone)
+git diff --stat 2410e122..856bcc5 -> 4 files (2 src, 2 tests), 1209+/26-; 3390550..856bcc5 -> receptor_parsing.py, test_receptor_parsing.py only
+git diff --name-status 08b797e..856bcc5 -> 4 allowlisted paths + 19 fixture paths; 2410e122..856bcc5 -- tests/fixtures -> empty (19 fixtures identical)
+git diff --check 2410e122..856bcc5 -- src tests/*.py -> 0 lines
+AST 2410e122->856bcc5: test_receptor_parsing.py 0 removed / 0 changed / 67 added top-level defs;
+  test_receptor_materialization.py 0 removed / 1 added / changed: _IDENTITY_BASIS_HASH_SEED_ORACLES (7 goldens re-pinned, FR-06),
+  test_remaining_retained_categories_individually and test_branch_compound_references_reject_wrong_endpoint_and_swapped_scheme
+  (scheme fixture enriched with pdb_seq_num; assertions kept; one message assertion added)
+Production delta: exactly one new except (pydantic ValidationError around rm.AtomObservation); 0 asserts; late import: gemmi/rdkit absent
+  from sys.modules after importing both modules (normal and -O)
+
+COLLECTION / TESTS (own)
+python -B -m pytest -p no:cacheprovider --collect-only -q : 2410e122 1603 ; 3390550 1700 (+97, 0 removed) ; 856bcc5 1710 (+10, 0 removed)
+  (supplied RDKit-present: 1698 -> 1795 -> 1805; constant offset 95 = test_promotion_service.py + test_rdkit_tautomer.py importorskip)
+  +97 by file: 96 test_receptor_parsing.py, 1 test_receptor_materialization.py ; +10 = 4 negative + 3 positive + 3 narrowness (R-EMPTY)
+focus parsing+materialization: 856bcc5 355 passed ; 3390550 345 passed
+regression 020 (inspection/selection/resolution/registry/service): 856bcc5 121 passed
+full suite -q -rA -W ignore::DeprecationWarning: 856bcc5 1638 passed / 67 failed / 7 skipped ; 3390550 1628 / 67 / 7
+  67 failed = 65 tests/test_atomic.py (Route B fails closed off Windows/NTFS) + 2 tests/test_cli.py (rdkit absent); same node IDs in parent
+  outcome diff on 1702 common node IDs: 0 changes ; 10 HEAD-only all PASSED
+discrimination: 856bcc5 tests vs 3390550 src, -k rempty -> 4 failed / 6 passed (the 4 quoted-empty refusals)
+               856bcc5 tests vs 2410e122 src, focus -> 35 failed / 320 passed (FR-01 11, FR-02 1, FR-04 7, FR-05 2, FR-06 3+7 goldens, R-EMPTY 4)
+
+NATIVE PROBES (own; claude-probe-*.py; raw results claude-cp2-consolidated-native-probes.json)
+python3 -B probes_major.py ; probes_more.py      (108 earlier probes re-run on 856bcc5: only intended changes)
+python3 -B probes_consolidated.py                (FR-01 limits, FR-02, R-EMPTY narrowness/cause/injection, FR-06 native audit identity)
+PYTHONHASHSEED={0,1,12345} python3 -B probe_basis7.py <pair> {0,1}   (42 runs, compared with _FR04_GOLDENS literals)
+python3 -B golden7.py                           (7 pure goldens re-derived from parent dumps with a hand '_struct_conn' envelope)
+(script names prefixed claude-probe- for the authorized path; they import each other by original names and use /tmp paths)
+
+SUPPLIED, NOT RE-EXECUTED BY ME
+implementer (Linux, Python 3.13.18, Gemmi 0.7.5 wheel, RDKit 2026.03.6, pydantic 2.14.4, pytest 9.2.0): 1805 collected, focus 355,
+  020 121, full 1710 passed / 91 failed / 4 skipped; parent 1795 / 1700 / 91 / 4; new R-EMPTY tests on parent 4 failed / 6 passed
+historical Windows 1693/5 (2410e122 era) only; no current Windows execution by anyone in this round
+architect: pure probes Python 3.12, no native Gemmi/pytest
+NOT EXECUTED BY ME: Windows/NTFS, RDKit paths, CP3/CP4
