@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "task_id": "021-CHECKPOINT3-IMPLEMENTATION",
+  "status": "PREPARED_AWAITING_EXPLICIT_OWNER_IMPLEMENTATION_AUTHORIZATION",
+  "assigned_role": "claude-implementer-separate-from-independent-reviewer",
+  "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
+  "coordination_branch": "docs/020-a-candidate1-review-20261020",
+  "preparation_input_commit": "94d708195a0975453368d484746cd444ab0d7b6d",
+  "execution_snapshot": null,
+  "owner_implementation_authorization_recorded": false,
+  "implementation_authorized": false,
+  "code_commit_push_authorized": false,
+  "governance_implementation_report_commit_push_authorized": false,
+  "authorization_gate": "Preparation only. Require later direct owner authorization identifying this published task, exact code baseline and proposed eight-file allowlist, explicitly including restricted additive adapter/audit bridge. Architect must record and pin authorized dispatch before execution.",
+  "checkpoint2_approved": true,
+  "approved_checkpoint2_code_commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+  "checkpoint2_approval_record": {
+    "path": "increments/021/49-checkpoint2-acceptance/OWNER_CHECKPOINT2_ACCEPTANCE.md",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 44,
+    "size_bytes": 3230,
+    "sha256": "45d58330792df83be742706f8899aa8956dfd494dbffc9e8840f7437580100f4",
+    "git_blob_sha": "6e48c7c19b4cf03327a9cdc2fd6159c106e54b21"
+  },
+  "code_repository": "sysoutemanuelhenrique/molecular-platform",
+  "code_branch": "feature/increment-021-receptor-materialization",
+  "code_head_before_cp3": "856bcc5ac377f619febf7fc58643b50506303ef1",
+  "code_baseline": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+  "expected_code_main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+  "expected_governance_main": "a47183dfec8213c765ed43ae482c8c227760a3d5",
+  "independent_cp2_review_commit": "379e0230cfe087b46e7934bf14ea0f2b4bdd3b6b",
+  "specification_freeze_commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+  "frozen_specification": {
+    "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+    "lines": 377,
+    "size_bytes": 64746,
+    "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8"
+  },
+  "normative_annexes": [
+    {
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "lines": 106,
+      "size_bytes": 16601,
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "lines": 2045,
+      "size_bytes": 50480,
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "lines": 174,
+      "size_bytes": 23307,
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "lines": 173,
+      "size_bytes": 6937,
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb"
+    }
+  ],
+  "normative_package_key": "d1726d1ae0ae5929e6f8a97f9bb0916e3e205af6d841246b7fba58972570f69b",
+  "implementation_brief": {
+    "path": "increments/021/50-checkpoint3-preparation/CHECKPOINT3_IMPLEMENTATION_BRIEF.md",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 122,
+    "size_bytes": 18336,
+    "sha256": "76568431a2947ef579e1517c07eded685a54556b3d421ffbdc043e85ab09e59e",
+    "git_blob_sha": "d1900dfb74c52ecc9ad0e5dbf6aaf7bd28448672"
+  },
+  "scope_matrix": {
+    "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_SCENARIO_SCOPE.csv",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 32,
+    "size_bytes": 4118,
+    "sha256": "71bbc6b2781b92833c42de74d4337bb829077dc4c53635627532d8e3b55d6306",
+    "git_blob_sha": "1d24fa5a9a3e76c23ec1bf820b93aaa155dc4b65"
+  },
+  "input_manifest": {
+    "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_INPUT_IDENTITIES.json",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 176,
+    "size_bytes": 6925,
+    "sha256": "c02296f6c2de9b9117f7867dd7a576d4629404cab7d8ca36d66b1038f32c9f99",
+    "git_blob_sha": "72f65576ccfc6c35f4ba01a7244a968fb821cd72"
+  },
+  "preparation_verification": {
+    "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_PREPARATION_VERIFICATION.json",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 70,
+    "size_bytes": 1967,
+    "sha256": "daf8019811f254b5e582324c99381770b81e87e639a1136648e16cabc98a06b1",
+    "git_blob_sha": "d0277f54dd7332046a379d2b4361b4003a2374c0"
+  },
+  "code_allowlist": [
+    "src/molecular/receptor_materialization_storage.py",
+    "src/molecular/receptor_materialization_registry.py",
+    "src/molecular/receptor_materialization_service.py",
+    "tests/test_receptor_materialization_storage.py",
+    "tests/test_receptor_materialization_registry.py",
+    "tests/test_receptor_materialization_service.py",
+    "src/molecular/receptor_parsing.py",
+    "tests/test_receptor_parsing.py"
+  ],
+  "primary_cp3_files": [
+    "src/molecular/receptor_materialization_storage.py",
+    "src/molecular/receptor_materialization_registry.py",
+    "src/molecular/receptor_materialization_service.py",
+    "tests/test_receptor_materialization_storage.py",
+    "tests/test_receptor_materialization_registry.py",
+    "tests/test_receptor_materialization_service.py"
+  ],
+  "restricted_adapter_bridge_files": [
+    "src/molecular/receptor_parsing.py",
+    "tests/test_receptor_parsing.py"
+  ],
+  "adapter_bridge_scope_status": "PROPOSED_PENDING_EXPLICIT_OWNER_AUTHORIZATION; total normative allowlist preserved, checkpoint file allocation explicitly identified in brief2.1",
+  "new_fixture_root_allowlist": "tests/fixtures/receptor_materialization/",
+  "preexisting_cp2_fixture_modification_allowed": false,
+  "code_allowlist_status": "Proposed only; no code writing authorized",
+  "normative_scenarios": [
+    "T021-091",
+    "T021-092",
+    "T021-093",
+    "T021-094",
+    "T021-095",
+    "T021-096",
+    "T021-097",
+    "T021-098",
+    "T021-099",
+    "T021-100",
+    "T021-101",
+    "T021-102",
+    "T021-103",
+    "T021-104",
+    "T021-105",
+    "T021-106",
+    "T021-107",
+    "T021-108",
+    "T021-109",
+    "T021-110",
+    "T021-111",
+    "T021-112",
+    "T021-113",
+    "T021-114",
+    "T021-115",
+    "T021-116",
+    "T021-117",
+    "T021-118",
+    "T021-119",
+    "T021-120",
+    "T021-163"
+  ],
+  "normative_scenario_count": 31,
+  "platform_gate": "Windows11 x64 fixed local NTFS; real multiprocess and native Gemmi0.7.5 evidence required; Linux skips are not qualification",
+  "notes_to_preserve": [
+    {
+      "id": "NOTE-1",
+      "status": "PRESERVED",
+      "text": "Preservar whitespace e bytes dos arquivos científicos depositados/derivados; não normalizar RAW para limpar diff."
+    },
+    {
+      "id": "NOTE-2",
+      "status": "PRESERVED",
+      "text": "Manter identificação de originais, derivados e inventários/versionamento; não confundir cobertura de catálogo com suporte científico geral."
+    },
+    {
+      "id": "NOTE-3",
+      "status": "CARRY_CP3",
+      "text": "Precedência do preflight/conexões/catálogo e apresentação de source_entry_id original permanecem para o gate CP3; não implementar agora."
+    },
+    {
+      "id": "NOTE-4",
+      "status": "PRESERVED",
+      "text": "Manter perfil conservador de simetria, incluindo operador2; sem equivalência geométrica ampliada."
+    },
+    {
+      "id": "CONSOLIDATED-NOTE-1",
+      "status": "NON_BLOCKING_LIMITATION",
+      "text": "Revisão independente Linux/Gemmi nativo, sem Windows/NTFS e sem RDKit. Suíte não verde fora da plataforma:67falhas ambientais; Windows anterior histórico. Aprovar CP2 não dispensa gates Windows existentes."
+    },
+    {
+      "id": "CONSOLIDATED-NOTE-2",
+      "status": "NON_BLOCKING_SUGGESTION",
+      "text": "Contagem de chamadas no teste permanente de interrupções continua sugestão; sonda independente confirmou uma chamada e mesma instância. Não converter em nova correção obrigatória."
+    },
+    {
+      "id": "CONSOLIDATED-NOTE-3",
+      "status": "PRESERVED_QUALIFICATIONS",
+      "text": "O-1 sem validador global de duplicatas fora de endpoints; N-B registra anotações residuais do recorte NCS sem reescrever CIF. Carry original entry/preflight para CP3."
+    }
+  ],
+  "carry_cp3": [
+    "original AuditRecord.source_entry_id from same source DOM",
+    "preflight/source/connection/catalogue precedence",
+    "no scientific/default/hash changes to approved CP2"
+  ],
+  "report_output_path": "increments/021/51-checkpoint3-implementation/CLAUDE_INCREMENT_021_CHECKPOINT3_IMPLEMENTATION_REPORT.md",
+  "evidence_output_prefix": "increments/021/51-checkpoint3-implementation/evidence/claude-",
+  "report_branch": "claude/021-cp3-implementation-<date>, created from future authorized dispatch",
+  "completion_criteria": [
+    "Explicit owner implementation authorization and immutable dispatch first",
+    "All31scenarios traced to real production assertions and results",
+    "Required actual Windows11/NTFS multiprocess/failure gates observed; otherwise report outstanding gate",
+    "Original entry and complete occurrence audit proven without source reread/reparse",
+    "Existing approved CP1/CP2 bytes/hashes/behavior unchanged except additive bridge interface if authorized",
+    "Exact code allowlist; inputs/reports/source hashes, counts and failures/skip IDs provided",
+    "No code main/contract/CLI/020A changes; no self-approval; independent review remains next"
+  ],
+  "restrictions": [
+    "No implementation/tests/code commit/push or implementer report publication from this preparation",
+    "No CP4,PR,merge,main,tag,release,dependency/config/visibility changes",
+    "No historical report/frozen contract edits",
+    "No reset/clean/stash/rebase/amend/force or protectedlocalitems access",
+    "No automatic agent dispatch"
+  ],
+  "next_gate": "Owner explicit CP3 implementation and restricted bridge scope authorization, then architect recorded immutable dispatch",
+  "checkpoint3_implementation_authorized": false,
+  "checkpoint4_implementation_authorized": false,
+  "final_specification_frozen": true,
+  "increment020a": "STAND-BY",
+  "automated_dispatch": false
+}

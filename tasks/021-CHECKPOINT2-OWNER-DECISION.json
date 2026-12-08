@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "task_id": "021-CHECKPOINT2-OWNER-DECISION",
-  "status": "AWAITING_EXPLICIT_OWNER_DECISION",
+  "status": "COMPLETED_OWNER_APPROVED_CP2_TASK_PREPARATION_CP3_AUTHORIZED",
   "assigned_role": "emanuel-owner",
   "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
   "coordination_branch": "docs/020-a-candidate1-review-20261020",
@@ -102,8 +102,7 @@
       "text": "O-1 sem validador global de duplicatas fora de endpoints; N-B registra anotações residuais do recorte NCS sem reescrever CIF. Carry original entry/preflight para CP3."
     }
   ],
-  "pending_owner_choice": "Approve or decline CP2 at exact856bcc5 with preserved notes. Preparing CP3 task is a separate optional permission in suggested message; implementation CP3/CP4, PR/merge/main are not authorized.",
-  "suggested_owner_statement_not_received": "Aprovo o Checkpoint 2 do Incremento 021 no commit 856bcc5ac377f619febf7fc58643b50506303ef1, com as NOTES preservadas. Pode preparar a tarefa do Checkpoint 3. Esta decisão não autoriza implementação do CP3, PR, merge ou alteração de main.",
+  "pending_owner_choice": "Resolved by direct owner message: CP2 approved at856bcc5; CP3preparation only. Implementation remains unauthorized.",
   "allowed_architect_followup_after_real_owner_message": [
     "Confirm current remote refs/snapshots before recording decision; reconcile unexpected advance",
     "Record exact actual owner message and approvedcommit in new acceptance document, preserving historical reports",
@@ -148,9 +147,9 @@
   "normative_package_key": "d1726d1ae0ae5929e6f8a97f9bb0916e3e205af6d841246b7fba58972570f69b",
   "specification_freeze_commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
   "ready_for_owner_cp2_decision": true,
-  "owner_approval_received": false,
-  "checkpoint2_approved": false,
-  "cp3_task_preparation_permission_received": false,
+  "owner_approval_received": true,
+  "checkpoint2_approved": true,
+  "cp3_task_preparation_permission_received": true,
   "cp3_implementation_authorized": false,
   "cp4_implementation_authorized": false,
   "code_changes_authorized_by_this_task": false,
@@ -162,5 +161,19 @@
     "No CP3/CP4implementation,PR,merge,tag,release,formalGitHubapproval/comment orconfigchange",
     "No inferred human approval from architect/reviewer/commit",
     "Preserve historical docs,protectedlocalitems and020Astandby; no automaticagentdispatch"
-  ]
+  ],
+  "owner_actual_message": "Aprovo o Checkpoint 2 do Incremento 021 no commit\n856bcc5ac377f619febf7fc58643b50506303ef1,\ncom as NOTES preservadas.\n\nPode preparar a tarefa do Checkpoint 3.\nEsta decisão não autoriza implementação do CP3,\nPR, merge ou alteração de main.",
+  "owner_approval_date": "2026-12-08 America/Sao_Paulo",
+  "owner_acceptance_record": {
+    "path": "increments/021/49-checkpoint2-acceptance/OWNER_CHECKPOINT2_ACCEPTANCE.md",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 44,
+    "size_bytes": 3230,
+    "sha256": "45d58330792df83be742706f8899aa8956dfd494dbffc9e8840f7437580100f4",
+    "git_blob_sha": "6e48c7c19b4cf03327a9cdc2fd6159c106e54b21"
+  },
+  "next_task": "tasks/021-CHECKPOINT3-IMPLEMENTATION.json",
+  "next_gate": "Explicit owner CP3 implementation authorization pending",
+  "suggested_owner_statement_historical_not_approval": "Aprovo o Checkpoint 2 do Incremento 021 no commit 856bcc5ac377f619febf7fc58643b50506303ef1, com as NOTES preservadas. Pode preparar a tarefa do Checkpoint 3. Esta decisão não autoriza implementação do CP3, PR, merge ou alteração de main."
 }

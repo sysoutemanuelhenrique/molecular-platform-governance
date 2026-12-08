@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "note": "Self excluded. THIS_PUBLICATION means the exact commit containing this file; immutable SHA is given after publication.",
+  "files": [
+    {
+      "path": "STATUS.md",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 28,
+      "size_bytes": 1926,
+      "sha256": "47508728105defed9f022576efafd766c5d288a364aca5b68b57b7fc48d9edca",
+      "git_blob_sha": "ec4a6a37e6f045fe4a9e45c74ad0200676de09f1"
+    },
+    {
+      "path": "increments/021/49-checkpoint2-acceptance/OWNER_CHECKPOINT2_ACCEPTANCE.md",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 44,
+      "size_bytes": 3230,
+      "sha256": "45d58330792df83be742706f8899aa8956dfd494dbffc9e8840f7437580100f4",
+      "git_blob_sha": "6e48c7c19b4cf03327a9cdc2fd6159c106e54b21"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/CHECKPOINT3_IMPLEMENTATION_BRIEF.md",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 122,
+      "size_bytes": 18336,
+      "sha256": "76568431a2947ef579e1517c07eded685a54556b3d421ffbdc043e85ab09e59e",
+      "git_blob_sha": "d1900dfb74c52ecc9ad0e5dbf6aaf7bd28448672"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 176,
+      "size_bytes": 6925,
+      "sha256": "c02296f6c2de9b9117f7867dd7a576d4629404cab7d8ca36d66b1038f32c9f99",
+      "git_blob_sha": "72f65576ccfc6c35f4ba01a7244a968fb821cd72"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_PREPARATION_VERIFICATION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 70,
+      "size_bytes": 1967,
+      "sha256": "daf8019811f254b5e582324c99381770b81e87e639a1136648e16cabc98a06b1",
+      "git_blob_sha": "d0277f54dd7332046a379d2b4361b4003a2374c0"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_SCENARIO_SCOPE.csv",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 32,
+      "size_bytes": 4118,
+      "sha256": "71bbc6b2781b92833c42de74d4337bb829077dc4c53635627532d8e3b55d6306",
+      "git_blob_sha": "1d24fa5a9a3e76c23ec1bf820b93aaa155dc4b65"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT2-OWNER-DECISION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 179,
+      "size_bytes": 9379,
+      "sha256": "d42707f91ab84115c3ba0263c3431b400b1973d10d06e92a789cebb0a2c99e2b",
+      "git_blob_sha": "3da04e10282fe38d4bb0b767043a95ec77f56e13"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT3-IMPLEMENTATION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 231,
+      "size_bytes": 10521,
+      "sha256": "14726373591cf6efb25bd4aaaf244ae05a19070569a3f55d15b688c51a1bc688",
+      "git_blob_sha": "cb0505916dcac71f954c2b1efba2294b94d10061"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+id,checkpoint,target,stimulus,expected
+T021-091,CP3,metadata-single-read,Arquivo muda entre aberturas injetadas,Uma captura para hash/validação; sem segundo open da mesma proveniência
+T021-092,CP3,utf8-bom,YAML UTF-8 válido com BOM e UTF-8 inválido,Semântica do loader existente; inválido recusa
+T021-093,CP3,newlines,YAML CRLF/CR versus LF semanticamente equivalente,Mesmo modelo; hashes dos bytes originais distintos
+T021-094,CP3,exact-internal-id,Pedido a carrega id interno A no NTFS,Recusar IDENTITY_MISMATCH
+T021-095,CP3,registry-paths,Quatro registros em paths reais e referências cruzadas,Capturar pelos roots fechados; validar todos os vínculos
+T021-096,CP3,changed-record,Record externamente reformatado depois da declaração,Recusar SOURCE_CHANGED; não atualizar política
+T021-097,CP3,raw-contained,RAW absoluto/traversal/link/reparse/fonte substituída,Recusar; não fazer fallback para open inseguro
+T021-098,CP3,platform,Linux/rede/FAT/ReFS versus Windows11 NTFS local,Falhar fechado fora do perfil; gate Windows real
+T021-099,CP3,policy-publication,Falha antes/depois do rename da policy,Visibilidade integral; preservar preexistente e timestamp de reuse
+T021-100,CP3,bundle-publication,Leitor concorre com escrita de três arquivos,Só bundle final íntegro é resultado; work ignorado
+T021-101,CP3,same-key-processes,Dois processos reais com a mesma chave,Um publica; outro busy ou reused verificado; nenhum overwrite
+T021-102,CP3,different-key-processes,Dois processos reais com chaves distintas,Work independente; nenhuma limpeza cruzada
+T021-103,CP3,reuse-context,Resultado existe mas contexto/ack da política mudou,Recusar antes de reuse; sem recomputar aprovação
+T021-104,CP3,corrupt-result,Hash/tamanho/payload/manifesto divergente ou extra arquivo,Recusar integridade; não reconstruir
+T021-105,CP3,existing-target,Destino preexistente e não equivalente,Preservar bytes; conflito sem compensar destino
+T021-106,CP3,cleanup-ownership,Falha com work próprio e diretórios alheios,Limpar só próprios; nunca RAW/registro/política preexistente
+T021-107,CP3,cleanup-failure,Falha na remoção de recurso próprio,Preservar erro principal e unconfirmed_removals relativos
+T021-108,CP3,orphan-lock,Reserva órfã preexistente sem bundle,BUSY; não expirar/roubar/force-unlock
+T021-109,CP3,uncertain-publish,Rename resulta em estado indeterminado,Reconciliar por identidade; nunca apagar destino por suposição
+T021-110,CP3,activity-after-commit,Log falha após bundle publicado,PostCommitError committed=true; artefato fica; exit1
+T021-111,CP3,activity-with-primary,Erro de operação e erro adicional de activity,Erro primário preservado; secundário anexado
+T021-112,CP3,keyboard-interrupt,KeyboardInterrupt separado nas fases preflight/metadata/raw/parse/plan/serialize/verify/reserve/publish/presentation,Mesma instância propagada; só unwind privado
+T021-113,CP3,system-exit,SystemExit separado nas mesmas dez fases,Mesmo código/instância; sem conversão para erro científico
+T021-114,CP3,process-crash,Processo morre antes do commit,Sem sucesso aparente; work/lock órfãos diagnosticáveis
+T021-115,CP3,windows-rename,Semântica real de rename de diretório para destino existente,Recusar substituição no NTFS; não inferir de POSIX
+T021-116,CP3,casefold-roots,Aliases de root/reserva/id técnico em filesystem,Não criar namespace paralelo nem aceitar reparse
+T021-117,CP3,output-limit,Saída/auditoria excede teto antes de commit,Recusar sem publicar bundle parcial
+T021-118,CP3,ancestor-race,Identidade de ancestral/arquivo muda durante captura/publicação,Recusar; não continuar por caminho menos seguro
+T021-119,CP3,show-integrity,show com fontes externas indisponíveis mas bundle íntegro,Verificar bundle sem rerun de RAW; não alegar revalidação externa
+T021-120,CP3,fixed-files,Nome externo tenta determinar saída ou manifesto introduz path extra,Usar só nomes fixos controlados; recusar extra
+T021-163,CP3,orphan-procedure,"Reserva sem resultado, dono não confirmado","BUSY sem remoção automática; protocolo manual documentado, idade não basta"

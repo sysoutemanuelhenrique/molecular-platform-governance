@@ -1,34 +1,28 @@
-# Coordenação — Incremento 021: CP2 pronto para decisão do responsável
+# Coordenação — Incremento 021: CP2 aprovado; CP3 preparado
 
-Atualizado em08/12/2026 porCodex arquiteto. Fechamento independente APPROVE WITH NOTES recebido e identidades confirmadas. FR01..06/R-EMPTY/N-A fechados,79cenários cobertos,semresidualbloqueante. Aprovação humana ainda pendente.
+Atualizado em 08/12/2026 por Codex arquiteto. Decisão direta do responsável registrada literalmente; CP3 somente preparado, sem autorização de implementação.
 
 | Campo | Estado |
 |---|---|
-| Branch de coordenação | docs/020-a-candidate1-review-20261020 |
-| Snapshot de entrada | 0c640eba1eeae5920d29ec96ed2f5901d2cebfb7 |
-| Código objeto da decisão | feature/increment-021-receptor-materialization @ 856bcc5ac377f619febf7fc58643b50506303ef1 |
-| Parecer independente | claude/021-cp2-consolidated-focal-review-20261208 @ 379e0230cfe087b46e7934bf14ea0f2b4bdd3b6b |
-| Veredito independente | APPROVE WITH NOTES; não substitui decisão do responsável |
-| Tarefa ativa | tasks/021-CHECKPOINT2-OWNER-DECISION.json — AWAITING_EXPLICIT_OWNER_DECISION |
-| Recebimento/recomendação | increments/021/48-checkpoint2-owner-decision/CODEX_INCREMENT_021_CHECKPOINT2_CLOSURE_RECEIPT_AND_OWNER_DECISION.md |
-| Próximo ator | Emanuel, responsável; decisão sobre commit exato e notas |
-| Fechamentos | FR01..06/R-EMPTY/N-A encerrados independentemente; oito anteriores/4NOTES preservados |
-| Cenários | 79COVERED/0PARTIAL/0GAP,comherança/evidência própria identificadas |
-| Evidência independente | Gemmi0.7.5nativo/Linux,355foco,121regressão,42execuções/7pares,13goldensCP1preservados |
-| Limites | Sem Windows/RDKit na revisão; 67 falhas ambientais; não é suíte verde; gates Windows preservados |
-| Verificação atual do arquiteto | 12saídas/manifesto/identidades/matrizconferidos;semnovopytest/Gemminativo |
-| Main código / governance | 08b797e0985e123ffd4d7ca7e5a5e8f040e63851 / a47183dfec8213c765ed43ae482c8c227760a3d5, preservadas |
-| CP2 aprovado | Não; decisão humana explícita ainda não recebida |
-| Preparação CP3 / implementação CP3/CP4 | Sem permissão nova registrada /Não/Não |
-| Contrato /020-A | Congelado,preservado /STAND-BY |
-| Notas/carry | LimitesLinux/Windows,NOTE1..4,O-1/N-B,source_entry_id/preflightCP3preservados |
-| Relay / estudos maiores | Não configurado /somenteapartirdo022 |
+| Coordenação de entrada | `docs/020-a-candidate1-review-20261020` @ `94d708195a0975453368d484746cd444ab0d7b6d` |
+| Código CP2 aprovado | `856bcc5ac377f619febf7fc58643b50506303ef1` |
+| Aprovação do responsável | `increments/021/49-checkpoint2-acceptance/OWNER_CHECKPOINT2_ACCEPTANCE.md` |
+| Parecer independente preservado | `379e0230cfe087b46e7934bf14ea0f2b4bdd3b6b` — APPROVE WITH NOTES |
+| Tarefa ativa | `tasks/021-CHECKPOINT3-IMPLEMENTATION.json` — PREPARED_AWAITING_EXPLICIT_OWNER_IMPLEMENTATION_AUTHORIZATION |
+| Brief e cenários | `increments/021/50-checkpoint3-preparation/CHECKPOINT3_IMPLEMENTATION_BRIEF.md`; T021-091–120 e163, 31cenários |
+| Allowlist proposta | Seis arquivos CP3 novos + ponte aditiva estrita no adapter/teste; fixtures novas no root021 |
+| Ponte de integração | Depende de autorização explícita; sem mudança de retorno/hash/comportamento do CP2 |
+| Próximo ator | Emanuel: autorizar ou não implementação CP3 e escopo proposto; depois arquiteto registra despacho |
+| Windows/NTFS | Gate real CP3 preservado; aprovação CP2 não o dispensa |
+| NOTES/carry | Todas preservadas; source_entry_id original e precedência no CP3 |
+| Main código / governance | `08b797e0985e123ffd4d7ca7e5a5e8f040e63851` / `a47183dfec8213c765ed43ae482c8c227760a3d5`, inalteradas |
+| CP4 /020-A /relay | Não autorizado /STAND-BY /não configurado |
 
-INDEPENDENT CLOSURE RECEIVED: YES
-READY FOR OWNER CP2 DECISION: YES
-OWNER CP2 APPROVAL RECEIVED: NO
-CHECKPOINT2 APPROVED: NO
+OWNER CP2 APPROVAL RECEIVED: YES
+CHECKPOINT2 APPROVED: YES
+CHECKPOINT3 TASK PREPARATION AUTHORIZED: YES
 CHECKPOINT3 IMPLEMENTATION AUTHORIZED: NO
+CHECKPOINT4 IMPLEMENTATION AUTHORIZED: NO
 FINAL SPECIFICATION FROZEN: YES
 CODE REPOSITORY MODIFIED BY ARCHITECT: NO
 AUTOMATED DISPATCH: NO
