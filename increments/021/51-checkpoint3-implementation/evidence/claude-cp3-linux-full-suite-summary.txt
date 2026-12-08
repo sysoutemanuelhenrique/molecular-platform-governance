@@ -1,0 +1,24 @@
+Linux full suite (cloud container; NOT Windows 11/NTFS qualification)
+python -m pytest -q -rs  (venv: gemmi 0.7.5 native wheel, rdkit 2026.03.6)
+
+baseline 856bcc5: collected 1805 -> 1710 passed / 91 failed / 4 skipped
+head     382bde4: collected 2010 -> 1911 passed / 91 failed / 8 skipped
+new items: +205 (storage 57, registry 38, service 95, parsing 15); removed items: 0
+failure lists baseline vs head: identical (91 = 91, same node ids)
+outcome changes for the 1805 baseline items: 0
+
+head skips:
+SKIPPED [1] tests/test_application.py:1809: only meaningful in a base install without the rdkit extra
+SKIPPED [1] tests/test_application.py:1847: only meaningful in a base install without the rdkit extra - when rdkit is genuinely installed, molecular.cli's existing import of molecular.application legitimately (and correctly) pulls rdkit into sys.modules on a real import, which is not the same thing as this codebase's own modules writing `import rdkit` outside rdkit_tautomer.py
+SKIPPED [1] tests/test_cli.py:4250: requires an environment without RDKit
+SKIPPED [1] tests/test_cli.py:4303: requires an environment without RDKit
+SKIPPED [1] tests/test_receptor_materialization_service.py:298: Windows share-mode semantics; requires the real Windows 11/NTFS gate
+SKIPPED [1] tests/test_receptor_materialization_service.py:491: NTFS junction (reparse point); requires the real Windows 11/NTFS gate
+SKIPPED [1] tests/test_receptor_materialization_storage.py:96: real Windows 11 x64 local NTFS detection (gate)
+SKIPPED [1] tests/test_receptor_materialization_storage.py:243: NTFS case-insensitive lookup (gate)
+
+head tail:
+91 failed, 1911 passed, 8 skipped in 40.65s
+
+baseline tail:
+done

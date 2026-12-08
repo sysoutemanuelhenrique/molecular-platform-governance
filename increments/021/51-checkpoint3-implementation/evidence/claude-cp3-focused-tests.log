@@ -1,0 +1,18 @@
+$ python -m pytest tests/test_receptor_materialization_storage.py tests/test_receptor_materialization_registry.py tests/test_receptor_materialization_service.py -q -rs
+...........s...........................s................................ [ 37%]
+.............................s...................s...................... [ 75%]
+..............................................                           [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_receptor_materialization_storage.py:96: real Windows 11 x64 local NTFS detection (gate)
+SKIPPED [1] tests/test_receptor_materialization_storage.py:243: NTFS case-insensitive lookup (gate)
+SKIPPED [1] tests/test_receptor_materialization_service.py:298: Windows share-mode semantics; requires the real Windows 11/NTFS gate
+SKIPPED [1] tests/test_receptor_materialization_service.py:491: NTFS junction (reparse point); requires the real Windows 11/NTFS gate
+186 passed, 4 skipped in 10.52s
+
+$ python -m pytest tests/test_receptor_materialization.py tests/test_receptor_parsing.py tests/test_receptor_materialization_storage.py tests/test_receptor_materialization_registry.py tests/test_receptor_materialization_service.py -q
+........................................................                 [100%]
+556 passed, 4 skipped in 29.57s
+
+$ python -m pytest tests/test_receptor_inspection.py tests/test_receptor_selection.py tests/test_receptor_resolution.py tests/test_receptor_registry.py tests/test_receptor_service.py -q
+.................................................                        [100%]
+121 passed in 1.77s

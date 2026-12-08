@@ -1,0 +1,368 @@
+{
+  "verified_at": "2026-12-08",
+  "authorized_snapshot": "defb182c46fe2757e6ae63a3c3d19e358a76d61f",
+  "all_match": true,
+  "entries": [
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_SCENARIO_SCOPE.csv",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "71bbc6b2781b92833c42de74d4337bb829077dc4c53635627532d8e3b55d6306",
+      "size_bytes": 4118,
+      "match": true
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_INPUT_IDENTITIES.json",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "c02296f6c2de9b9117f7867dd7a576d4629404cab7d8ca36d66b1038f32c9f99",
+      "size_bytes": 6925,
+      "match": true
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_PREPARATION_VERIFICATION.json",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "daf8019811f254b5e582324c99381770b81e87e639a1136648e16cabc98a06b1",
+      "size_bytes": 1967,
+      "match": true
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "commit": "defb182c46fe2757e6ae63a3c3d19e358a76d61f",
+      "sha256": "a3234803c32b458aef47df8c487c7598051d5a5aaec1e7947c84abd4bd66c1c6",
+      "size_bytes": 5792,
+      "match": true
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1",
+      "size_bytes": 16601,
+      "match": true
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03",
+      "size_bytes": 50480,
+      "match": true
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b",
+      "size_bytes": 23307,
+      "match": true
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb",
+      "size_bytes": 6937,
+      "match": true
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/CHECKPOINT3_IMPLEMENTATION_BRIEF.md",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "76568431a2947ef579e1517c07eded685a54556b3d421ffbdc043e85ab09e59e",
+      "size_bytes": 18336,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "AGENTS.md",
+      "commit": "94d708195a0975453368d484746cd444ab0d7b6d",
+      "sha256": "4029ee7b4d897d5ba4cd9800f009ef47039068a0cc874ac90cede99f0294e815",
+      "size_bytes": 3168,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "protocol/AGENT_WORKFLOW.md",
+      "commit": "94d708195a0975453368d484746cd444ab0d7b6d",
+      "sha256": "ded0ac5da52263ccf348832a0d61cf4018b022eb6aedf96389167e46c1d78186",
+      "size_bytes": 5518,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "STATUS.md",
+      "commit": "94d708195a0975453368d484746cd444ab0d7b6d",
+      "sha256": "48fe4f89381ca68126165e026516520edf6dddf9ad47516bce8f48170759d621",
+      "size_bytes": 2444,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "tasks/021-CHECKPOINT2-OWNER-DECISION.json",
+      "commit": "94d708195a0975453368d484746cd444ab0d7b6d",
+      "sha256": "041f0b41b81d854b6f485a6f4bd51c0a38020f27216a273cd876370f8b402fcc",
+      "size_bytes": 8571,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8",
+      "size_bytes": 64746,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1",
+      "size_bytes": 16601,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03",
+      "size_bytes": 50480,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b",
+      "size_bytes": 23307,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb",
+      "size_bytes": 6937,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "code",
+      "path": "src/molecular/atomic.py",
+      "commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+      "sha256": "5aa6ebd17c8508bd64488fbf061d19a35bf99a19cf5b178d21df6910e8bf7d95",
+      "size_bytes": 45543,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "code",
+      "path": "src/molecular/activity.py",
+      "commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+      "sha256": "6d0bf6b21517b0a8e95cd2523bfd9a409b5179af4e6c1a891f9184b81e0e5cf0",
+      "size_bytes": 2001,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "code",
+      "path": "src/molecular/registry.py",
+      "commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+      "sha256": "3278cbf1e2106f02bfcc1ddf4e75dbc37c378229b3ad7c116259394eadff6b9e",
+      "size_bytes": 9901,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "code",
+      "path": "src/molecular/inputs.py",
+      "commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+      "sha256": "79776bea49e7f99f2873f70dc0de4a6467ba94a841c333f42c8d5e91f942a41b",
+      "size_bytes": 2986,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "code",
+      "path": "src/molecular/receptor_registry.py",
+      "commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+      "sha256": "9bd397ffa5510651055946d9f5132c36f47f2459b72b764aa6ef6fff81b2fb47",
+      "size_bytes": 14164,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "code",
+      "path": "src/molecular/receptor_service.py",
+      "commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+      "sha256": "b555c9833c6a996826657fafdad6f7360eee8a4371fff4e46d66601f419b9584",
+      "size_bytes": 31516,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "code",
+      "path": "src/molecular/receptor_materialization.py",
+      "commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+      "sha256": "f4983d3be6e32a39a97e5a8d28c8626158dfbc3ed2744543828ef689627f69d8",
+      "size_bytes": 242413,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "code",
+      "path": "src/molecular/receptor_parsing.py",
+      "commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+      "sha256": "16afcc43051468c6439695c646340cdd0dde7fbdda0d8c58455368848fb4dd63",
+      "size_bytes": 79663,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "code",
+      "path": "pyproject.toml",
+      "commit": "856bcc5ac377f619febf7fc58643b50506303ef1",
+      "sha256": "879ba13abe5c4b6dd75022e9cd0779606efba5a3eb9cad670751b8c04a7cf77a",
+      "size_bytes": 559,
+      "match": true
+    },
+    {
+      "manifest": "CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/47-checkpoint2-consolidated-focal-review/CLAUDE_INCREMENT_021_CHECKPOINT2_CONSOLIDATED_FOCAL_REVIEW.md",
+      "commit": "379e0230cfe087b46e7934bf14ea0f2b4bdd3b6b",
+      "sha256": "e95fb528b895e8ab3b59a2742a953d31441bf3c58bdee4945d5340bb41f13824",
+      "size_bytes": 14892,
+      "match": true,
+      "note": "commit fetched explicitly (not reachable from coordination branch)"
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "AGENTS.md",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "4029ee7b4d897d5ba4cd9800f009ef47039068a0cc874ac90cede99f0294e815",
+      "size_bytes": 3168,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "protocol/AGENT_WORKFLOW.md",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "ded0ac5da52263ccf348832a0d61cf4018b022eb6aedf96389167e46c1d78186",
+      "size_bytes": 5518,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "STATUS.md",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "47508728105defed9f022576efafd766c5d288a364aca5b68b57b7fc48d9edca",
+      "size_bytes": 1926,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "tasks/021-CHECKPOINT3-IMPLEMENTATION.json",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "14726373591cf6efb25bd4aaaf244ae05a19070569a3f55d15b688c51a1bc688",
+      "size_bytes": 10521,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/49-checkpoint2-acceptance/OWNER_CHECKPOINT2_ACCEPTANCE.md",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "45d58330792df83be742706f8899aa8956dfd494dbffc9e8840f7437580100f4",
+      "size_bytes": 3230,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/50-checkpoint3-preparation/CHECKPOINT3_IMPLEMENTATION_BRIEF.md",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "76568431a2947ef579e1517c07eded685a54556b3d421ffbdc043e85ab09e59e",
+      "size_bytes": 18336,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_SCENARIO_SCOPE.csv",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "71bbc6b2781b92833c42de74d4337bb829077dc4c53635627532d8e3b55d6306",
+      "size_bytes": 4118,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_INPUT_IDENTITIES.json",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "c02296f6c2de9b9117f7867dd7a576d4629404cab7d8ca36d66b1038f32c9f99",
+      "size_bytes": 6925,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_PREPARATION_VERIFICATION.json",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "sha256": "daf8019811f254b5e582324c99381770b81e87e639a1136648e16cabc98a06b1",
+      "size_bytes": 1967,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8",
+      "size_bytes": 64746,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1",
+      "size_bytes": 16601,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03",
+      "size_bytes": 50480,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b",
+      "size_bytes": 23307,
+      "match": true
+    },
+    {
+      "manifest": "CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb",
+      "size_bytes": 6937,
+      "match": true
+    }
+  ]
+}

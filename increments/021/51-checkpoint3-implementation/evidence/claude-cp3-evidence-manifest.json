@@ -1,0 +1,77 @@
+{
+  "task_id": "021-CHECKPOINT3-IMPLEMENTATION",
+  "code_commit": "382bde46f0465f8b3593387048ce870bf242bb8d",
+  "code_parent": "856bcc5ac377f619febf7fc58643b50506303ef1",
+  "governance_base": "defb182c46fe2757e6ae63a3c3d19e358a76d61f",
+  "windows11_ntfs_gate": "NOT_EXECUTED_PENDING",
+  "excludes": "this manifest itself",
+  "files": [
+    {
+      "path": "increments/021/51-checkpoint3-implementation/CLAUDE_INCREMENT_021_CHECKPOINT3_IMPLEMENTATION_REPORT.md",
+      "sha256": "3954891ec0ac6cc1a45274ccd2ce5d3f44d8e0e7e65b70b8d94b3955260a8eac",
+      "size_bytes": 10337,
+      "lines_lf": 132
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-code-delta.json",
+      "sha256": "040ce1d0d594b216d0e54f8e6966be122bbe16c3f432088683dc82c402515d7f",
+      "size_bytes": 3292,
+      "lines_lf": 109
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-environment.json",
+      "sha256": "ea2f7f246e133f3964775cbbf84d537f4d498e7b32d5de2c388c7cfd0e0e69e4",
+      "size_bytes": 917,
+      "lines_lf": 23
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-focused-tests.log",
+      "sha256": "84d8e28601ddd12196011304c7be9ed55adc88bd14ff734290496d326c1a9c2a",
+      "size_bytes": 1633,
+      "lines_lf": 18
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-input-identities.json",
+      "sha256": "8a22177f83b582c1e101cae924447acdffe0ab9f999b1770d562087a583ac4c9",
+      "size_bytes": 14592,
+      "lines_lf": 368
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-linux-failures-baseline-856bcc5.txt",
+      "sha256": "5564c3ee5f343ad192aefba659b48704d06c6feaf4ef6c96a0f9ce3b11c3f10b",
+      "size_bytes": 8142,
+      "lines_lf": 91
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-linux-failures-head-382bde4.txt",
+      "sha256": "5564c3ee5f343ad192aefba659b48704d06c6feaf4ef6c96a0f9ce3b11c3f10b",
+      "size_bytes": 8142,
+      "lines_lf": 91
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-linux-full-suite-summary.txt",
+      "sha256": "19fd537fb8524e2766b2bdda52222535454e4e9ed406aff607b46d296003d404",
+      "size_bytes": 1686,
+      "lines_lf": 24
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-no-optional.log",
+      "sha256": "3b698468f4c522555d662ff4df9e3904ded9e694387bd69eef2b3710755d2cd4",
+      "size_bytes": 736,
+      "lines_lf": 21
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-scenario-matrix.csv",
+      "sha256": "f736032da710083835859e6f428478c675ead380802ff93d1a59c3b36651b2bf",
+      "size_bytes": 19169,
+      "lines_lf": 72
+    },
+    {
+      "path": "increments/021/51-checkpoint3-implementation/evidence/claude-cp3-test-counts.json",
+      "sha256": "11a93eceb26db96dbbd28af31bd479a0d3bd309903be4b27b6158e321b144cdb",
+      "size_bytes": 1269,
+      "lines_lf": 56
+    }
+  ],
+  "note": "trailing whitespace of captured CLI output stripped in claude-cp3-no-optional.log"
+}

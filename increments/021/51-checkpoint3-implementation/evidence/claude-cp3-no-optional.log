@@ -1,0 +1,21 @@
+$ (venv without gemmi/rdkit) pip list
+-e file://<CODE_CHECKOUT>
+pydantic==2.14.4
+pydantic-core==2.50.5
+pytest==9.2.0
+pyyaml==6.0.4
+typer==0.29.3
+
+$ molecular --help | head -5
+
+ Usage: molecular [OPTIONS] COMMAND [ARGS]...
+
+ Molecular Platform - scientific molecular research platform.
+
+
+$ python -c "import storage/registry/service; report gemmi/rdkit in sys.modules"
+False False
+
+$ python -m pytest -q tests/test_receptor_materialization_registry.py::test_registry_module_is_pure tests/test_receptor_materialization_service.py::test_new_modules_import_without_gemmi_or_rdkit tests/test_receptor_materialization_storage.py -q
+.............s...........................s.................              [100%]
+57 passed, 2 skipped in 0.75s

@@ -1,0 +1,109 @@
+{
+  "repository": "sysoutemanuelhenrique/molecular-platform",
+  "branch": "feature/increment-021-receptor-materialization",
+  "parent": "856bcc5ac377f619febf7fc58643b50506303ef1",
+  "commit": "382bde46f0465f8b3593387048ce870bf242bb8d",
+  "files": [
+    {
+      "path": "src/molecular/receptor_materialization_registry.py",
+      "status": "A",
+      "sha256": "f661ad319208e09a82b92b977799d8d7a6df631ee68c5b32fa3bce156afefe66",
+      "size_bytes": 37951,
+      "lines_lf": 904,
+      "added": 904,
+      "removed": 0,
+      "in_allowlist": true
+    },
+    {
+      "path": "src/molecular/receptor_materialization_service.py",
+      "status": "A",
+      "sha256": "576e8c82d71317f5c61c65a55b8bf6d8ed1df14a400ac1fade5a4ab08bf7561c",
+      "size_bytes": 41456,
+      "lines_lf": 922,
+      "added": 922,
+      "removed": 0,
+      "in_allowlist": true
+    },
+    {
+      "path": "src/molecular/receptor_materialization_storage.py",
+      "status": "A",
+      "sha256": "fd042860c86fb06e7cd568a8150bfe5ac6597568454a668ae64be31805d448d9",
+      "size_bytes": 37319,
+      "lines_lf": 838,
+      "added": 838,
+      "removed": 0,
+      "in_allowlist": true
+    },
+    {
+      "path": "src/molecular/receptor_parsing.py",
+      "status": "M",
+      "sha256": "ab9752f7f42bc88a6225f39ad8161faaa1c75b2fd2749e40128406c609349f4e",
+      "size_bytes": 84419,
+      "lines_lf": 1990,
+      "added": 106,
+      "removed": 2,
+      "in_allowlist": true
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/cp3_io/PROVENANCE.json",
+      "status": "A",
+      "sha256": "d9e7ae57465d6decadc4eb2b1875d74be2e690a65ce20c8595b8ff3570556d20",
+      "size_bytes": 1274,
+      "lines_lf": 20,
+      "added": 20,
+      "removed": 0,
+      "in_allowlist": true
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/cp3_io/two_chain_metalc.cif",
+      "status": "A",
+      "sha256": "4cb631de30d66330e2498756b07909622bb1c646963a2b5f456dbf3c2fcf2ca6",
+      "size_bytes": 2143,
+      "lines_lf": 110,
+      "added": 110,
+      "removed": 0,
+      "in_allowlist": true
+    },
+    {
+      "path": "tests/test_receptor_materialization_registry.py",
+      "status": "A",
+      "sha256": "c4da013b716c6bbec8c2d92560092ff5b4dbccfe06bccf5784d6cb5592c4f7d5",
+      "size_bytes": 15106,
+      "lines_lf": 303,
+      "added": 303,
+      "removed": 0,
+      "in_allowlist": true
+    },
+    {
+      "path": "tests/test_receptor_materialization_service.py",
+      "status": "A",
+      "sha256": "04b5af69cb037a299f2daef43884a5feb232a7b9bf40f77034b3872e78eb886a",
+      "size_bytes": 63944,
+      "lines_lf": 1310,
+      "added": 1310,
+      "removed": 0,
+      "in_allowlist": true
+    },
+    {
+      "path": "tests/test_receptor_materialization_storage.py",
+      "status": "A",
+      "sha256": "41553911b9150822ef5cf8d014db00c6768741fcf025d081ae754d4a230d610b",
+      "size_bytes": 20244,
+      "lines_lf": 468,
+      "added": 468,
+      "removed": 0,
+      "in_allowlist": true
+    },
+    {
+      "path": "tests/test_receptor_parsing.py",
+      "status": "M",
+      "sha256": "1bb2dbbd1b6670e1f9353a6362eea7965ff197d00f6d05d673706c9d56dc0704",
+      "size_bytes": 141252,
+      "lines_lf": 3000,
+      "added": 162,
+      "removed": 0,
+      "in_allowlist": true
+    }
+  ],
+  "all_in_allowlist": true
+}

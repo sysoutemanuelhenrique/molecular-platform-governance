@@ -1,0 +1,56 @@
+{
+  "baseline_856bcc5": {
+    "collected": 1805,
+    "passed": 1710,
+    "failed": 91,
+    "skipped": 4
+  },
+  "head_382bde4": {
+    "collected": 2010,
+    "passed": 1911,
+    "failed": 91,
+    "skipped": 8
+  },
+  "delta_items": {
+    "tests/test_receptor_materialization_storage.py": 57,
+    "tests/test_receptor_materialization_registry.py": 38,
+    "tests/test_receptor_materialization_service.py": 95,
+    "tests/test_receptor_parsing.py": 15,
+    "total": 205
+  },
+  "delta_functions": {
+    "storage": 31,
+    "registry": 16,
+    "service": 55,
+    "parsing_bridge": 10
+  },
+  "removed_items": 0,
+  "baseline_outcome_changes": 0,
+  "failure_lists_identical": true,
+  "focused_cp3": {
+    "passed": 186,
+    "skipped": 4
+  },
+  "cp1_cp2_cp3_five_files": {
+    "passed": 556,
+    "skipped": 4
+  },
+  "increment020_regression": {
+    "passed": 121
+  },
+  "no_optional_venv": {
+    "passed": 57,
+    "skipped": 2
+  },
+  "new_skips_windows_only": [
+    "tests/test_receptor_materialization_storage.py:96",
+    "tests/test_receptor_materialization_storage.py:243",
+    "tests/test_receptor_materialization_service.py:298",
+    "tests/test_receptor_materialization_service.py:491"
+  ],
+  "scenarios": {
+    "normative": 31,
+    "traced": 31,
+    "matrix_rows": 71
+  }
+}

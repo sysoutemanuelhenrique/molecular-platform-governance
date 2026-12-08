@@ -1,0 +1,23 @@
+{
+  "host": "Linux cloud container (x86_64, glibc 2.39, kernel 6.18)",
+  "qualifies_windows_gate": false,
+  "python": "3.13.18",
+  "gemmi": "0.7.5 (native wheel)",
+  "rdkit": "2026.03.6",
+  "pydantic": "2.14.4",
+  "pyyaml": "6.0.4",
+  "pytest": "9.2.0",
+  "typer_no_optional_venv": "0.29.3",
+  "no_optional_venv": "pydantic 2.14.4, pyyaml 6.0.4, typer 0.29.3, pytest 9.2.0; gemmi/rdkit absent",
+  "remote_heads_before_mutation": {
+    "code_feature": "856bcc5ac377f619febf7fc58643b50506303ef1",
+    "code_main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+    "governance_main": "a47183dfec8213c765ed43ae482c8c227760a3d5",
+    "governance_coordination": "defb182c46fe2757e6ae63a3c3d19e358a76d61f"
+  },
+  "remote_heads_after_code_push": {
+    "code_feature": "382bde46f0465f8b3593387048ce870bf242bb8d",
+    "code_main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851"
+  },
+  "windows11_ntfs_gate": "NOT_EXECUTED_PENDING"
+}
