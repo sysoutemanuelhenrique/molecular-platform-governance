@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-08 America/Sao_Paulo",
+  "remote_refs_confirmed": {
+    "coord": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+    "code": "856bcc5ac377f619febf7fc58643b50506303ef1",
+    "main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+    "govmain": "a47183dfec8213c765ed43ae482c8c227760a3d5"
+  },
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "repository": "governance",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "lines_lf": 32,
+      "size_bytes": 3168,
+      "sha256": "4029ee7b4d897d5ba4cd9800f009ef47039068a0cc874ac90cede99f0294e815",
+      "git_blob_sha": "b2f5c2da64b14d2311e03b13855ccdacd7b979c8"
+    },
+    {
+      "path": "protocol/AGENT_WORKFLOW.md",
+      "repository": "governance",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "lines_lf": 55,
+      "size_bytes": 5518,
+      "sha256": "ded0ac5da52263ccf348832a0d61cf4018b022eb6aedf96389167e46c1d78186",
+      "git_blob_sha": "360e4bc3a292044254d0ad1cbb75bf0e6fd8501c"
+    },
+    {
+      "path": "STATUS.md",
+      "repository": "governance",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "lines_lf": 28,
+      "size_bytes": 1926,
+      "sha256": "47508728105defed9f022576efafd766c5d288a364aca5b68b57b7fc48d9edca",
+      "git_blob_sha": "ec4a6a37e6f045fe4a9e45c74ad0200676de09f1"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT3-IMPLEMENTATION.json",
+      "repository": "governance",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "lines_lf": 231,
+      "size_bytes": 10521,
+      "sha256": "14726373591cf6efb25bd4aaaf244ae05a19070569a3f55d15b688c51a1bc688",
+      "git_blob_sha": "cb0505916dcac71f954c2b1efba2294b94d10061"
+    },
+    {
+      "path": "increments/021/49-checkpoint2-acceptance/OWNER_CHECKPOINT2_ACCEPTANCE.md",
+      "repository": "governance",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "lines_lf": 44,
+      "size_bytes": 3230,
+      "sha256": "45d58330792df83be742706f8899aa8956dfd494dbffc9e8840f7437580100f4",
+      "git_blob_sha": "6e48c7c19b4cf03327a9cdc2fd6159c106e54b21"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/CHECKPOINT3_IMPLEMENTATION_BRIEF.md",
+      "repository": "governance",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "lines_lf": 122,
+      "size_bytes": 18336,
+      "sha256": "76568431a2947ef579e1517c07eded685a54556b3d421ffbdc043e85ab09e59e",
+      "git_blob_sha": "d1900dfb74c52ecc9ad0e5dbf6aaf7bd28448672"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_SCENARIO_SCOPE.csv",
+      "repository": "governance",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "lines_lf": 32,
+      "size_bytes": 4118,
+      "sha256": "71bbc6b2781b92833c42de74d4337bb829077dc4c53635627532d8e3b55d6306",
+      "git_blob_sha": "1d24fa5a9a3e76c23ec1bf820b93aaa155dc4b65"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "lines_lf": 176,
+      "size_bytes": 6925,
+      "sha256": "c02296f6c2de9b9117f7867dd7a576d4629404cab7d8ca36d66b1038f32c9f99",
+      "git_blob_sha": "72f65576ccfc6c35f4ba01a7244a968fb821cd72"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_PREPARATION_VERIFICATION.json",
+      "repository": "governance",
+      "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+      "lines_lf": 70,
+      "size_bytes": 1967,
+      "sha256": "daf8019811f254b5e582324c99381770b81e87e639a1136648e16cabc98a06b1",
+      "git_blob_sha": "d0277f54dd7332046a379d2b4361b4003a2374c0"
+    },
+    {
+      "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+      "repository": "governance",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "lines_lf": 377,
+      "size_bytes": 64746,
+      "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8",
+      "git_blob_sha": "971d4dbaa8b651845f1601b3253496474589598c"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "repository": "governance",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "lines_lf": 106,
+      "size_bytes": 16601,
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1",
+      "git_blob_sha": "a0db7a2eb8ef89f13b0feb1603242dc155095fc2"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "repository": "governance",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "lines_lf": 2045,
+      "size_bytes": 50480,
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03",
+      "git_blob_sha": "eed05f36f13ad8d9221f895cf8c9e814e860d9f0"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "repository": "governance",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "lines_lf": 174,
+      "size_bytes": 23307,
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b",
+      "git_blob_sha": "5d41d129a7adb1d273e74b648f714609e5ba49f6"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "repository": "governance",
+      "commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+      "lines_lf": 173,
+      "size_bytes": 6937,
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb",
+      "git_blob_sha": "615198785d380a428ffd7c38555620e22373e2bf"
+    }
+  ],
+  "scope": "Authorization record and dispatch only; no implementation or new production test executed by architect"
+}

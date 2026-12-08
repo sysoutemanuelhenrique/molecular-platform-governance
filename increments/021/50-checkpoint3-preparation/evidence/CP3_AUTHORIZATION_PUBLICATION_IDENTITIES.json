@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "note": "This manifest excludes itself; THIS_AUTHORIZATION_PUBLICATION is the exact new authorization commit supplied in manual handoff.",
+  "files": [
+    {
+      "path": "STATUS.md",
+      "repository": "governance",
+      "commit": "THIS_AUTHORIZATION_PUBLICATION",
+      "lines_lf": 29,
+      "size_bytes": 2059,
+      "sha256": "60ede750c28f26256cdaf84ef21c3d0937f8cb6a5ddbf34c18bdd90e96c6138e",
+      "git_blob_sha": "32c37a9cec955a1016baba4a468e704e5dcde107"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/OWNER_CHECKPOINT3_IMPLEMENTATION_AUTHORIZATION.md",
+      "repository": "governance",
+      "commit": "THIS_AUTHORIZATION_PUBLICATION",
+      "lines_lf": 52,
+      "size_bytes": 4721,
+      "sha256": "cfd6e21511c61803d310c166b23fe038ae325ae6d1cdae8dfd254e47bbf9d283",
+      "git_blob_sha": "4a3ee686bb36bfd72c1798f43be5f47ee2fdb736"
+    },
+    {
+      "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_AUTHORIZATION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "commit": "THIS_AUTHORIZATION_PUBLICATION",
+      "lines_lf": 139,
+      "size_bytes": 5792,
+      "sha256": "a3234803c32b458aef47df8c487c7598051d5a5aaec1e7947c84abd4bd66c1c6",
+      "git_blob_sha": "b011cc19df81ca9fba5f22c3af7eb5e2469a791c"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT3-IMPLEMENTATION.json",
+      "repository": "governance",
+      "commit": "THIS_AUTHORIZATION_PUBLICATION",
+      "lines_lf": 265,
+      "size_bytes": 13164,
+      "sha256": "ef3f1dc48503d8b7485f2870afed0318c020f83a756302089292ee57370f6502",
+      "git_blob_sha": "f47f9ffc793fd8189a0c528411b1245e37a1ca3c"
+    }
+  ]
+}
