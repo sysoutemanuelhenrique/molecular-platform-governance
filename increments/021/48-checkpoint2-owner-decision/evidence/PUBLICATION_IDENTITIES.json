@@ -1,0 +1,59 @@
+{
+  "note": "Manifest excludes itself; final publication ref/parent/path/blob verification performed separately",
+  "files": [
+    {
+      "path": "STATUS.md",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 34,
+      "size_bytes": 2444,
+      "sha256": "48fe4f89381ca68126165e026516520edf6dddf9ad47516bce8f48170759d621",
+      "git_blob_sha": "26e1078f32d2a6643e11e7b0a5e796e6a8458dbd"
+    },
+    {
+      "path": "increments/021/48-checkpoint2-owner-decision/CODEX_INCREMENT_021_CHECKPOINT2_CLOSURE_RECEIPT_AND_OWNER_DECISION.md",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 65,
+      "size_bytes": 6404,
+      "sha256": "810a3dfe733f39686c90d78609e9882abb19c1cac5601e8c0a7b2fb61e2388d2",
+      "git_blob_sha": "98cd6f63037be45e3f6da83000a87ec0482af6b6"
+    },
+    {
+      "path": "increments/021/48-checkpoint2-owner-decision/evidence/ARCHITECT_OWNER_GATE_VERIFICATION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 124,
+      "size_bytes": 4629,
+      "sha256": "8bb781b1c87d218d6c7024951230fed35c68b545fe24c218c9045234ab4b1ed6",
+      "git_blob_sha": "c03ca3f0a8544e39eb6059b69f2466bf5a752440"
+    },
+    {
+      "path": "increments/021/48-checkpoint2-owner-decision/evidence/OWNER_DECISION_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 203,
+      "size_bytes": 9104,
+      "sha256": "a54a7aab538cd07a80ac5da6d767d57bb9731c506610dbd9e4b1186009a66a05",
+      "git_blob_sha": "f4c95d0d6911cdf8790b76c275e4db19d563c2fb"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT2-CONSOLIDATED-FOCAL-REVIEW.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 390,
+      "size_bytes": 22666,
+      "sha256": "c05aed947f1cef30a3116c4e1869ccccf7bf99ebfac3f7f32e74911814c59a58",
+      "git_blob_sha": "d6152cb9337bd364f4b16a3b7cc57c8eb4714609"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT2-OWNER-DECISION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 166,
+      "size_bytes": 8571,
+      "sha256": "041f0b41b81d854b6f485a6f4bd51c0a38020f27216a273cd876370f8b402fcc",
+      "git_blob_sha": "38325f3be3b15e9ae22483eb79339811fc53cb6c"
+    }
+  ]
+}

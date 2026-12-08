@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "task_id": "021-CHECKPOINT2-OWNER-DECISION",
+  "status": "AWAITING_EXPLICIT_OWNER_DECISION",
+  "assigned_role": "emanuel-owner",
+  "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
+  "coordination_branch": "docs/020-a-candidate1-review-20261020",
+  "coordination_head_before_architect_publication": "0c640eba1eeae5920d29ec96ed2f5901d2cebfb7",
+  "decision_snapshot": "Exact new publication SHA verified by architect and supplied to owner; this task does not record owner consent.",
+  "code_repository": "sysoutemanuelhenrique/molecular-platform",
+  "code_branch": "feature/increment-021-receptor-materialization",
+  "code_commit_for_decision": "856bcc5ac377f619febf7fc58643b50506303ef1",
+  "expected_code_main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+  "expected_governance_main": "a47183dfec8213c765ed43ae482c8c227760a3d5",
+  "independent_review_branch": "claude/021-cp2-consolidated-focal-review-20261208",
+  "independent_review_commit": "379e0230cfe087b46e7934bf14ea0f2b4bdd3b6b",
+  "independent_review_report": {
+    "path": "increments/021/47-checkpoint2-consolidated-focal-review/CLAUDE_INCREMENT_021_CHECKPOINT2_CONSOLIDATED_FOCAL_REVIEW.md",
+    "repository": "governance",
+    "commit": "379e0230cfe087b46e7934bf14ea0f2b4bdd3b6b",
+    "size_bytes": 14892,
+    "lines_lf": 198,
+    "sha256": "e95fb528b895e8ab3b59a2742a953d31441bf3c58bdee4945d5340bb41f13824",
+    "git_blob_sha": "4cb5d4e5d9225fa53da0f25e49e00ae8d07e031c"
+  },
+  "independent_verdict": "APPROVE WITH NOTES",
+  "independent_closures": {
+    "FR-01": "CLOSED",
+    "FR-02": "CLOSED",
+    "FR-03": "CLOSED",
+    "FR-04": "CLOSED",
+    "FR-05": "CLOSED",
+    "FR-06": "CLOSED",
+    "R-EMPTY": "CLOSED"
+  },
+  "independent_scenarios": {
+    "COVERED": 79,
+    "PARTIAL": 0,
+    "GAP": 0
+  },
+  "architect_receipt_and_recommendation": {
+    "path": "increments/021/48-checkpoint2-owner-decision/CODEX_INCREMENT_021_CHECKPOINT2_CLOSURE_RECEIPT_AND_OWNER_DECISION.md",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 65,
+    "size_bytes": 6404,
+    "sha256": "810a3dfe733f39686c90d78609e9882abb19c1cac5601e8c0a7b2fb61e2388d2",
+    "git_blob_sha": "98cd6f63037be45e3f6da83000a87ec0482af6b6"
+  },
+  "architect_verification": {
+    "path": "increments/021/48-checkpoint2-owner-decision/evidence/ARCHITECT_OWNER_GATE_VERIFICATION.json",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 124,
+    "size_bytes": 4629,
+    "sha256": "8bb781b1c87d218d6c7024951230fed35c68b545fe24c218c9045234ab4b1ed6",
+    "git_blob_sha": "c03ca3f0a8544e39eb6059b69f2466bf5a752440"
+  },
+  "input_manifest": {
+    "path": "increments/021/48-checkpoint2-owner-decision/evidence/OWNER_DECISION_INPUT_IDENTITIES.json",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 203,
+    "size_bytes": 9104,
+    "sha256": "a54a7aab538cd07a80ac5da6d767d57bb9731c506610dbd9e4b1186009a66a05",
+    "git_blob_sha": "f4c95d0d6911cdf8790b76c275e4db19d563c2fb"
+  },
+  "notes_to_preserve": [
+    {
+      "id": "NOTE-1",
+      "status": "PRESERVED",
+      "text": "Preservar whitespace e bytes dos arquivos científicos depositados/derivados; não normalizar RAW para limpar diff."
+    },
+    {
+      "id": "NOTE-2",
+      "status": "PRESERVED",
+      "text": "Manter identificação de originais, derivados e inventários/versionamento; não confundir cobertura de catálogo com suporte científico geral."
+    },
+    {
+      "id": "NOTE-3",
+      "status": "CARRY_CP3",
+      "text": "Precedência do preflight/conexões/catálogo e apresentação de source_entry_id original permanecem para o gate CP3; não implementar agora."
+    },
+    {
+      "id": "NOTE-4",
+      "status": "PRESERVED",
+      "text": "Manter perfil conservador de simetria, incluindo operador2; sem equivalência geométrica ampliada."
+    },
+    {
+      "id": "CONSOLIDATED-NOTE-1",
+      "status": "NON_BLOCKING_LIMITATION",
+      "text": "Revisão independente Linux/Gemmi nativo, sem Windows/NTFS e sem RDKit. Suíte não verde fora da plataforma:67falhas ambientais; Windows anterior histórico. Aprovar CP2 não dispensa gates Windows existentes."
+    },
+    {
+      "id": "CONSOLIDATED-NOTE-2",
+      "status": "NON_BLOCKING_SUGGESTION",
+      "text": "Contagem de chamadas no teste permanente de interrupções continua sugestão; sonda independente confirmou uma chamada e mesma instância. Não converter em nova correção obrigatória."
+    },
+    {
+      "id": "CONSOLIDATED-NOTE-3",
+      "status": "PRESERVED_QUALIFICATIONS",
+      "text": "O-1 sem validador global de duplicatas fora de endpoints; N-B registra anotações residuais do recorte NCS sem reescrever CIF. Carry original entry/preflight para CP3."
+    }
+  ],
+  "pending_owner_choice": "Approve or decline CP2 at exact856bcc5 with preserved notes. Preparing CP3 task is a separate optional permission in suggested message; implementation CP3/CP4, PR/merge/main are not authorized.",
+  "suggested_owner_statement_not_received": "Aprovo o Checkpoint 2 do Incremento 021 no commit 856bcc5ac377f619febf7fc58643b50506303ef1, com as NOTES preservadas. Pode preparar a tarefa do Checkpoint 3. Esta decisão não autoriza implementação do CP3, PR, merge ou alteração de main.",
+  "allowed_architect_followup_after_real_owner_message": [
+    "Confirm current remote refs/snapshots before recording decision; reconcile unexpected advance",
+    "Record exact actual owner message and approvedcommit in new acceptance document, preserving historical reports",
+    "Update STATUS/central task after explicit decision only",
+    "Prepare concrete CP3task/brief only if owner grants preparation; no implementation without its own laterauthorization"
+  ],
+  "approval_authenticity_rule": "No independentreviewverdict, file edit, agent commit/accountidentity, forward of report, or task flag substitutes owner directmessage. Current message transmitting review explicitly says CP2notapproved; it is not consent.",
+  "readiness_basis": "Seven residual review items independently closed at immutable856bcc5; earlier8closures and4NOTES preserved; no blocking residual. Owncurrentwork is receipt/identityvalidation, not new nativeexecution.",
+  "windows_gate_rule": "Linux-only current review remains declared limitation; owner CP2decision cannot silently waive existingWindows/NTFS gates. Do not demand unrelated newtesting or call environment failures a green suite.",
+  "frozen_specification": {
+    "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+    "lines": 377,
+    "size_bytes": 64746,
+    "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8"
+  },
+  "normative_annexes": [
+    {
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "lines": 106,
+      "size_bytes": 16601,
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "lines": 2045,
+      "size_bytes": 50480,
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "lines": 174,
+      "size_bytes": 23307,
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "lines": 173,
+      "size_bytes": 6937,
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb"
+    }
+  ],
+  "normative_package_key": "d1726d1ae0ae5929e6f8a97f9bb0916e3e205af6d841246b7fba58972570f69b",
+  "specification_freeze_commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+  "ready_for_owner_cp2_decision": true,
+  "owner_approval_received": false,
+  "checkpoint2_approved": false,
+  "cp3_task_preparation_permission_received": false,
+  "cp3_implementation_authorized": false,
+  "cp4_implementation_authorized": false,
+  "code_changes_authorized_by_this_task": false,
+  "final_specification_frozen": true,
+  "increment020a": "STAND-BY",
+  "automated_dispatch": false,
+  "restrictions": [
+    "No code/test/fixture/frozencontract/main changes",
+    "No CP3/CP4implementation,PR,merge,tag,release,formalGitHubapproval/comment orconfigchange",
+    "No inferred human approval from architect/reviewer/commit",
+    "Preserve historical docs,protectedlocalitems and020Astandby; no automaticagentdispatch"
+  ]
+}
