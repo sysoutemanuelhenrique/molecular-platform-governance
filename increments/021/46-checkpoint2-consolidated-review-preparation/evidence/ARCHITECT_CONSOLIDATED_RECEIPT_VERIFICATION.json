@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-08 America/Sao_Paulo",
+  "role": "codex-architect; receipt and focal preparation, not independent closure",
+  "refs": {
+    "coord": "c9a693790c136eab227f9551e3d9e50e262aa788",
+    "code": "856bcc5ac377f619febf7fc58643b50506303ef1",
+    "report": "a4dd9e55c97dc26f30e96b00a75c119a21c62517",
+    "previous_report": "8a689a58145eebf4834408d834a4e64df2d28696",
+    "review": "2be191ef39460ec860cf35ef878e05ed7b7d6e66",
+    "main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+    "govmain": "a47183dfec8213c765ed43ae482c8c227760a3d5"
+  },
+  "code_parent": "3390550c2c8c3b7b9d7921f9e4acc47266ffefb7",
+  "report_parent": "c9a693790c136eab227f9551e3d9e50e262aa788",
+  "code_fixture_blobs_verified": 23,
+  "delivery_blobs_verified": 13,
+  "output_manifest_declared_files_excluding_itself": 12,
+  "unchanged_other_sources_and_fixtures": 21,
+  "cumulative_scope": [
+    {
+      "path": "src/molecular/receptor_materialization.py",
+      "status": "added"
+    },
+    {
+      "path": "src/molecular/receptor_parsing.py",
+      "status": "modified"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/1pfe/1PFE.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/1pfe/1PFE_trimmed.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/1pfe/PROVENANCE.json",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/3dg1/3DG1.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/3dg1/3DG1_trimmed.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/3dg1/PROVENANCE.json",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/5i55/5I55.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/5i55/5I55_trimmed.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/5i55/PROVENANCE.json",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/em_7dwu/7DWU.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/em_7dwu/7DWU_trimmed.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/em_7dwu/PROVENANCE.json",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/ncs_1a2p/1A2P.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/ncs_1a2p/1A2P_ncs_isolated.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/ncs_1a2p/1A2P_trimmed.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/ncs_1a2p/PROVENANCE.json",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/nmr_2jof/2JOF.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/nmr_2jof/2JOF_trimmed.cif",
+      "status": "added"
+    },
+    {
+      "path": "tests/fixtures/receptor_materialization/nmr_2jof/PROVENANCE.json",
+      "status": "added"
+    },
+    {
+      "path": "tests/test_receptor_materialization.py",
+      "status": "added"
+    },
+    {
+      "path": "tests/test_receptor_parsing.py",
+      "status": "modified"
+    }
+  ],
+  "closure_delta_scope": [
+    {
+      "path": "src/molecular/receptor_materialization.py",
+      "status": "modified"
+    },
+    {
+      "path": "src/molecular/receptor_parsing.py",
+      "status": "modified"
+    },
+    {
+      "path": "tests/test_receptor_materialization.py",
+      "status": "modified"
+    },
+    {
+      "path": "tests/test_receptor_parsing.py",
+      "status": "modified"
+    }
+  ],
+  "immediate_delta_paths": [
+    "src/molecular/receptor_parsing.py",
+    "tests/test_receptor_parsing.py"
+  ],
+  "test_ast": {
+    "old_functions": 105,
+    "new_functions": 108,
+    "added": [
+      "test_rempty_nonempty_native_ids_still_accepted",
+      "test_rempty_quoted_empty_native_id_is_typed_invalid_cif_plan",
+      "test_rempty_translation_is_validation_error_only"
+    ],
+    "removed": [],
+    "modified": []
+  },
+  "new_items_in_supplied_node_file": 10,
+  "new_item_groups": {
+    "invalid_quoted_empty_ids": 4,
+    "valid_controls": 3,
+    "narrowness_KI_SystemExit_RuntimeError": 3
+  },
+  "own_execution": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "pydantic": "2.13.4",
+    "native_gemmi": false,
+    "pytest": false,
+    "rdkit": false,
+    "import_and_exact_constructor_scope_checks_normal_and_optimized": true,
+    "added_modified_source_whitespace_scan": "clean",
+    "git_diff_check_executed": false
+  },
+  "supplied_linux_results_not_own_execution": {
+    "python": "3.13.18",
+    "gemmi": "0.7.5 native wheel",
+    "rdkit": "2026.03.6",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "collected": 1805,
+    "focus_passed": 355,
+    "regression020_passed": 121,
+    "passed": 1710,
+    "failed": 91,
+    "skipped": 4,
+    "parent_3390550": {
+      "collected": 1795,
+      "passed": 1700,
+      "failed": 91,
+      "skipped": 4
+    },
+    "common_outcomes_declared_unchanged": 1795,
+    "new_tests_on_parent": {
+      "failed": 4,
+      "passed": 6
+    },
+    "windows_executed": false
+  },
+  "own_log_inspection": {
+    "both_logs_byte_identity_verified": true,
+    "failure_node_sets_equal": true,
+    "failure_node_count_each": 91,
+    "failure_set_classification_reported": {
+      "test_atomic": 65,
+      "test_promotion_service": 25,
+      "test_cli": 1
+    },
+    "common_all_outcomes_comparison_source": "supplied JUnit comparison summary, raw JUnit not independently rerun by architect",
+    "logs_paths_normalized_by_author": true
+  },
+  "provenance_note": "after-patch reproducer JSON code_head=3390550 labels a patched working-tree run before commit, explicitly disclosed in report. Independent reviewer must test immutable856bcc5 directly; do not relabel historical JSON or treat disclosed working-tree HEAD as a new discrepancy.",
+  "previous_independent_dispositions_preserved": {
+    "closed": [
+      "MAJOR-1",
+      "MAJOR-3",
+      "MAJOR-4",
+      "MAJOR-6",
+      "MINOR-1",
+      "MINOR-2",
+      "MINOR-3",
+      "MINOR-6"
+    ],
+    "partial_pending_closure": [
+      "MAJOR-2",
+      "MAJOR-5",
+      "MAJOR-7",
+      "MINOR-4",
+      "MINOR-5"
+    ],
+    "notes_preserved": [
+      "NOTE-1",
+      "NOTE-2",
+      "NOTE-3",
+      "NOTE-4"
+    ],
+    "additional_pending": "N-A, R-EMPTY; previous 78COVERED/1PARTIAL/0GAP remains independent baseline"
+  },
+  "ready_for_consolidated_independent_review": true,
+  "checkpoint2_approved": false,
+  "owner_cp2_decision_ready": false,
+  "cp3_authorized": false,
+  "final_specification_frozen": true,
+  "increment020a": "STAND-BY",
+  "code_modified_by_architect": false
+}
