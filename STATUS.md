@@ -1,29 +1,29 @@
-# Coordenação — Incremento 021: CP3 autorizado; encaminhamento manual
+# Coordenação — Incremento 021: CP3 recebido; validação Windows pendente
 
-Atualizado em 08/12/2026 por Codex arquiteto. O responsável autorizou implementação, testes, commit/push e relatório do CP3, incluindo a ponte aditiva de auditoria. Não significa execução iniciada nem checkpoint aprovado.
+Recebimento por Codex arquiteto. Código publicado e evidênciasLinux conferidas em identidade/escopo; nenhuma aprovação do CP3 decorre deste recebimento.
 
 | Campo | Estado |
 |---|---|
-| Governance de entrada | `docs/020-a-candidate1-review-20261020` @ `091afe3396151e153a47d3a4d661b2bc02c639b4` |
-| Tarefa ativa | `tasks/021-CHECKPOINT3-IMPLEMENTATION.json` — AUTHORIZED_AWAITING_MANUAL_HANDOFF |
-| Autorização literal | `increments/021/50-checkpoint3-preparation/OWNER_CHECKPOINT3_IMPLEMENTATION_AUTHORIZATION.md` |
-| Partida do código | `feature/increment-021-receptor-materialization` @ `856bcc5ac377f619febf7fc58643b50506303ef1` |
-| Escopo | Seis arquivos CP3 novos + ponte estrita no adapter/teste; fixtures novas no root021 |
-| Brief/matriz | Preservados em `091afe3396151e153a47d3a4d661b2bc02c639b4`; T021-091–120 e163, 31cenários |
-| Próximo ator | Claude implementador, em sessão separada do revisor; comando manual com SHA desta publicação |
-| Relatório esperado | `increments/021/51-checkpoint3-implementation/CLAUDE_INCREMENT_021_CHECKPOINT3_IMPLEMENTATION_REPORT.md` |
-| Branch de relatório | `claude/021-cp3-implementation-20261208`, própria a partir do despacho autorizado |
-| Windows11/NTFS | Gate CP3 obrigatório; ainda não comprovado nesta etapa |
-| CP1/CP2 | Aprovados, com NOTES e fechamentos preservados |
-| CP3 aprovado /CP4 autorizado | Não /Não |
-| Main código /governance | `08b797e0985e123ffd4d7ca7e5a5e8f040e63851` / `a47183dfec8213c765ed43ae482c8c227760a3d5`, inalteradas |
+| Coordenação de entrada | `docs/020-a-candidate1-review-20261020` @ `defb182c46fe2757e6ae63a3c3d19e358a76d61f` |
+| Código CP3 /parent | `382bde46f0465f8b3593387048ce870bf242bb8d` /`856bcc5ac377f619febf7fc58643b50506303ef1` |
+| Relatório implementador | `claude/021-cp3-implementation-20261208` @ `de340b74dbdc0c4e5ae13069c9f4484ef09d3422` |
+| Recebimento | `increments/021/52-checkpoint3-receipt/CODEX_INCREMENT_021_CHECKPOINT3_RECEIPT_AND_WINDOWS_HANDOFF.md` |
+| Tarefa ativa | `tasks/021-CHECKPOINT3-WINDOWS-VALIDATION.json` — AUTHORIZED_UNDER_CP3_TEST_PERMISSION_WINDOWS_ENVIRONMENT_REQUIRED |
+| Próximo ator | Claude na máquinaWindows11/NTFS, só testes/sonda e relatório; código read-only |
+| Escopo verificado | 10arquivos;19fixturesCP2preservadas;12saídas do relatório identificadas |
+| Linux fornecido | 1911passed/91failed/8skipped;2010coletados; listas91falhas byte-idênticas à base |
+| Próprio do arquiteto | Identidades/AST/sonda pura; sempytest/Gemminativo/Windows |
+| Seção6 | Q-SUMMARY e escapesdeerros para revisão; st_ino pendenteWindows; demais disposições no recebimento |
+| Precisão documental | DOC-01:53funções service observadas,55declaradas; errata nova, sem editar histórico |
+| CP1/CP2 /CP3 aprovado /CP4 | AprovadoscomNOTES /Não /Nãoautorizado |
+| Main código /governance | `08b797e0985e123ffd4d7ca7e5a5e8f040e63851` /`a47183dfec8213c765ed43ae482c8c227760a3d5`, inalteradas |
 | Contrato /020-A /relay | Congelado/preservado /STAND-BY /não configurado |
 
-CHECKPOINT3 OWNER IMPLEMENTATION AUTHORIZATION RECEIVED: YES
-CHECKPOINT3 IMPLEMENTATION AUTHORIZED: YES
-RESTRICTED AUDIT BRIDGE AUTHORIZED: YES
+CP3 IMPLEMENTATION RECEIVED: YES
+CP3 WINDOWS VALIDATION AUTHORIZED UNDER EXISTING TEST PERMISSION: YES
+CP3 WINDOWS QUALIFICATION COMPLETE: NO
+READY FOR OWNER CP3 APPROVAL: NO
 CHECKPOINT3 APPROVED: NO
 CHECKPOINT4 IMPLEMENTATION AUTHORIZED: NO
-FINAL SPECIFICATION FROZEN: YES
 CODE REPOSITORY MODIFIED BY ARCHITECT: NO
 AUTOMATED DISPATCH: NO

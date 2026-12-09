@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "task_id": "021-CHECKPOINT3-WINDOWS-VALIDATION",
+  "status": "AUTHORIZED_UNDER_CP3_TEST_PERMISSION_WINDOWS_ENVIRONMENT_REQUIRED",
+  "assigned_role": "claude-local-windows-validator-may-be-implementer-not-independent-reviewer",
+  "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
+  "coordination_branch": "docs/020-a-candidate1-review-20261020",
+  "coordination_input_commit": "defb182c46fe2757e6ae63a3c3d19e358a76d61f",
+  "execution_snapshot": "Exact new architect publication SHA supplied in manual handoff; confirm coordination remote equals it before tests/report publication",
+  "authority": "Existing direct owner CP3 authorization atdefb182c46fe2757e6ae63a3c3d19e358a76d61f covers tests and own governance report. This task requests no new code changes and grants no CP4/PR/merge/main changes.",
+  "owner_authorization": {
+    "path": "increments/021/50-checkpoint3-preparation/OWNER_CHECKPOINT3_IMPLEMENTATION_AUTHORIZATION.md",
+    "repository": "governance",
+    "commit": "THIS_AUTHORIZATION_PUBLICATION",
+    "lines_lf": 52,
+    "size_bytes": 4721,
+    "sha256": "cfd6e21511c61803d310c166b23fe038ae325ae6d1cdae8dfd254e47bbf9d283",
+    "git_blob_sha": "4a3ee686bb36bfd72c1798f43be5f47ee2fdb736"
+  },
+  "code_repository": "sysoutemanuelhenrique/molecular-platform",
+  "code_branch": "feature/increment-021-receptor-materialization",
+  "code_commit": "382bde46f0465f8b3593387048ce870bf242bb8d",
+  "code_parent": "856bcc5ac377f619febf7fc58643b50506303ef1",
+  "implementation_report_branch": "claude/021-cp3-implementation-20261208",
+  "implementation_report_commit": "de340b74dbdc0c4e5ae13069c9f4484ef09d3422",
+  "expected_code_main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+  "expected_governance_main": "a47183dfec8213c765ed43ae482c8c227760a3d5",
+  "architect_receipt": {
+    "path": "increments/021/52-checkpoint3-receipt/CODEX_INCREMENT_021_CHECKPOINT3_RECEIPT_AND_WINDOWS_HANDOFF.md",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 60,
+    "size_bytes": 9259,
+    "sha256": "7acfaf11aae7560d5d31711f385ececb7ff97bef90bc2504d76bf2bd41fc2a56",
+    "git_blob_sha": "37e7526988452fcdecf223599f24c8a22704f016"
+  },
+  "input_manifest": {
+    "path": "increments/021/52-checkpoint3-receipt/evidence/CP3_RECEIPT_INPUT_IDENTITIES.json",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 284,
+    "size_bytes": 12036,
+    "sha256": "a55673f9481ea5556f75c7de3fea67bce45d6ca57679e4f5e9cd0ae72adc72d6",
+    "git_blob_sha": "92b436766155b396c4805d4b2e4e401a28cf7c00"
+  },
+  "receipt_verification": {
+    "path": "increments/021/52-checkpoint3-receipt/evidence/ARCHITECT_CP3_RECEIPT_VERIFICATION.json",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 95,
+    "size_bytes": 2905,
+    "sha256": "e6e5ec6b50ad467871a231151d83c23ea168b1fbe057341678ab2fcade8cfc5d",
+    "git_blob_sha": "36c8ee7725f0149e041c216a8eb1557f89f77272"
+  },
+  "pure_probe": {
+    "path": "increments/021/52-checkpoint3-receipt/evidence/ARCHITECT_PURE_RECEIPT_PROBE.json",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 30,
+    "size_bytes": 909,
+    "sha256": "6a7b903ec46c6baffa4fa0aebae28c02ff0bc6fe6d1c965e4f431de22da6497a",
+    "git_blob_sha": "e86451680b083de207a0ee5c4eb3b6637425f391"
+  },
+  "frozen_specification": {
+    "path": "increments/021/15-final-specification/INCREMENT_021_FINAL_SPECIFICATION.md",
+    "lines": 377,
+    "size_bytes": 64746,
+    "sha256": "5de705d609eaf158b0b29a99a0d02e24be4ed0b19d8e127c7e8d70c93aca1bd8"
+  },
+  "normative_annexes": [
+    {
+      "path": "increments/021/15-final-specification/evidence/SCHEMAS_021.md",
+      "lines": 106,
+      "size_bytes": 16601,
+      "sha256": "649b43346278c7bee2da0671bad658702c09a0e65184d9c1d661e3ec4d0120b1"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/CATALOG_021.json",
+      "lines": 2045,
+      "size_bytes": 50480,
+      "sha256": "8561039fd15137811b60316336dff04539df3732710dca6ec4009f23150d6d03"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/SCENARIOS_021.csv",
+      "lines": 174,
+      "size_bytes": 23307,
+      "sha256": "ca5c88302c5a3b1bdaa4180ff511dc36177b2cdd0c74b6a67413d13c55f9b75b"
+    },
+    {
+      "path": "increments/021/15-final-specification/evidence/IDENTITY_BASIS_CASES.json",
+      "lines": 173,
+      "size_bytes": 6937,
+      "sha256": "1463699223f03ed86d56e100f28f9deea51fc4d44fac8ba2aa576f51c3c5fbeb"
+    }
+  ],
+  "specification_freeze_commit": "b0e60f6528f6fcb828aa6dd5577824e08c7c9fac",
+  "normative_package_key": "d1726d1ae0ae5929e6f8a97f9bb0916e3e205af6d841246b7fba58972570f69b",
+  "implementation_brief": {
+    "path": "increments/021/50-checkpoint3-preparation/CHECKPOINT3_IMPLEMENTATION_BRIEF.md",
+    "repository": "governance",
+    "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+    "lines_lf": 122,
+    "size_bytes": 18336,
+    "sha256": "76568431a2947ef579e1517c07eded685a54556b3d421ffbdc043e85ab09e59e",
+    "git_blob_sha": "d1900dfb74c52ecc9ad0e5dbf6aaf7bd28448672"
+  },
+  "scope_matrix": {
+    "path": "increments/021/50-checkpoint3-preparation/evidence/CP3_SCENARIO_SCOPE.csv",
+    "repository": "governance",
+    "commit": "091afe3396151e153a47d3a4d661b2bc02c639b4",
+    "lines_lf": 32,
+    "size_bytes": 4118,
+    "sha256": "71bbc6b2781b92833c42de74d4337bb829077dc4c53635627532d8e3b55d6306",
+    "git_blob_sha": "1d24fa5a9a3e76c23ec1bf820b93aaa155dc4b65"
+  },
+  "preflight": [
+    "Verify remote refs and input hashes; stop on drift",
+    "Inspect local path/branch/HEAD/status/diff; preserve all local/untracked items",
+    "Validate immutable382bde4 in an isolated external disposable clone/copy, not a stale main checkout; never discard changes to reach it",
+    "Real Windows11 x64, fixed local NTFS for experiment/temp paths; exact Gemmi0.7.5, observed Python/Pydantic/pytest/application/RDKit distribution versions",
+    "Use existing isolated interpreter/dependencies or report prerequisite missing; no global installs/configchanges",
+    "Do not suppress failures or monkeypatch host/identity APIs to make qualification pass"
+  ],
+  "code_access": "READ_ONLY; no edits to source/tests/fixtures/pyproject; use external temp roots for pytest cache, bytecode and experiments",
+  "code_changes_authorized": false,
+  "code_commit_push_authorized": false,
+  "test_execution_authorized": true,
+  "report_publication_authorized": true,
+  "mandatory_windows_nodes": [
+    "tests/test_receptor_materialization_storage.py::test_t021_098_real_windows11_ntfs_detected",
+    "tests/test_receptor_materialization_storage.py::test_t021_116_windows_casefold_lookup_refused",
+    "tests/test_receptor_materialization_service.py::test_t021_091_windows_capture_handle_denies_cooperative_write_and_rename",
+    "tests/test_receptor_materialization_service.py::test_t021_097_windows_junction_ancestor_refused",
+    "tests/test_receptor_materialization_service.py::test_t021_101_two_real_processes_same_key_one_publishes_other_busy",
+    "tests/test_receptor_materialization_service.py::test_t021_102_two_real_processes_different_keys_independent_work",
+    "tests/test_receptor_materialization_service.py::test_t021_114_process_killed_before_commit_leaves_diagnosable_orphans",
+    "tests/test_receptor_materialization_service.py::test_t021_100_reader_during_publication_sees_only_final_bundle",
+    "tests/test_receptor_materialization_storage.py::test_t021_115_no_replace_rename_primitive_refuses_existing_directory"
+  ],
+  "required_commands": [
+    "python -B -m pytest tests/test_receptor_materialization_storage.py tests/test_receptor_materialization_registry.py tests/test_receptor_materialization_service.py -q -rs",
+    "python -B -m pytest tests/test_receptor_materialization.py tests/test_receptor_parsing.py tests/test_receptor_materialization_storage.py tests/test_receptor_materialization_registry.py tests/test_receptor_materialization_service.py -q -rs",
+    "python -B -m pytest tests/test_receptor_inspection.py tests/test_receptor_selection.py tests/test_receptor_resolution.py tests/test_receptor_registry.py tests/test_receptor_service.py -q -rs",
+    "python -B -m pytest -q -rs",
+    "git diff --check 856bcc5ac377f619febf7fc58643b50506303ef1..382bde46f0465f8b3593387048ce870bf242bb8d"
+  ],
+  "execution_details": [
+    "Run mandatory exact node IDs and report parametrized outcomes; four formerly skipped Windows tests must actually execute",
+    "Execute all31normativeCP3 scenarios via existing tests; trace assertions/native platform evidence, not names alone",
+    "T021-101/102/114 use real child processes; Windows child must not inject POSIX_LOGIC_HARNESS; include exit codes and observations of publication/ownership",
+    "T021-115 uses real MoveFileExW/no-replace onNTFS; preserve existing destinations",
+    "Real share-mode write/delete denial while capture handle open; reparse/junction test availability and privilege declared",
+    "st_ino probe on controlled temp file: real production _open_for_capture→open_osfhandle, os.fstat(fd),os.lstat; record st_dev,st_ino,mode/attributes,reparse/kind and same_object result before/after, plus actual capture_file roundtrip; no fallback or equality patch",
+    "Repeat identity comparison on newly exclusive work/reservation files and renamed directories sufficient to examine reconciliation; do not claim power-lossdurability",
+    "Run focus,cumulative,020regression,full suite; report collection counts, passed/failed/skipped, exact failure/skip node IDs, optional dependency state; Linux counts are not expected Windows counts",
+    "If failures occur, preserve traceback in appropriate redacted test evidence, report gate failure and stop corrections; no edits/reset/clean or silent retries",
+    "Post-tests local tracked diff and protectedpaths unchanged; git diff--check report actual immutable range and preserve scientific fixture bytes"
+  ],
+  "report_output_path": "increments/021/53-checkpoint3-windows-validation/CLAUDE_INCREMENT_021_CHECKPOINT3_WINDOWS_VALIDATION.md",
+  "evidence_output_prefix": "increments/021/53-checkpoint3-windows-validation/evidence/claude-",
+  "report_branch": "claude/021-cp3-windows-validation-20261209, new own branch from exact dispatched architect publication; if exists stop without overwrite",
+  "report_requirements": [
+    "Exact task/authorization/code/report/parentSHAs and Windows/NTFS facts",
+    "Actual commands and genuine logs; raw outcomes with failures/skipIDs, no fabricated expected counts",
+    "31scenario matrix with observedWindows outcomes and limits",
+    "st_ino/fstat/lstat comparison and native capture result; list unverified guarantees",
+    "Add separate factual errata: service test function count53 vs55in historic JSON; do not edit historic report; total205items remains supplied until own collection",
+    "Record section6 observations without changing schema/semantics; Q-SUMMARY and6.4 require independent review",
+    "SHA256/bytes/LF and GitblobSHA of each output; manifest excludes itself",
+    "Own reportcommit/push verified onremote; no codecommit/mainchange",
+    "Do not approveCP3 or startCP4/reviewer automatically"
+  ],
+  "notes_to_preserve": [
+    {
+      "id": "NOTE-1",
+      "status": "PRESERVED",
+      "text": "Preservar whitespace e bytes dos arquivos científicos depositados/derivados; não normalizar RAW para limpar diff."
+    },
+    {
+      "id": "NOTE-2",
+      "status": "PRESERVED",
+      "text": "Manter identificação de originais, derivados e inventários/versionamento; não confundir cobertura de catálogo com suporte científico geral."
+    },
+    {
+      "id": "NOTE-3",
+      "status": "CARRY_CP3",
+      "text": "Precedência do preflight/conexões/catálogo e apresentação de source_entry_id original permanecem para o gate CP3; não implementar agora."
+    },
+    {
+      "id": "NOTE-4",
+      "status": "PRESERVED",
+      "text": "Manter perfil conservador de simetria, incluindo operador2; sem equivalência geométrica ampliada."
+    },
+    {
+      "id": "CONSOLIDATED-NOTE-1",
+      "status": "NON_BLOCKING_LIMITATION",
+      "text": "Revisão independente Linux/Gemmi nativo, sem Windows/NTFS e sem RDKit. Suíte não verde fora da plataforma:67falhas ambientais; Windows anterior histórico. Aprovar CP2 não dispensa gates Windows existentes."
+    },
+    {
+      "id": "CONSOLIDATED-NOTE-2",
+      "status": "NON_BLOCKING_SUGGESTION",
+      "text": "Contagem de chamadas no teste permanente de interrupções continua sugestão; sonda independente confirmou uma chamada e mesma instância. Não converter em nova correção obrigatória."
+    },
+    {
+      "id": "CONSOLIDATED-NOTE-3",
+      "status": "PRESERVED_QUALIFICATIONS",
+      "text": "O-1 sem validador global de duplicatas fora de endpoints; N-B registra anotações residuais do recorte NCS sem reescrever CIF. Carry original entry/preflight para CP3."
+    }
+  ],
+  "next_gate": "Architect receives actual Windows evidence; prepares independent CP3 review including section6 and DOC-01. If Windows absent/fails, gate stays pending and no approval/automatic correction.",
+  "checkpoint3_approved": false,
+  "windows_gate_satisfied": false,
+  "checkpoint4_implementation_authorized": false,
+  "final_specification_frozen": true,
+  "increment020a": "STAND-BY",
+  "automated_dispatch": false
+}

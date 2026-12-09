@@ -1,0 +1,77 @@
+{
+  "files": [
+    {
+      "path": "STATUS.md",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 29,
+      "size_bytes": 2084,
+      "sha256": "2768d081e60f196159660c94e14e4e88d02ff176a46f9e4be113a0ee51ade28f",
+      "git_blob_sha": "cf988bd78d54f8fb8fe6578d1b499d1b8af504b5"
+    },
+    {
+      "path": "increments/021/52-checkpoint3-receipt/CODEX_INCREMENT_021_CHECKPOINT3_RECEIPT_AND_WINDOWS_HANDOFF.md",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 60,
+      "size_bytes": 9259,
+      "sha256": "7acfaf11aae7560d5d31711f385ececb7ff97bef90bc2504d76bf2bd41fc2a56",
+      "git_blob_sha": "37e7526988452fcdecf223599f24c8a22704f016"
+    },
+    {
+      "path": "increments/021/52-checkpoint3-receipt/evidence/ARCHITECT_CP3_RECEIPT_VERIFICATION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 95,
+      "size_bytes": 2905,
+      "sha256": "e6e5ec6b50ad467871a231151d83c23ea168b1fbe057341678ab2fcade8cfc5d",
+      "git_blob_sha": "36c8ee7725f0149e041c216a8eb1557f89f77272"
+    },
+    {
+      "path": "increments/021/52-checkpoint3-receipt/evidence/ARCHITECT_PURE_RECEIPT_PROBE.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 30,
+      "size_bytes": 909,
+      "sha256": "6a7b903ec46c6baffa4fa0aebae28c02ff0bc6fe6d1c965e4f431de22da6497a",
+      "git_blob_sha": "e86451680b083de207a0ee5c4eb3b6637425f391"
+    },
+    {
+      "path": "increments/021/52-checkpoint3-receipt/evidence/ARCHITECT_PURE_RECEIPT_PROBE.py",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 26,
+      "size_bytes": 2252,
+      "sha256": "4771226fd934dc414f690108e39a9d8e2b99f69059ea9025ef7ff44ca537cbb6",
+      "git_blob_sha": "340337a7c3bc86170297231844b3d5c6f11d5267"
+    },
+    {
+      "path": "increments/021/52-checkpoint3-receipt/evidence/CP3_RECEIPT_INPUT_IDENTITIES.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 284,
+      "size_bytes": 12036,
+      "sha256": "a55673f9481ea5556f75c7de3fea67bce45d6ca57679e4f5e9cd0ae72adc72d6",
+      "git_blob_sha": "92b436766155b396c4805d4b2e4e401a28cf7c00"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT3-IMPLEMENTATION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 277,
+      "size_bytes": 13775,
+      "sha256": "12225c59383c3e3edd41b62a5b803f5f77b94c25c8b51e5aa4fe47ee7c39d762",
+      "git_blob_sha": "5ce0ec41da5e003af5a9a1b55e3fe71d11c4b3d0"
+    },
+    {
+      "path": "tasks/021-CHECKPOINT3-WINDOWS-VALIDATION.json",
+      "repository": "governance",
+      "commit": "THIS_PUBLICATION",
+      "lines_lf": 217,
+      "size_bytes": 13405,
+      "sha256": "53ed901bf3bf9277fb9362ce7a7f10b01c9110670c5304929812cb260c2373b0",
+      "git_blob_sha": "6bf67c7501dc19807834d274a39d0a015803622f"
+    }
+  ],
+  "note": "Self excluded. THIS_PUBLICATION denotes exact architect commit supplied in manual handoff."
+}

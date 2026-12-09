@@ -1,0 +1,95 @@
+{
+  "refs": {
+    "coord": "defb182c46fe2757e6ae63a3c3d19e358a76d61f",
+    "code": "382bde46f0465f8b3593387048ce870bf242bb8d",
+    "report": "de340b74dbdc0c4e5ae13069c9f4484ef09d3422",
+    "main": "08b797e0985e123ffd4d7ca7e5a5e8f040e63851",
+    "govmain": "a47183dfec8213c765ed43ae482c8c227760a3d5"
+  },
+  "report_outputs_verified": 12,
+  "manifest_outputs_excluding_itself": 11,
+  "code_delta_files_verified": 10,
+  "cp3_allowlist_verified": true,
+  "cp2_fixtures_preserved": 19,
+  "cp1_domain_and_test_byte_identical": true,
+  "preexisting_parsing_test_functions_unchanged": 108,
+  "new_bridge_test_functions": 10,
+  "new_bridge_helpers": 1,
+  "new_cp3_test_functions": {
+    "storage": 31,
+    "registry": 16,
+    "service": 53
+  },
+  "service_function_count_document_discrepancy": {
+    "reported": 55,
+    "observed_ast": 53,
+    "classification": "MINOR documentary; no inferred discrepancy in collected items"
+  },
+  "scenario_matrix_rows": 71,
+  "unique_scenarios": 31,
+  "matrix_node_function_names_exist": true,
+  "matrix_coverage_independently_proven": false,
+  "provided_failure_lists_byte_identical": true,
+  "provided_failure_ids": 91,
+  "provided_collected_delta": 205,
+  "test_counts": {
+    "baseline_856bcc5": {
+      "collected": 1805,
+      "passed": 1710,
+      "failed": 91,
+      "skipped": 4
+    },
+    "head_382bde4": {
+      "collected": 2010,
+      "passed": 1911,
+      "failed": 91,
+      "skipped": 8
+    },
+    "delta_items": {
+      "tests/test_receptor_materialization_storage.py": 57,
+      "tests/test_receptor_materialization_registry.py": 38,
+      "tests/test_receptor_materialization_service.py": 95,
+      "tests/test_receptor_parsing.py": 15,
+      "total": 205
+    },
+    "delta_functions": {
+      "storage": 31,
+      "registry": 16,
+      "service": 55,
+      "parsing_bridge": 10
+    },
+    "removed_items": 0,
+    "baseline_outcome_changes": 0,
+    "failure_lists_identical": true,
+    "focused_cp3": {
+      "passed": 186,
+      "skipped": 4
+    },
+    "cp1_cp2_cp3_five_files": {
+      "passed": 556,
+      "skipped": 4
+    },
+    "increment020_regression": {
+      "passed": 121
+    },
+    "no_optional_venv": {
+      "passed": 57,
+      "skipped": 2
+    },
+    "new_skips_windows_only": [
+      "tests/test_receptor_materialization_storage.py:96",
+      "tests/test_receptor_materialization_storage.py:243",
+      "tests/test_receptor_materialization_service.py:298",
+      "tests/test_receptor_materialization_service.py:491"
+    ],
+    "scenarios": {
+      "normative": 31,
+      "traced": 31,
+      "matrix_rows": 71
+    }
+  },
+  "pytest_executed_by_architect": false,
+  "native_gemmi_executed_by_architect": false,
+  "windows_gate_satisfied": false,
+  "limits": "Receipt and focused architectural reading only. Function names in a matrix are not proof of contract coverage; outcome-change claim is supplied evidence, not independently reexecuted."
+}

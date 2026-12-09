@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "task_id": "021-CHECKPOINT3-IMPLEMENTATION",
-  "status": "AUTHORIZED_AWAITING_MANUAL_HANDOFF",
+  "status": "IMPLEMENTATION_RECEIVED_WINDOWS_VALIDATION_AND_INDEPENDENT_REVIEW_PENDING",
   "assigned_role": "claude-implementer-separate-from-independent-reviewer",
   "governance_repository": "sysoutemanuelhenrique/molecular-platform-governance",
   "coordination_branch": "docs/020-a-candidate1-review-20261020",
@@ -222,7 +222,7 @@
     "No reset/clean/stash/rebase/amend/force or protectedlocalitems access",
     "No automatic agent dispatch"
   ],
-  "next_gate": "Claude implementer executes authorized CP3, reports actual results and unresolved gates; architect receipt then separate independent review. No CP4 or self-approval.",
+  "next_gate": "Execute Windows validation task on exact382bde4; no approval or CP4; independent review still required",
   "checkpoint3_implementation_authorized": true,
   "checkpoint4_implementation_authorized": false,
   "final_specification_frozen": true,
@@ -261,5 +261,17 @@
     "Stage explicit allowed paths; normal commits/push with remote gate; no reset/clean/stash/rebase/amend/force",
     "Publish own report and evidence to exact authorized paths; return code/report commits and document hashes; do not update central tasks/STATUS",
     "Do not start independent review, CP4, PR, merge or main change"
-  ]
+  ],
+  "delivered_code_commit": "382bde46f0465f8b3593387048ce870bf242bb8d",
+  "delivered_implementation_report_commit": "de340b74dbdc0c4e5ae13069c9f4484ef09d3422",
+  "architect_receipt": {
+    "path": "increments/021/52-checkpoint3-receipt/CODEX_INCREMENT_021_CHECKPOINT3_RECEIPT_AND_WINDOWS_HANDOFF.md",
+    "repository": "governance",
+    "commit": "THIS_PUBLICATION",
+    "lines_lf": 60,
+    "size_bytes": 9259,
+    "sha256": "7acfaf11aae7560d5d31711f385ececb7ff97bef90bc2504d76bf2bd41fc2a56",
+    "git_blob_sha": "37e7526988452fcdecf223599f24c8a22704f016"
+  },
+  "active_followup_task": "tasks/021-CHECKPOINT3-WINDOWS-VALIDATION.json"
 }
